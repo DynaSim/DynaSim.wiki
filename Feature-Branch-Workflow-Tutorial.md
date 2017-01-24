@@ -77,6 +77,74 @@ git clone git@github.com:asoplata/testrepo001.git
 
 ### Workflow
 
+#### Short version (Long version below)
+
+1. On GitHub website, See if Issue already exists.
+2. On GitHub website, make new Issue.
+3. On your own computer, create and switch to Issue-specific branch using the
+   following command:
+    ```{bash}
+    # The "-b" option creates the branch, and checkout switches to it
+    git checkout -b iss004_source_<your first name>
+    ```
+
+4. On your own computer, Set GitHub servers to track your new branch using the
+   following command:
+     ```{bash}
+     # Note the word "origin"
+     git push --set-upstream origin iss004_source_<your first name>
+     ```
+
+5. On your own computer, write code.
+6. On your own computer, "add" changed files to the "stage" so that they will
+   be committed using one of the following commands:
+     ```{bash}
+     # You can add individual files to the staging area...
+     git add derp.txt
+     # ...or use bash shell wildcards for multiple files...
+     git add *.txt
+     # ...or just use the RECURSIVE --all option to stage all files with changes in
+     # all directories and subdirectories, which I prefer since it's lazy.
+     git add --all
+     ```
+
+7. On your own computer, make a commit using the following command:
+     ```{bash}
+     git commit
+     # Once you've committed, but before you've pushed that commit, if you want to
+     # change a previous commit, you can just:
+     git commit --amend
+     ```
+
+8. On your own computer, push your branch's commits to the GitHub servers using
+   the following command:
+     ```{bash}
+     git push origin
+     ```
+
+9.  Repeat Steps 5-7 ad nauseum.
+10. On your own computer, double check that your commits are pushed to GitHub.
+11. On the GitHub website, open a Pull Request.
+12. Wait for other people to code review.
+13. On your own computer, push more commits if the PR can't be merged, or you
+    want to add more code.
+14. On the GitHub website, merge the PR.
+15. On your own computer, bring your own copy of the repo up to date with
+    GitHub's using the following command
+     ```{bash}
+     git pull
+     ```
+
+16. Cleanup: On the GitHub website, delete the branch, and on your own computer,
+    delete your copy of the branch using the following command:
+     ```{bash}
+     git branch -d iss004_source_<your first name>
+     ```
+
+17. Done!
+
+#### Long version
+
 1. On the GitHub website, check the [DynaSim Issues
    pages](https://github.com/DynaSim/DynaSim/issues) to see if anyone else
    has already suggested the change you're trying to make!
@@ -175,24 +243,24 @@ git clone git@github.com:asoplata/testrepo001.git
           prefer the former since they are more easily broken up. Just make sure
           your commits are understandable! Again, err on the side of describing
           them too much, rather than too little.
-    - Note that after this, your commit still only exists on your local
+    - Note that after this, your commit still only exists on your own
       computer, and NOT on GitHub/the internet.
 
-8. Push your branch's commits to the GitHub servers (aka "origin" if you did
-   everything the default way), meaning THEIR copy of your custom branch, via
-   the following command:
+8. On your own computer, push your branch's commits to the GitHub servers (aka
+   "origin" if you did everything the default way), meaning THEIR copy of your
+   custom branch, via the following command:
     ```{bash}
     git push origin
     ```
 
-9. Repeat Steps 4-6 ad nauseum.
+9. Repeat Steps 5-7 ad nauseum.
     - Note that you do NOT have to push after every commit, but can instead wait
       until you've finished writing your new code.
 
-10. On your local computer, if you feel you're done with that branch's new code,
+10. On your own computer, if you feel you're done with that branch's new code,
     double-check that it's pushed to GitHub.
 
-10. On the GitHub website, make/open a Pull Request.
+11. On the GitHub website, make/open a Pull Request.
     - The "base" (aka base branch) dropdown menu should say the "master" branch:
       this is what you're pulling/merging INTO.
     - The "compare" (aka head branch) dropdown menu should say your new custom
@@ -230,7 +298,7 @@ git clone git@github.com:asoplata/testrepo001.git
     your code, hit "Merge pull request" and "Confirm merge" on the website. The
     code is now in "master" branch! Hooray!
 
-15. On your local computer, synchronize your copy of the repo with that of
+15. On your own computer, synchronize your copy of the repo with that of
     GitHub's servers via the following command:
     ```{bash}
     git pull
