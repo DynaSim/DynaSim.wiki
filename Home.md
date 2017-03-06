@@ -1,10 +1,12 @@
 ### Welcome to the DynaSim wiki!
 
 Learn about:
-* [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
-* [Documentation](http://dynasim.github.io/DynaSim/)
-* [Q&A](https://github.com/DynaSim/DynaSim/wiki/Q&A)
-* [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
-* [Code Logic Diagram](https://github.com/DynaSim/DynaSim/wiki/Code-Logic)
-* [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
-* [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
+* For users:
+  * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
+  * [Documentation](http://dynasim.github.io/DynaSim/)
+  * [Q&A](https://github.com/DynaSim/DynaSim/wiki/Q&A)
+  * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
+* For developers:
+  * [Code Logic Diagram](https://github.com/DynaSim/DynaSim/wiki/Code-Logic)
+  * [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
+  * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
