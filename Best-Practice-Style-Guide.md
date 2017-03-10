@@ -1,1 +1,2 @@
 1. Changes to many files in the codebase might be accelerated by using Codacy and writing our own patterns.
+2. Good tutorial on git checkout/revert/reset: https://www.atlassian.com/git/tutorials/undoing-changes.
