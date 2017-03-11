@@ -11,4 +11,4 @@ Learn about:
   * [Code Logic Diagram](https://github.com/DynaSim/DynaSim/wiki/Code-Logic)
   * [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
   * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
-  * [Dev Best Practice Style Guide](https://github.com/DynaSim/DynaSim/wiki/Best-Practice-Style-Guide)
+  * [Dev Best Practice Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Best-Practice-Style-Guide)
