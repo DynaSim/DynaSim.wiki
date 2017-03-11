@@ -1,1 +1,2 @@
-- How to use Submodules?: https://blog.jacius.info/git-submodule-cheat-sheet/
+- How to use Submodules?
+  - https://blog.jacius.info/git-submodule-cheat-sheet/
