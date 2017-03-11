@@ -4,6 +4,7 @@ Learn about:
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * [Documentation](http://dynasim.github.io/DynaSim/)
+  * [User Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Best-Practices)
   * [Q&A](https://github.com/DynaSim/DynaSim/wiki/Q&A)
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
 * For developers:
