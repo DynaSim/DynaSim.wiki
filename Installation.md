@@ -13,3 +13,5 @@ Installing DynaSim is VERY easy! Just follow these steps:
 4. Make sure that your startup file DOES NOT change the current directory (i.e., no commands "cd ANYTHING"). This will cause problems during submission of batch jobs on a cluster.
 
 That's it! This should work identically on your local computer AND the SCC cluster.
+
+For updates using git, run the command: 'git pull --recurse-submodules'
