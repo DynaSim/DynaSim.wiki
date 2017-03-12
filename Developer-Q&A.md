@@ -1,2 +1,3 @@
 - How to use Submodules?
   - https://blog.jacius.info/git-submodule-cheat-sheet/
+  - http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules
