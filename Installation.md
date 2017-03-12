@@ -14,4 +14,4 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 That's it! This should work identically on your local computer AND the SCC cluster.
 
-For updates using git, run the command: 'git pull --recurse-submodules'
+For updates using git, run the command: `git pull --recurse-submodules`.
