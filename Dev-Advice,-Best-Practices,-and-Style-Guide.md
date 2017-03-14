@@ -8,4 +8,4 @@
 # Tutorials
 * Good tutorial on git checkout/revert/reset: https://www.atlassian.com/git/tutorials/undoing-changes.
 * Tutorial on pruning branches: http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
-* Dealing with submodules: (https://github.com/blog/2104-working-with-submodules)
+* Dealing with submodules: see section in (https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)(https://github.com/blog/2104-working-with-submodules)
