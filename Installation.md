@@ -11,7 +11,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
     - If Windows, use this folder: `<home folder>\Documents\MATLAB`
 3. Put the below in the file:
     - Add this line: `addpath(genpath(fullfile('your', 'custom', 'path', 'to', 'dynasim')))` if your path to dynasim is your/custom/path/to/dynasim.
-4. Make sure that your startup file DOES NOT change the current directory (i.e., no commands "cd ANYTHING"). This will cause problems during submission of batch jobs on a cluster.
+4. IMPORTANT: Make sure that your startup file DOES NOT change the current directory (i.e., no uses of `cd` to change directory). This prevents problems during submission of batch jobs on a cluster.
 
 That's it! This should work identically on your local computer AND the SCC cluster.
 
