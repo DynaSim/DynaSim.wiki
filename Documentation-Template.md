@@ -16,6 +16,8 @@ function output = FunctionName(arguments)
 %
 % Outputs:
 %   outputX: explanation
+%
+% See also: SimilarFunctions
 
 %%Code%%
 
