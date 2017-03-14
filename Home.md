@@ -12,3 +12,4 @@ Learn about:
   * [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
   * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
   * [Dev Advice, Best Practices, and Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide)
+  * [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
