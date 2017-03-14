@@ -1,5 +1,4 @@
-```Matlab
-
+```Octave
 function output = FunctionName(arguments)
 
 
@@ -7,5 +6,4 @@ function output = FunctionName(arguments)
 %%Code%%
 
 end
-
 ```
