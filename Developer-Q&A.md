@@ -1,4 +1,5 @@
 - How to use Submodules?
-  - https://blog.jacius.info/git-submodule-cheat-sheet/
-  - http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules
-  - http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules
+  - Submodules cheat sheet(https://blog.jacius.info/git-submodule-cheat-sheet/)
+  - Methods to pull including submodules (http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules)
+  - Methods to git clone including submodules (http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
+  - Converting folder into submodule (https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
