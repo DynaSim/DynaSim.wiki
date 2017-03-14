@@ -1,3 +1,5 @@
+- How to undo git changes?
+  - Use git checkout/revert/reset. See (https://www.atlassian.com/git/tutorials/undoing-changes).
 - How to use Submodules?
   - Submodules cheat sheet (https://blog.jacius.info/git-submodule-cheat-sheet/)
   - General comments on submodules (https://github.com/blog/2104-working-with-submodules)
