@@ -1,7 +1,7 @@
 - How to undo git changes?
   - [Use git checkout/revert/reset](https://www.atlassian.com/git/tutorials/undoing-changes).
 - How to clean up old branches?
-  - To remove remotes that don't exist anymore: `git remote prune origin`
+  - To remove remotes from local git that don't exist anymore: `git remote prune origin`
   - (http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/)
 - How to use Submodules?
   - [Submodules cheat sheet](https://blog.jacius.info/git-submodule-cheat-sheet/)
