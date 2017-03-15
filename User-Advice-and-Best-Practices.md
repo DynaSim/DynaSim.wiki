@@ -3,3 +3,5 @@ Batch Cluster Simulation
 * set 'sims_per_job' > 1 to reduce proportional time spent starting matlab
 * use built-in solver for adaptive time steps
 * make your startup.m file is as minimal as possible to reduce service unit time wasted on matlab startup
+
+Naming Convention for Connections: Post_Pre_VariableName
