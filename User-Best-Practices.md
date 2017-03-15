@@ -2,4 +2,4 @@ Batch Cluster Simulation
 * set 'compile_flag' = 1 to compile m-files to executable for speed
 * set 'sims_per_job' > 1 to reduce proportional time spent starting matlab
 * use built-in solver for adaptive time steps
-* make your startup.m file is as minimal as possible to reduce service unit time wasted on matlab started
+* make your startup.m file is as minimal as possible to reduce service unit time wasted on matlab startup
