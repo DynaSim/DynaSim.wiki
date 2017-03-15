@@ -1,9 +1,11 @@
 - How to undo git changes?
-  - Use git checkout/revert/reset (https://www.atlassian.com/git/tutorials/undoing-changes).
+  - [Use git checkout/revert/reset](https://www.atlassian.com/git/tutorials/undoing-changes).
+- How to clean out old branches?
+  - (http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/)
 - How to use Submodules?
-  - Submodules cheat sheet (https://blog.jacius.info/git-submodule-cheat-sheet/)
-  - General comments on submodules (https://github.com/blog/2104-working-with-submodules)
-  - Methods to pull including submodules (http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules)
+  - [Submodules cheat sheet](https://blog.jacius.info/git-submodule-cheat-sheet/)
+  - [General comments on submodules](https://github.com/blog/2104-working-with-submodules)
+  - [Methods to pull including submodules](http://stackoverflow.com/questions/1030169/easy-way-pull-latest-of-all-submodules)
     - Note: BU SCC cluster git version is 1.7.1, so some commands won't work
-  - Methods to git clone including submodules (http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
-  - Converting folder into submodule (https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
+  - [Methods to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
+  - [Converting folder into submodule](https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
