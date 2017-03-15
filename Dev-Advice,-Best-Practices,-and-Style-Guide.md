@@ -4,6 +4,7 @@
 * Always put `rethrow(err)` in a try...catch block. This enables using `dbstop if error` for debugging.
 * Put your personal use files that won't be synced to github in '_ignore'
 * Reopen old closed issues instead of making new ones
+* If commit references an issue, make the first line of the message "iss #XXX Max 50 char summary" followed by more explanation as needed on subsequent lines.
 
 # Tutorials
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
