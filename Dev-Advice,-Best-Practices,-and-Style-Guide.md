@@ -5,7 +5,14 @@
 * Put your personal use files that won't be synced to github in '_ignore'
 * Reopen old closed issues instead of making new ones
 * If commit references an issue, make the first line of the message "iss #XXX Max 50 char summary" followed by more explanation as needed on subsequent lines.
-* Always use `fileparts2` instead of `fileparts`
+* Always use `fileparts2` instead of `file parts`
+
+## Branches
+- Master is the working branch for debugging monthly feature updates
+- Hot fixes as commits in stable, then merge into master and dev.
+- Bug fixes as commits in master.
+- Larger changes like new features merged into dev branch from separate issue branches.
+- Monthly pull of master into stable, followed by dev into master
 
 # Tutorials
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
