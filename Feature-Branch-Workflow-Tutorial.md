@@ -1,7 +1,7 @@
 # Feature Branch Workflow Tutorial
 
 ### Intro
-- First check [Dev Best Practices](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide) to learn the purpose of each branch
+- First check [Dev Best Practices Page](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide) to learn the purpose of each branch
 
 - This is a tutorial for how to contribute new code to DynaSim using branches in
   the "original repo" at
