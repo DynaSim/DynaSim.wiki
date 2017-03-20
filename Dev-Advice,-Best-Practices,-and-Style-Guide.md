@@ -12,7 +12,7 @@
 - Hot fixes as commits in stable, then merge into master and dev.
 - Bug fixes as commits in master.
 - Larger changes like new features merged into dev branch from separate issue branches.
-- Monthly pull of master into stable, followed by dev into master
+- Monthly unit test of master, merge master into stable, followed by merging dev into master
 
 # Tutorials
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
