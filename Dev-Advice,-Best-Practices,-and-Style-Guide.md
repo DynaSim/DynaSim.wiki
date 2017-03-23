@@ -20,7 +20,7 @@
   * Example code:
   ```
   if strcmp(varargin{end-1},'xUnit') && varargin{end}==1
-    output = struct('eachOutput', eachOutput, 'pathsToSavedDataVar', pathsToSavedDataVar, 'localfunctions',localfunctions);
+    output = struct('eachOutput',eachOutput, 'pathsToSavedDataVar',pathsToSavedDataVar, 'localfunctions',localfunctions);
   end
   ```
 * If function has nested/local functions
@@ -28,6 +28,7 @@
   * This also enables cutting and pasting of local function into separate function file at any time
   * Main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
     * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
+      * [`localfunctions`](https://www.mathworks.com/help/matlab/ref/localfunctions.html) is a function that returns handles to all [local functions](https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html)
     * Example Code:
     ```
     if isempty(eachArg)
