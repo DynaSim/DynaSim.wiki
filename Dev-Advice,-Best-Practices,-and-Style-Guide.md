@@ -14,8 +14,22 @@
 - Larger changes like new features merged into dev branch from separate issue branches.
 - Monthly (last Friday of each month) unit test of master, merge master into stable, followed by merging dev into master
 
+## Unit Testing
+* [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
+* If function makes figures or saves data, function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode that changes behavior, eg suppresses data saving
+* If function has nested/local functions
+  * Convert/make all nested functions into local functions (doesn't share any scope/variables with main function)
+  * This also enables cutting and pasting of local function into separate function file at any time
+  * Main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
+    * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
+```
+if isempty(args)
+  result = struct('eachArgName',[], 'localfunctions',localfunctions);
+  return
+end
+```
+
 # Tutorials
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
 * Tutorial on pruning branches: http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
 * Dealing with submodules: see section in (https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
-* [Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
