@@ -23,10 +23,10 @@
   * Main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
     * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
     ```
-if isempty(args)
-  result = struct('eachArgName',[], 'localfunctions',localfunctions);
-  return
-end
+    if isempty(args)
+      result = struct('eachArgName',[], 'localfunctions',localfunctions);
+      return
+    end
     ```
 
 # Tutorials
