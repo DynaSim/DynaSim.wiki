@@ -1,4 +1,4 @@
-# Overview
+## Overview
 * Add an empty folder to dynasim directory called '_dev' that is ignored by git, but that triggers developer outputs
 * Changes to many files in the codebase might be accelerated by using Codacy and writing our own patterns.
 * Always put `rethrow(err)` in a try...catch block. This enables using `dbstop if error` for debugging.
@@ -36,7 +36,7 @@
     end
     ```
 
-# Tutorials
+## Tutorials
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
 * Tutorial on pruning branches: http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
 * Dealing with submodules: see section in (https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
