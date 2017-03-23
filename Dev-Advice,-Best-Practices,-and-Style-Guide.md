@@ -17,14 +17,21 @@
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
 * If function makes figures or saves data, function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode that changes behavior, eg suppresses data saving
+  * Example code:
+  ```
+  if options.xUnit
+    output = struct('eachOutput', eachOutput, 'pathsToSavedDataVar', pathsToSavedDataVar, 'localfunctions',localfunctions);
+  end
+  ```
 * If function has nested/local functions
   * Convert/make all nested functions into local functions (doesn't share any scope/variables with main function)
   * This also enables cutting and pasting of local function into separate function file at any time
   * Main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
     * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
+    * Example Code:
     ```
     if isempty(args)
-      result = struct('eachArgName',[], 'localfunctions',localfunctions);
+      output = struct('eachOutput',[], 'localfunctions',localfunctions);
       return
     end
     ```
