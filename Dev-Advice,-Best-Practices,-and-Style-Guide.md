@@ -11,7 +11,7 @@
 - Master is the working branch for debugging monthly feature updates
 - Hot fixes as commits in stable, then merge into master and dev.
 - Bug fixes as commits in master.
-  - add new unit test or [`assert`](https://www.mathworks.com/help/matlab/ref/assert.html) statement for each bug
+  - add new [unit test](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide#user-content-unit-testing) or [`assert`](https://www.mathworks.com/help/matlab/ref/assert.html) statement for each bug
 - Larger changes like new features merged into dev branch from separate issue branches.
 - Monthly (last Friday of each month) unit test of master, merge master into stable, followed by merging dev into master
 
