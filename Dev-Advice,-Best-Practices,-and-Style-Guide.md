@@ -16,7 +16,7 @@
 
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
-* If function makes figures or saves data, function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode that changes behavior, eg suppresses data saving
+* If function makes figures or saves data, function should permit last 2 arguments to be `'xUnit',1` to enable unit testing mode that changes behavior, eg suppresses data saving
   * Example code:
   ```
   if options.xUnit
