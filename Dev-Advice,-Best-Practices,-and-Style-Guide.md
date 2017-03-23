@@ -25,10 +25,10 @@
   ```
 * If function has [nested](https://www.mathworks.com/help/matlab/matlab_prog/nested-functions.html)/[local](https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html) functions
   * Convert/make all nested functions into local functions (doesn't share any scope/variables with main function)
-  * This also enables cutting and pasting of local function into separate function file at any time
-  * Main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
-    * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
-      * [`localfunctions`](https://www.mathworks.com/help/matlab/ref/localfunctions.html) is a function that returns handles to all [local functions](https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html)
+    * This also enables cutting and pasting of local function into separate function file at any time
+  * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
+    * If needed to differentiate from normal behavior, main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
+    * [`localfunctions`](https://www.mathworks.com/help/matlab/ref/localfunctions.html) is a function that returns handles to all [local functions](https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html)
     * Example Code:
     ```
     if isempty(eachArg)
