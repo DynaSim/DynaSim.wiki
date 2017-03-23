@@ -22,12 +22,12 @@
   * This also enables cutting and pasting of local function into separate function file at any time
   * Main function should permit last 2 arguments to be {'xUnit', 1} to enable unit testing mode
     * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
-```
+    ```
 if isempty(args)
   result = struct('eachArgName',[], 'localfunctions',localfunctions);
   return
 end
-```
+    ```
 
 # Tutorials
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
