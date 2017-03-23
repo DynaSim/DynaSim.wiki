@@ -19,7 +19,7 @@
 * If function makes figures or saves data, function should permit last 2 arguments to be `'xUnit',1` to enable unit testing mode that changes behavior, eg suppresses data saving
   * Example code:
   ```
-  if options.xUnit
+  if strcmp(varargin{end-1},'xUnit') && varargin{end}==1
     output = struct('eachOutput', eachOutput, 'pathsToSavedDataVar', pathsToSavedDataVar, 'localfunctions',localfunctions);
   end
   ```
@@ -30,7 +30,7 @@
     * In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
     * Example Code:
     ```
-    if isempty(args)
+    if isempty(eachArg)
       output = struct('eachOutput',[], 'localfunctions',localfunctions);
       return
     end
