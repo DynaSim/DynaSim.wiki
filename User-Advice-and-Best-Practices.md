@@ -6,3 +6,4 @@
 
 ## Miscellaneous
 * Naming Convention for Connections: Post_Pre_VariableName
+* Some versions of Hodgkin Huxley equations can divide by 0.  This may be remedied by changing from the alpha/beta notation to the inf/tau version or visa versa.
