@@ -5,18 +5,21 @@ function output = FunctionName(arguments)
 % Purpose: write purpose here
 %
 % Usage:
-%   output = FunctionName(coreArguments)
-%   output = FunctionName(coreArguments, optionalArguments)
+%   output = FunctionName(core_arguments)
+%   output = FunctionName(core_arguments, optional_arguments)
 %
 % Inputs:
-%   coreArgumentX: explanation {possible values} (default: defaultValue)
+%   coreArgumentX: explanation {possible values} (default: default_value)
 %
 % Inputs (Optional):
-%   optionalArgumentX: explanation
+%   optional_argument_x: explanation
 %
 % Outputs:
-%   outputX: explanation
+%   output_x: explanation
 %
+% Examples:
+%   foo = FunctionName(hello_world)
+% 
 % See also: SimilarFunctions
 
 %%Code%%
