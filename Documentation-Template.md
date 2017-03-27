@@ -22,6 +22,8 @@ function output = FunctionName(arguments)
 % 
 % Submodules: X, Y, Z
 %
+% Author: John Smith, johnsmith@gmail.com, 1882
+%
 % See also: SimilarFunctions
 
 %%Code%%
