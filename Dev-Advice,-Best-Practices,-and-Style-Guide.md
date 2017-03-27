@@ -8,7 +8,7 @@
 * Always use `fileparts2` instead of `fileparts`
 
 ## Conventions
-- User functions are Capitalized, no underscore.
+- User functions are TitleCase with no underscore.
 - Options are lower_case with underscore.
 - Utility functions are currently inconsistent; should be camelCase; some are currently lowercase or lower_case
 
