@@ -7,7 +7,7 @@
 * If commit references an issue, make the first line of the message "iss #XXX Max 50 char summary" followed by more explanation as needed on subsequent lines.
 * Always use `fileparts2` instead of `fileparts`
 
-## Conventions
+## Naming Conventions
 - User functions are TitleCase with no underscore.
 - Options are lower_case with underscore.
 - Utility functions are currently inconsistent; should be camelCase; some are currently lowercase or lower_case
