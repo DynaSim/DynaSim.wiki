@@ -20,6 +20,8 @@ function output = FunctionName(arguments)
 % Examples:
 %   foo = FunctionName(hello_world)
 % 
+% Submodules: X, Y, Z
+%
 % See also: SimilarFunctions
 
 %%Code%%
