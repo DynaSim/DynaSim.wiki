@@ -13,19 +13,19 @@
 - How to update cluster git version?
   - add `module load git/2.6.3` to your ~/.bashrc using command `echo 'module load git/2.6.3’ >> ~/.bashrc`
   - test:
-  ```bash
-  [scc2:~]$ git --version
-  git version 1.7.1
+    ```bash
+    [scc2:~]$ git --version
+    git version 1.7.1
   
-  [scc2:~]$ module list
-  No Modulefiles Currently Loaded.
+    [scc2:~]$ module list
+    No Modulefiles Currently Loaded.
   
-  [scc2:~]$ module load git/2.6.3
+    [scc2:~]$ module load git/2.6.3
   
-  [scc2:~]$ module list
-  Currently Loaded Modulefiles:
-    1) git/2.6.3
+    [scc2:~]$ module list
+    Currently Loaded Modulefiles:
+      1) git/2.6.3
   
-  [scc2:~]$ git --version
-  git version 2.6.3
-  ```
+    [scc2:~]$ git --version
+    git version 2.6.3
+    ```
