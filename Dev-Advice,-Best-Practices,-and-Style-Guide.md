@@ -5,7 +5,8 @@
 * Put your personal use files that won't be synced to github in '_ignore'
 * Reopen old closed issues instead of making new ones
 * If commit references an issue, make the first line of the message "iss #XXX Max 50 char summary" followed by more explanation as needed on subsequent lines.
-* Always use `fileparts2` instead of `fileparts`
+* Always use `fileparts2` instead of `fileparts`. Use `..` instead of `fileparts` for parent directory.
+* [Update git version on cluster for easier use of submodules](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
 
 ## Naming Conventions
 - User functions are TitleCase with no underscore.
