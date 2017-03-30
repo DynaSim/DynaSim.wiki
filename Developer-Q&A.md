@@ -11,7 +11,7 @@
   - [Methods to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
   - [Converting folder into submodule](https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
 - How to update cluster git version?
- - ```
+```
 [scc2:~]$ git --version
 git version 1.7.1
 
