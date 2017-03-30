@@ -11,6 +11,7 @@
   - [Methods to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
   - [Converting folder into submodule](https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
 - How to update cluster git version?
+  - add `module load git/2.6.3` to your ~/.bashrc using command `echo 'module load git/2.6.3’ >> ~/.bashrc`
   - test:
   ```bash
   [scc2:~]$ git --version
