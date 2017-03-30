@@ -10,3 +10,20 @@
     - Note: BU SCC cluster git version is 1.7.1, so some commands won't work
   - [Methods to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
   - [Converting folder into submodule](https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
+- How to update cluster git version?
+ - ```
+[scc2:~]$ git --version
+git version 1.7.1
+
+[scc2:~]$ module list
+No Modulefiles Currently Loaded.
+
+[scc2:~]$ module load git/2.6.3
+
+[scc2:~]$ module list
+Currently Loaded Modulefiles:
+  1) git/2.6.3
+
+[scc2:~]$ git --version
+git version 2.6.3
+```
