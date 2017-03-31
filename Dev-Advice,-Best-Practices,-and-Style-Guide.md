@@ -4,7 +4,7 @@
 * Always put `rethrow(err)` in a try...catch block. This enables using `dbstop if error` for debugging.
 * Put your personal use files that won't be synced to github in '_ignore'
 * Reopen old closed issues instead of making new ones
-* If commit references an issue, make the first line of the message "iss #XXX Max 50 char summary" followed by more explanation as needed on subsequent lines.
+* If commit references an issue, make the first line of the message "#XXX Max 50 char summary" followed by more explanation as needed on subsequent lines.
 * Always use `fileparts2` instead of `fileparts`. Use `..` instead of `fileparts` for parent directory.
 * [Update git version on cluster for easier use of submodules](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
 
