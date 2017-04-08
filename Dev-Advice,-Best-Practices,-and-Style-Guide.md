@@ -10,9 +10,9 @@
 * [Update git version on cluster for easier use of submodules](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
 
 ## Naming Conventions
-- User functions are TitleCase with no underscore.
-- Options are lower_case with underscore.
+- User functions are camelCase with no underscore.
 - Utility functions are currently inconsistent; should be camelCase; some are currently lowercase or lower_case
+- Options are lower_case with underscore.
 
 ## Branches
 - Master is the working branch for debugging monthly feature updates
