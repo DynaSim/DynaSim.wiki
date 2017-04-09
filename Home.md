@@ -13,4 +13,4 @@ Learn about:
   * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
   * [Dev Advice, Best Practices, and Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide)
   * [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
-  * [Unit Testing Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Template)
+  * [Unit Testing Template for DynaSim Function](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Template-for-DynaSim-Function)
