@@ -24,7 +24,7 @@
 
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
-* [Unit Testing Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Template)
+* [Unit Testing Template for DynaSim Function](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Template-for-DynaSim-Function)
 * Automatic Unit Test Data Creation
   * flag name: 'auto_gen_test_data_flag'
   * mat file name: `fnName_autogen_hash.mat`
