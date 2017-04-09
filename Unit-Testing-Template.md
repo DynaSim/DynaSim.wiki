@@ -10,7 +10,6 @@ if options.auto_gen_test_data_flag
   argin = [{fin1},{fin2}, varargs];
 end
 
-
 %% main fn body here
 
 %% auto_gen_test_data_flag argout
@@ -23,6 +22,7 @@ end
 
 end
 
+%% local functions
 function out1 = localfn(in1, varargin)
 if options.auto_gen_test_data_flag
   % specific to this function
