@@ -12,6 +12,7 @@ function [fout1, fout2] = fnName(fin1, fin2, varargin)
     end
 
     %% main fn body here
+    lOut = localfn(lIn, varargin);
 
     %% auto_gen_test_data_flag argout
     if options.auto_gen_test_data_flag
