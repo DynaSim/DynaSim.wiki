@@ -1,3 +1,4 @@
+notice: local function uses different function: `ds.saveAutoGenTestDataLocalFn`
 ```matlab
 function [fout1, fout2] = fnName(fin1, fin2, varargin)
 
