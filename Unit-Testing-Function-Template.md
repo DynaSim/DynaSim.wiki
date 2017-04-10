@@ -4,7 +4,7 @@ function [fout1, fout2] = fnName(fin1, fin2, varargin)
 
    %% localfn output
    if ~nargin
-      output = localfunctions;
+      fout1 = localfunctions;
       return
    end
 
