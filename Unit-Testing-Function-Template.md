@@ -2,6 +2,12 @@ notice: local function uses different function: `ds.saveAutoGenTestDataLocalFn`
 ```matlab
 function [fout1, fout2] = fnName(fin1, fin2, varargin)
 
+   %% localfn output
+   if ~nargin
+      output = localfunctions;
+      return
+   end
+
     %% auto_gen_test_data_flag argin
     options = ds.checkOptions(varargin,{'auto_gen_test_data_flag',0,{0,1}},false);
     if options.auto_gen_test_data_flag
