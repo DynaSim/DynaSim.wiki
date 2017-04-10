@@ -29,3 +29,5 @@
     [scc2:~]$ git --version
     git version 2.6.3
     ```
+- How to clean git directory?
+  - http://stackoverflow.com/questions/5277467/how-can-i-clean-my-git-folder-cleaned-up-my-project-directory-but-git-is-sti/5277575#5277575
