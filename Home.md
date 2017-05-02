@@ -8,6 +8,7 @@ Learn about:
   * [Q&A](https://github.com/DynaSim/DynaSim/wiki/Q&A)
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
 * For developers:
+  * [CI Status](https://github.com/DynaSim/DynaSim/wiki/CI-Status)
   * [Code Logic Diagram](https://cloud.githubusercontent.com/assets/3875196/22271614/6d1fa478-e263-11e6-94ec-a4637f34bec6.png)
   * [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
   * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
