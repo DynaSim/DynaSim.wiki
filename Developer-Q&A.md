@@ -32,3 +32,7 @@
   2. If, after doing this, still see an error involving "libcurl", run  ``module load libcurl``. Add this to .bashrc with `module load libcurl’ >> ~/.bashrc`
 - How to clean git directory?
   - http://stackoverflow.com/questions/5277467/how-can-i-clean-my-git-folder-cleaned-up-my-project-directory-but-git-is-sti/5277575#5277575
+- How to completely remove folders / large files from all branches in a git repo? (Note: This will rewrite history)
+  - http://stackoverflow.com/questions/10067848/remove-folder-and-its-contents-from-git-githubs-history
+  - In particular, use the command: `git filter-branch --index-filter 'git rm -rf --cached --ignore-unmatch DIRECTORY_NAME/' --prune-empty --tag-name-filter cat -- --all`
+  - (Use `--index-filter`, not `--tree-filter`)
