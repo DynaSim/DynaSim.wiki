@@ -35,4 +35,4 @@
 - How to completely remove folders / large files from all branches in a git repo? (Note: This will rewrite history)
   - http://stackoverflow.com/questions/10067848/remove-folder-and-its-contents-from-git-githubs-history
   - In particular, use the command: `git filter-branch --index-filter 'git rm -rf --cached --ignore-unmatch DIRECTORY_NAME/' --prune-empty --tag-name-filter cat -- --all`
-  - (Use `--index-filter`, not `--tree-filter`)
+    - (E.g. use `--index-filter`, not `--tree-filter`)
