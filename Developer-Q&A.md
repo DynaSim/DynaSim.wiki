@@ -11,8 +11,8 @@
   - [Methods to git clone including submodules](http://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodules)
   - [Converting folder into submodule](https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/)
 - How to update cluster git version?
-  - add `module load git/2.6.3` to your ~/.bashrc using command `echo 'module load git/2.6.3’ >> ~/.bashrc`
-  - test:
+  1. add `module load git/2.6.3` to your ~/.bashrc using command `echo 'module load git/2.6.3’ >> ~/.bashrc`
+  a. test:
     ```bash
     [scc2:~]$ git --version
     git version 1.7.1
@@ -29,5 +29,6 @@
     [scc2:~]$ git --version
     git version 2.6.3
     ```
+  2. If, after doing this, still see an error involving "libcurl", run  ``module load libcurl``. Add this to .bashrc with `module load libcurl’ >> ~/.bashrc`
 - How to clean git directory?
   - http://stackoverflow.com/questions/5277467/how-can-i-clean-my-git-folder-cleaned-up-my-project-directory-but-git-is-sti/5277575#5277575
