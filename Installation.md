@@ -17,4 +17,4 @@ That's it! This should work identically on your local computer AND the SCC clust
 For updates using git, run the command: `git pull --recurse-submodules`.
   - (fyi the `--recurse-submodules` option updates git submodules to the proper version)
 
-If you want to install your own models/mechanisms, you can put them inside the `models` DynaSim folder or any subfolder to your heart's content. You could even add them as submodules inside the `models` folder!
+If you want to install your own models/mechanisms, you can put them inside the `models/personal` DynaSim folder or any subfolder to your heart's content. You could even add them as submodules inside the `models/personal` folder!
