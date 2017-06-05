@@ -58,4 +58,4 @@
 * Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
 * Tutorial on pruning branches: http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
 * Dealing with submodules: see section in (https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
-* [Saving stash as a patch that can be applied to another branch.] (https://stackoverflow.com/questions/2160638/how-can-i-format-patch-with-what-i-stash-away).
+* [Saving stash as a patch that can be applied to another branch.](https://stackoverflow.com/questions/2160638/how-can-i-format-patch-with-what-i-stash-away)
