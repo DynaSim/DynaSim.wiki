@@ -16,4 +16,4 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 That's it! This should work identically on your local computer AND the SCC cluster.
 
-If you want to install your own models/mechanisms, you can put them inside the `models/personal` folder inside the main DynaSim folder, or inside any folder on the MATLAB path.
+If you want to use your own models/mechanisms, you can put them inside the `models/personal` folder inside the main DynaSim folder, or inside any folder on the MATLAB path.
