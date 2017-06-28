@@ -1,6 +1,6 @@
 Installing DynaSim is VERY easy! Just follow these steps:
 
-1. Download the DynaSim toolbox using the Zip download or Git (so you have access to all the latest updates):
+1. Download the DynaSim toolbox using the [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) or Git (so you have access to all the latest updates):
     - If using Git on the Mac/Linux command line (aka Terminal), run the command
         `git clone https://github.com/dynasim/dynasim.git`
     - Alternatively, you can also use [GitHub Desktop](https://desktop.github.com/)
