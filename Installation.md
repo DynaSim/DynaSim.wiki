@@ -6,7 +6,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
     - If using Git on the Mac/Linux command line (aka Terminal), run the command
         `git clone https://github.com/dynasim/dynasim.git`
     - Alternatively, you can also use [GitHub Desktop](https://desktop.github.com/)
-1. If you don't already have one, create a file named `startup.m` in the following folder:
+2. If you don't already have one, create a file named `startup.m` in the following folder:
     - If using Mac/Linux, use this folder: `<home folder>/Documents/MATLAB`
     - If using Windows, use this folder: `<home folder>\Documents\MATLAB`
     - Put the following line in your `startup.m` file:
