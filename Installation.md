@@ -1,6 +1,6 @@
 Installing DynaSim is VERY easy! Just follow these steps:
 
-0. Install Matlab.
+0. Install Matlab. If you are at BU, you can get it for free [from here](http://www.bu.edu/tech/services/cccs/desktop/distribution/mathsci/matlab/)
 1. Download the DynaSim toolbox using either:
     - 1. [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip)
     - 2. [Git clone](https://github.com/DynaSim/DynaSim.git) (so you have access to all the latest updates)
