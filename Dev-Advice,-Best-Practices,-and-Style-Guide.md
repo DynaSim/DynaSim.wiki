@@ -24,6 +24,12 @@
 - Larger changes like new features merged into dev branch from separate issue branches.
 - Monthly (last Friday of each month) unit test of master, merge master into stable, followed by merging dev into master
 
+## Branch Merging
+- Monthly there will be branch merging
+1) Merge debug into master
+1) Hard copy any submodules, e.g. MDD, into master as part of same commit
+1) Merge dev into debug
+
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
 * [Unit Testing Function Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Function-Template)
