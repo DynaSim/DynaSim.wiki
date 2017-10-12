@@ -22,13 +22,7 @@
 - Bug fixes as commits in master.
   - add new [unit test](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide#user-content-unit-testing) or [`assert`](https://www.mathworks.com/help/matlab/ref/assert.html) statement for each bug
 - Larger changes like new features merged into dev branch from separate issue branches.
-- Monthly (last Friday of each month) unit test of master, merge master into stable, followed by merging dev into master
-
-## Branch Merging
-- Monthly there will be branch merging
-1) Merge debug into master
-1) Hard copy any submodules, e.g. MDD, into master as part of same commit
-1) Merge dev into debug
+- Branches should be merged monthly according to [this](https://github.com/DynaSim/DynaSim/wiki/Branch-Merging-Workflow) algorithm
 
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
