@@ -3,7 +3,7 @@
 Learn about:
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
-  * [Documentation](http://dynasim.github.io/DynaSim/)
+  * [Documentation](https://dynasim.github.io/docs/)
   * [User Advice and Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices)
   * [Q&A](https://github.com/DynaSim/DynaSim/wiki/Q&A)
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
