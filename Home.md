@@ -4,8 +4,8 @@ Learn about:
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * [Function Reference](https://dynasim.github.io/docs/)
-  * [Tutorial]
-  * [Demos]
+  * [Tutorial](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
+  * [Demos](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
   * [User Advice and Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices)
   * [Q&A](https://github.com/DynaSim/DynaSim/wiki/Q&A)
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
