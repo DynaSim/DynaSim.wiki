@@ -79,4 +79,18 @@ code goes here...
 
 ![izhikevich](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
 
+![IB](https://github.com/DynaSim/docs/blob/master/IB.png)
 
+![ping-architecture](https://github.com/DynaSim/docs/blob/master/ping-architecture.png)
+
+![ping-dynamics](https://github.com/DynaSim/docs/blob/master/ping-dynamics.png)
+
+![ping-vary](https://github.com/DynaSim/docs/blob/master/ping-vary.png)
+
+![ping-gui](https://github.com/DynaSim/docs/blob/master/ping-gui.png)
+
+![dynasim-structures](https://github.com/DynaSim/docs/blob/master/dynasim-structures.png)
+
+![specification-and-model-structures](https://github.com/DynaSim/docs/blob/master/specification-and-model-structures.png)
+
+![single-simulation-workflow](https://github.com/DynaSim/docs/blob/master/single-simulation-workflow.png)
