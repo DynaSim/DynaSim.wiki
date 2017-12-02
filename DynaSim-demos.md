@@ -71,3 +71,12 @@ title('Lorenz equations'); xlabel('x'); ylabel('z')
 ![lorenz](https://github.com/DynaSim/docs/blob/master/lorenz.png)
 
 Next demo...
+## izhikevich
+
+```
+code goes here...
+```
+
+![izhikevich](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
+
+
