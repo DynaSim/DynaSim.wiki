@@ -11,15 +11,16 @@
   - Cluster computing (running simulations on different nodes of a computer cluster)
   - Parallel computing (running simulations on different cores of a computer)
   - Compilation
-- [Modeling using predefined populations without writing equations](#predefined-populations)
-- [Multicompartment neurons](#multicompartment-neurons)
-- [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
-- [Delay differential equations](#delay-differential-equations)
-- [Poisson synaptic inputs](#poisson-inputs)
-- [Tips for efficient simulation](#efficient-simulation)
-- Detailed model examples
-  - PFC from DS02 (originally in NEURON)
-  - Loops for complex morphology (using data in NEURON-compatible format)
+  - [Tips for efficient simulation](#efficient-simulation)
+- More examples
+  - [Multicompartment neurons](#multicompartment-neurons)
+  - [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
+  - [Delay differential equations](#delay-differential-equations)
+  - [Modeling using predefined populations without writing equations](#predefined-populations)
+  - [Poisson synaptic inputs](#poisson-inputs)
+  - Complex models
+    - PFC network with two-compartment PY cells from DS02 (originally in NEURON)
+    - Loops for complex morphology (using data in NEURON-compatible format)
 
 ---
 
