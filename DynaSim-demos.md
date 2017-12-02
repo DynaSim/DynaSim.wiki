@@ -2,6 +2,7 @@
 - [Lorenz equations with phase plot](#lorenz)
 - [Izhikevich neuron with noisy drive](#izhikevich)
 - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
+- [Sparse Pyramidal-Interneuron-Network-Gamma rhythm](#pyramidal-interneuron-network-gamma)
 ---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
@@ -186,14 +187,96 @@ structure (see below).
 View the predefined population file:
 `[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
 
+---
+## pyramidal-interneuron-network-gamma
+
+BUILDING LARGE MODELS WITH MULTIPLE POPULATIONS AND CONNECTIONS
+
+Setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING)
 
 ![ping-architecture](https://github.com/DynaSim/docs/blob/master/ping-architecture.png)
 
+```
+% define equations of cell model (same for E and I populations)
+eqns={
+  'dv/dt=Iapp+@current+noise*randn(1,N_pop); Iapp=0; noise=0'
+  'monitor iGABAa.functions, iAMPA.functions'
+};
+% Tip: monitor all functions of a mechanism using: monitor MECHANISM.functions
+
+% create DynaSim specification structure
+s=[];
+s.populations(1).name='E';
+s.populations(1).size=80;
+s.populations(1).equations=eqns;
+s.populations(1).mechanism_list={'iNa','iK'};
+s.populations(1).parameters={'Iapp',5,'gNa',120,'gK',36,'noise',40};
+s.populations(2).name='I';
+s.populations(2).size=20;
+s.populations(2).equations=eqns;
+s.populations(2).mechanism_list={'iNa','iK'};
+s.populations(2).parameters={'Iapp',0,'gNa',120,'gK',36,'noise',10};
+s.connections(1).direction='I->E';
+s.connections(1).mechanism_list={'iGABAa'};
+s.connections(1).parameters={'tauD',10,'gSYN',.1,'netcon','ones(N_pre,N_post)'}; % connectivity matrix defined using a string that evalutes to a numeric matrix
+s.connections(2).direction='E->I';
+s.connections(2).mechanism_list={'iAMPA'};
+s.connections(2).parameters={'tauD',2,'gSYN',.1,'netcon',ones(80,20)}; % connectivity set using a numeric matrix defined in script
+% Simulate Sparse Pyramidal-Interneuron-Network-Gamma (sPING)
+data=dsSimulate(s);
+
+dsPlot(data); % <-- Figure 4 in DynaSim paper
+```
+Notes: 
+- DynaSim GUI is only supported in MATLAB at this time.
+- Launching the GUI without a model (i.e., by executing "dynasim") 
+  will load a default demo network.
+
 ![ping-dynamics](https://github.com/DynaSim/docs/blob/master/ping-dynamics.png)
+
+View the connection mechanism file:
+`[~,eqnfile]=dsLocateModelFiles('iAMPA.mech'); edit(eqnfile{1});`
+
+---
+## varying-parameters
+
+Vary two parameters (run a simulation for all combinations of values)
+```
+vary={
+  'E'   ,'Iapp',[0 10 20];      % amplitude of tonic input to E-cells
+  'I->E','tauD',[5 10 15]       % inhibition decay time constant from I to E
+  };
+dsSimulate(s, 'save_data_flag', 1, 'study_dir', 'demo_sPING_3',...
+                'vary', vary, 'verbose_flag', 1, 'parallel_flag',1);
+data=dsImport('demo_sPING_3');
+dsPlot(data);
+dsPlot(data,'plot_type','rastergram'); % <-- Figure 5 in DynaSim paper
+dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
+```
 
 ![ping-vary](https://github.com/DynaSim/docs/blob/master/ping-vary.png)
 
+Explore sPING in DynaSim GUI:
+
+`dynasim(s); % Display model "s" in the DynaSim GUI`
+
 ![ping-gui](https://github.com/DynaSim/docs/blob/master/ping-gui.png)
+
+Notes: 
+- DynaSim GUI is only supported in MATLAB at this time.
+- Launching the GUI without a model (i.e., by executing "dynasim") 
+  will load a default demo network.
+
+---
+# More examples
+
+## High performance computing
+
+## Efficient simulation
+
+
+---
+# Technical details
 
 ![dynasim-structures](https://github.com/DynaSim/docs/blob/master/dynasim-structures.png)
 
