@@ -4,7 +4,7 @@ Learn about:
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * [Function Reference](https://dynasim.github.io/docs/)
-  * [Tutorial](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
+  * [Tutorial script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
   * Demos
     * [Markdown](https://github.com/DynaSim/Dynasim/wiki/Dynasim-demos)
     * [Script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
