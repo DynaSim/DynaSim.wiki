@@ -1,5 +1,6 @@
 ---
 - [Lorenz equations with phase plot](#lorenz)
+- [Izhikevich neuron with noisy drive](#izhikevich)
 ---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
@@ -11,7 +12,7 @@ Tip: In Matlab, you can obtain more information associated with any function "FU
 by entering "help FUNCTION_NAME" in the command window. Use the "See also" list
 at the end of the help section to browse through related help documentation.
 
-Add DynaSim to path if it's not already there
+Add DynaSim to path if it's not already there:
 ```
 if exist('setupDynaSimPath','file')
     setupDynaSimPath;
@@ -49,9 +50,9 @@ eqns={
 };
 data=dsSimulate(eqns, 'time_limits',[0 100], 'solver','rk4');
 ```
-
-time_limits: time limits on integration [ms]
-solver: numerical method to use (default: rk4 = "4th-order Runge-Kutta")
+options:
+`time_limits`: time limits on integration [ms]. 
+`solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
 
 All models are numerically integrated using a DynaSim solver function
 created uniquely for a given model and stored in a directory named
@@ -70,14 +71,45 @@ title('Lorenz equations'); xlabel('x'); ylabel('z')
 
 ![lorenz](https://github.com/DynaSim/docs/blob/master/lorenz.png)
 
-Next demo...
 ## izhikevich
 
+Izhikevich neuron with noisy drive
+
+Reference: p274 of "Dynamical Systems in Neuroscience" by Izhikevich.
+
+The DynaSim data structure always contains the model state variables,
+time vector, and a copy of the DynaSim model structure that was
+simulated. Additionally, functions can be recorded and returned in the
+DynaSim data structure if indicated using the "monitor" keyword.
+Syntax: monitor FUNCTION
+
 ```
-code goes here...
+eqns={
+  'C=100; vr=-60; vt=-40; k=.7; Iapp=70; ton=200; toff=800'
+  'a=.03; b=-2; c=-50; d=100; vpeak=35'
+  'dv/dt=(k*(v-vr)*(v-vt)-u+I(t))/C; v(0)=vr'
+  'du/dt=a*(b*(v-vr)-u); u(0)=0'
+  'if(v>vpeak)(v=c; u=u+d)'
+  'I(t)=Iapp*(t>ton&t<toff).*(1+.5*rand(1,Npop))' % define applied input using reserved variables 't' for time and 'dt' for fixed time step of numerical integration
+  'monitor I'                            % indicate to store applied input during simulation
+  'monitor w(t)=u.*v'                    % defining a function of state variables to monitor (note that monitor expressions follow Matlab's syntax)
+};
+data=dsSimulate(eqns, 'time_limits',[0 1000]);
+
+% plot the simulated voltage and monitored input function
+figure; % <-- Figure 2 in DynaSim paper
+subplot(2,1,1); plot(data.time,data.pop1_v); % plot voltage
+xlabel('time (ms)'); ylabel('v'); title('Izhikevich neuron')
+subplot(2,1,2); plot(data.time,data.pop1_I); % plot input function
+xlabel('time (ms)'); ylabel('Iapp');
 ```
 
 ![izhikevich](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
+
+Note: "t", "dt", and "T" are special variables that can be used in model
+equations. "t" represents the current time point of the simulation.
+"dt" is the fixed time step used for numeric integration. "T" is the full
+simulated time vector defined before simulation begins.
 
 ![IB](https://github.com/DynaSim/docs/blob/master/IB.png)
 
