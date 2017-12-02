@@ -1,6 +1,7 @@
 ---
 - [Lorenz equations with phase plot](#lorenz)
 - [Izhikevich neuron with noisy drive](#izhikevich)
+- [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
 ---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
@@ -111,7 +112,78 @@ equations. "t" represents the current time point of the simulation.
 "dt" is the fixed time step used for numeric integration. "T" is the full
 simulated time vector defined before simulation begins.
 
+---
+## hodgkin-huxley
+
+QUICKLY BUILDING LARGE MODELS FROM EXISTING "MECHANISMS"
+
+Mechanisms are predefined reusable sub-models meant to be incorporated
+in larger complete models. Examples of mechanisms in neuron models include
+ion currents, pumps, etc. Once defined, they can be easily incorporated
+into larger models by simply listing the name of the file containing their
+equations, without the need to re-write any of the mechanism equations.
+This greatly simplifies large model prototyping and re-configuration.
+
+Hodgkin-Huxley neuron equations (without predefined mechanisms)
+```
+eqns={
+  'gNa=120; gK=36; Cm=1'
+  'INa(v,m,h) = gNa.*m.^3.*h.*(v-50)'
+  'IK(v,n) = gK.*n.^4.*(v+77)'
+  'dv/dt = (10-INa(v,m,h)-IK(v,n))/Cm; v(0)=-65'
+  'dm/dt = aM(v).*(1-m)-bM(v).*m; m(0)=.1'
+  'dh/dt = aH(v).*(1-h)-bH(v).*h; h(0)=.1'
+  'dn/dt = aN(v).*(1-n)-bN(v).*n; n(0)=0'
+  'aM(v) = (2.5-.1*(v+65))./(exp(2.5-.1*(v+65))-1)'
+  'bM(v) = 4*exp(-(v+65)/18)'
+  'aH(v) = .07*exp(-(v+65)/20)'
+  'bH(v) = 1./(exp(3-.1*(v+65))+1)'
+  'aN(v) = (.1-.01*(v+65))./(exp(1-.1*(v+65))-1)'
+  'bN(v) = .125*exp(-(v+65)/80)'
+};
+data=dsSimulate(eqns);
+
+figure; plot(data.time,data.(data.labels{1}))
+xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley neuron')
+
+% Equivalent Hodgkin-Huxley neuron with predefined mechanisms
+data=dsSimulate('dv/dt=10+@current/Cm; Cm=1; v(0)=-65; {iNa,iK}');
+
+figure; plot(data.time,data.(data.labels{1}))
+xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley neuron')
+
+% View the mechanism files:
+[~,eqnfile]=dsLocateModelFiles('iNa.mech'); edit(eqnfile{1});
+[~,eqnfile]=dsLocateModelFiles('iK.mech');  edit(eqnfile{1});
+% Mechanisms can be custom built; however, DynaSim does come pakaged with
+% some common ones like popular ion currents (see <dynasim>/models).
+```
+
+Example of a bursting neuron model using three predefined current mechanisms
+```
+eqns='dv/dt=Iapp+@current; {iNaF,iKDR,iM}; Iapp=5; gNaF=100; gKDR=5; gM=1.5; v(0)=-70';
+data=dsSimulate(eqns, 'time_limits',[0 200]);
+figure; plot(data.time,data.(data.labels{1})) % <-- Figure 3 in DynaSim paper
+xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley-type intrinsically bursting neuron')
+```
 ![IB](https://github.com/DynaSim/docs/blob/master/IB.png)
+
+Example of the same bursting neuron using a predefined population
+```
+eqns='IB'; % file name of predefined model of intrinsically bursting (IB) neuron
+data=dsSimulate(eqns, 'vary',{'IB','Iapp',5}, 'time_limits',[0 200]);
+figure; plot(data.time,data.(data.labels{1}))
+xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Predefined Intrinsically Bursting neuron')
+```
+
+Predefined populations are stored in text files (e.g., 'IB.pop') and 
+simulated by passing the file name to dsSimulate (e.g., dsSimulate('IB'))
+or by equating population equations to it in the DynaSim specification
+structure (see below).
+
+View the predefined population file:
+`[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
+
 
 ![ping-architecture](https://github.com/DynaSim/docs/blob/master/ping-architecture.png)
 
