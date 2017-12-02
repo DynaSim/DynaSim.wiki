@@ -688,9 +688,9 @@ data=dsSimulate(eqns,'vary',{'I',10},'downsample_factor',downsample_factor,...
 dsPlot(data);
 ```
 
-% sets of simulations:
-% multinode (on a cluster): cluster_flag=1;
-% multicore (local simulation): parallel_flag=1;
+For sets of simulations:
+- multinode (on a cluster): cluster_flag=1;
+- multicore (local simulation): parallel_flag=1;
 
 ---
 # More examples
