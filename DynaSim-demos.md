@@ -377,7 +377,7 @@ Run three simulations in parallel jobs and save the simulated data:
 eqns='dv/dt=@current+I; {iNa,iK}';
 vary={'','I',[0 10 20]};
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_1',...
-                   'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
+                 'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
 ```
 Tips for checking job status:
 ```
@@ -536,20 +536,151 @@ Note that the entire network model is specified without writing any equations!
 ---
 ## multicompartment-neurons
 
+Compartments can be specified using the "populations" field or the
+"compartments" field; the latter is an alias for the former; it was
+added for conceptual clarity in the model specification.
+
+Excitatory cell S driving two-comparmtent E-cell:
+```
+s=[];
+s.populations(1).name='S';
+s.populations(1).equations='dv/dt=@current+10;{iNa,iK}';
+s.compartments(1).name='Edend';
+s.compartments(1).equations='dv/dt=@current;{iNa,iK}';
+s.compartments(2).name='Esoma';
+s.compartments(2).equations='dv/dt=@current;{iNa,iK}';
+s.connections(1).direction='S->Edend';
+s.connections(1).mechanism_list='iAMPA';
+s.connections(2).direction='Edend->Esoma';
+s.connections(2).mechanism_list='iCOM';
+
+d=dsSimulate(s);
+dsPlot(d);
+```
+
+For more examples that include compartmental dimensions/geometry, see
+https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_PFC_neurons/Multicompartment_PFC_neurons.m
+
 ---
 ## integrate-and-fire-networks
+
+Networks of integrate-and-fire neurons with axonal delays and refractory period
+- tau [ms]: membrane time constant (RC)
+- tref [ms]: absolute refractory period
+- delay [ms]: axonal delay
+- tspike: reserved variable for storing past spike times when monitoring spikes
+
+1 E-cell driving 1 I-cell:
+```
+LIF={
+    'dV/dt=(E-V+R*I+noise*randn-@isyn)/tau; V(0)=-65'
+    'if(any(t<tspike+tref,1))(V=reset)'
+    'tau=10; tref=10; E=-70; thresh=-55; reset=-75; R=9; I=1.55; noise=100'
+    'monitor V.spikes(thresh)'
+     };
+
+iampa={
+  'gSYN=.5; ESYN=0; tauD=2; tauR=0.4; delay=15'
+  'f(x) = (exp(-x/tauD)-exp(-x/tauR)).*(x>0)'
+  'Isyn(V) = gSYN.*sum(f(t-tspike_pre-delay)).*(V-ESYN)'
+  '@isyn += Isyn(V_post)'
+};
+
+s=[];
+s.populations(1).name='E';
+s.populations(1).equations=LIF;
+s.populations(2).name='I';
+s.populations(2).equations=LIF;
+s.populations(2).parameters={'I',0,'noise',0};
+s.connections(1).direction='E->I';
+s.connections(1).mechanism_list='iampa';
+s.mechanisms(1).name='iampa';
+s.mechanisms(1).equations=iampa;
+
+data=dsSimulate(s,'time_limits',[0 200],'solver','rk1','dt',.01);
+dsPlot(data);
+```
+
+For more examples, including STDP, see: https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsLIFnetwork.m
 
 ---
 ## delay-differential-equations
 
+Delay differential equations (e.g., axonal delays in network of HH neurons)
+
+This example demonstrates (1) creating delay differential  equations with
+X_pre(t-delay), and (2) defining mechanisms (e.g., iampa) in the same
+script as the full model specification  and storing them using
+the specification.mechanisms field.
+
+```
+ampa_with_delay={
+  'gSYN=.1; ESYN=0; tauD=2; tauR=0.4; delay=20'
+  'netcon=ones(N_pre,N_post)'
+  'ISYN(X,s)=gSYN.*(s*netcon).*(X-ESYN)'
+  'ds/dt=-s./tauD+((1-s)/tauR).*(1+tanh(X_pre(t-delay)/10)); s(0)=.1' % 20ms delay
+  '@current += -ISYN(X_post,s)'
+};
+
+s=[];
+s.populations(1).name='HH';
+s.populations(1).equations='dV/dt=@current+10*(t<50);{iNa,iK};V(0)=-65';
+s.connections(1).direction='HH->HH';
+s.connections(1).mechanism_list='iampa';
+s.connections(1).parameters={'gSYN',.1};
+s.mechanisms(1).name='iampa';
+s.mechanisms(1).equations=ampa_with_delay;
+data=dsSimulate(s,'time_limits',[0 100]);
+figure; plot(data.time,data.HH_V);
+```
+
 ---
 ## poisson-inputs
+
+Poisson synaptic inputs
+
+```
+eqns='dV/dt=@current; {iNa,iK,iPoisson}; V(0)=-65; DC=2000; gext=.01';
+data=dsSimulate(eqns,'time_limits',[0 1000]);
+dsPlot(data,'variable',{'V','gPoisson'});
+```
+REFERENCE (default iPoisson parameters):
+
+poisson parameters:
+- baseline=0;     % sp/s, baseline rate
+- DC=2000;        % sp/s, steady component of the signal
+- AC=0;           % sp/s, oscillatory component of the signal
+- f=0;            % Hz, modulation frequency of the signal
+- phi=0;          % radians, phase at which the signal begins
+- onset=0;        % ms, start time of signal
+- offset=inf;     % ms, stop time of signal
+
+synaptic parameters
+- gext=.01;       % max synaptic conductance
+- Eext=0;         % mV, synaptic reversal potential
+- tau=2;          % ms, synaptic time constant
 
 ---
 ## efficient-simulation
 
+Tips for efficient simulation
 
+downsample_factor=10; % downsampling saves time by recording fewer time points
+compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
+                      % Note: compilation is most beneficial when Npop>1.
+solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
+dt=.01;               % increase time step as long as solution converges
 
+eqns='dv/dt=@current+I; {iNa,iK}';
+
+% run and compile MEX file
+data=dsSimulate(eqns,'vary',{'I',10},'downsample_factor',downsample_factor,...
+  'compile_flag',compile_flag,'solver',solver,'dt',dt);
+dsPlot(data);
+
+% sets of simulations:
+% multinode (on a cluster): cluster_flag=1;
+% multicore (local simulation): parallel_flag=1;
 
 ---
 # More examples
