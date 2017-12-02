@@ -351,10 +351,121 @@ data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo
 
 ---
 ## high-performance-computing
-(cluster computing, parallel computing)
+(cluster computing, parallel computing, compilation)
+
+PARALLEL COMPUTING USING MULTIPLE CORES
+
+How to: set 'parallel_flag' to 1
+
+Requirement: Parallel Processing toolbox
+
+Use parfor from the Parallel Processing Toolbox in order to speed up larger computations:
+```
+data=dsSimulate(eqns, 'time_limits',[0 250], 'vary',vary, 'parallel_flag',1);
+```
+
+RUNNING SIMULATIONS ON A COMPUTER CLUSTER
+
+How to: set 'cluster_flag' to 1
+
+Requirement: you must be logged on to a cluster that recognizes 'qsub'
+
+Execute the following cluster examples from a login node:
+
+Run three simulations in parallel jobs and save the simulated data:
+```
+eqns='dv/dt=@current+I; {iNa,iK}';
+vary={'','I',[0 10 20]};
+dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_1',...
+                   'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
+```
+Tips for checking job status:
+```
+!qstat -u <YOUR_USERNAME>
+!cat ~/batchdirs/demo_cluster_1/pbsout/sim_job1.out
+```
+Once simulations are finished, you can load and plot the data as before:
+```
+data=dsImport('demo_cluster_1');
+dsPlot(data);
+```
+
+Repeat but also save plotted data:
+```
+eqns='dv/dt=@current+I; {iNa,iK}';
+vary={'','I',[0 10 20]};
+dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_2',...
+                   'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1,...
+                   'plot_functions',@dsPlot);
+!cat ~/batchdirs/demo_cluster_2/pbsout/sim_job1.out
+```
+
+Save multiple plots and pass custom options to each plotting function:
+```
+eqns='dv/dt=@current+I; {iNa,iK}';
+vary={'','I',[0 10 20]};
+dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_3',...
+                   'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1,...
+                   'plot_functions',{@dsPlot,@dsPlot},...
+                   'plot_options',{{},{'plot_type','power'}});
+!cat ~/batchdirs/demo_cluster_3/pbsout/sim_job1.out
+```
+
+Post-simulation analyses can be performed similarly by passing
+analysis function handles and options using 'analysis_functions' and
+'analysis_options'.
+
+Note: options will be passed to plot and analysis functions in the order
+given. You can pass handles and options for any built-in, pre-packaged,
+or custom functions.
+
+COMPILATION
+
+How to: set 'compile_flag' to 1
+
+Requirement: MATLAB Coder Toolbox
+
+Simulating large models can be sped up significantly by compiling the
+simulation before running it. DynaSim makes this easy to do using the
+'compile_flag' option in dsSimulate. Note: compiling the model can
+take several seconds to minutes; however, it only compiles the first time
+it is run and is significantly faster on subsequent runs.
+
+Run local simulation with compilation:
+```
+tic
+data=dsSimulate(s, 'compile_flag',1);
+toc
+% Now run again:
+tic
+data=dsSimulate(s, 'compile_flag',1);
+toc
+```
+
+Combine compilation and parallelization to maximize computational speed locally:
+```
+vary={'E','Iapp',[0 10 20]};
+data=dsSimulate(s, 'compile_flag',1, 'parallel_flag',1, 'vary', vary);
+dsPlot(data);
+```
+
+Run a set of simulations on cluster with compilation:
+```
+dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag',1,...
+                   'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
+```
 
 ---
 ## predefined-populations
+
+Predefined populations are stored in text files (e.g., 'IB.pop') and 
+simulated by passing the file name to dsSimulate (e.g., dsSimulate('IB'))
+or by equating population equations to it in the DynaSim specification
+structure (see below).
+
+View the predefined population file:
+`[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
+
 
 ---
 ## multicompartment-neurons
