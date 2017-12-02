@@ -1,7 +1,7 @@
 DynaSim Demos
-
+---
 - [Lorenz equations with phase plot](#lorenz)
-
+---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
   or, download using git: `git clone https://github.com/dynasim/dynasim.git`
