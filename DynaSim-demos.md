@@ -7,12 +7,18 @@
 - [The DynaSim Graphical User Interface](#graphical-interface)
 - [Saving data from a set of simulations](#saving-data)
 - [Cluster and parallel computing (running sets of simulations in parallel)](#high-performance-computing)
+  - Cluster computing
+  - Parallel computing
+  - Compilation
 - [Modeling using predefined populations without writing equations](#predefined-populations)
 - [Multicompartment neurons](#multicompartment-neurons)
 - [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
 - [Delay differential equations](#delay-differential-equations)
 - [Poisson synaptic inputs](#poisson-inputs)
 - [Tips for efficient simulation](#efficient-simulation)
+- Detailed model examples
+  - PFC from DS02 (originally in NEURON)
+  - Loops for complex morphology (using data in NEURON-compatible format)
 
 ---
 
