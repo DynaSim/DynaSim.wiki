@@ -3,6 +3,17 @@
 - [Izhikevich neuron with noisy drive](#izhikevich)
 - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
 - [Sparse Pyramidal-Interneuron-Network-Gamma rhythm](#pyramidal-interneuron-network-gamma)
+- [Running sets of simulations varying model parameters](#varying-parameters)
+- [The DynaSim Graphical User Interface](#ping-gui)
+- [Saving data from a set of simulations](#save-data)
+- [Cluster and parallel computing (running sets of simulations in parallel)](#HPC)
+- [Modeling using predefined populations without writing equations](#predefined-populations)
+- [Multicompartment neurons](#multicompartment-neurons)
+- [Networks of integrate-and-fire neurons with axonal delays and refractory period](#LIF-networks)
+- [Delay differential equations](#DDEs)
+- [Poisson synaptic inputs](#poisson-inputs)
+- [Tips for efficient simulation](#efficient-simulation)
+
 ---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
@@ -256,6 +267,8 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 
 ![ping-vary](https://github.com/DynaSim/docs/blob/master/ping-vary.png)
 
+---
+## ping-gui
 Explore sPING in DynaSim GUI:
 
 `dynasim(s); % Display model "s" in the DynaSim GUI`
@@ -266,6 +279,35 @@ Notes:
 - DynaSim GUI is only supported in MATLAB at this time.
 - Launching the GUI without a model (i.e., by executing "dynasim") 
   will load a default demo network.
+
+---
+## save-data
+
+---
+## HPC
+(cluster computing, parallel computing)
+
+---
+## predefined-populations
+
+
+---
+## multicompartment neurons
+
+---
+## LIF-networks
+
+---
+## DDEs
+
+---
+## poisson-inputs
+
+---
+## efficient-simulation
+
+
+
 
 ---
 # More examples
