@@ -673,6 +673,7 @@ synaptic parameters
 
 Tips for efficient simulation
 
+```
 downsample_factor=10; % downsampling saves time by recording fewer time points
 compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
                       % Note: compilation is most beneficial when Npop>1.
@@ -685,6 +686,7 @@ eqns='dv/dt=@current+I; {iNa,iK}';
 data=dsSimulate(eqns,'vary',{'I',10},'downsample_factor',downsample_factor,...
   'compile_flag',compile_flag,'solver',solver,'dt',dt);
 dsPlot(data);
+```
 
 % sets of simulations:
 % multinode (on a cluster): cluster_flag=1;
