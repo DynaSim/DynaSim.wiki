@@ -301,10 +301,7 @@ vary={
   'E'   ,'Iapp',[0 10 20];      % amplitude of tonic input to E-cells
   'I->E','tauD',[5 10 15]       % inhibition decay time constant from I to E
   };
-dsSimulate(s, 'save_data_flag', 1, 'study_dir', 'demo_sPING_3',...
-                'vary', vary, 'verbose_flag', 1, 'parallel_flag',1);
-data=dsImport('demo_sPING_3');
-dsPlot(data);
+data=dsSimulate(s, 'vary', vary, 'parallel_flag',1);
 dsPlot(data,'plot_type','rastergram'); % <-- Figure 5 in DynaSim paper
 dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 ```
