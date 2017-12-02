@@ -1,6 +1,6 @@
 DynaSim Demos
 ---
-- [Lorenz equations with phase plot](#Lorenz-equations)
+- [Lorenz equations with phase plot](#Lorenz)
 ---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
@@ -33,7 +33,7 @@ cd(output_directory);
 Here we go!
 
 DEFINING AND SIMULATING MODELS
-# Lorenz equations
+# Lorenz
 Lorenz equations with phase plot
 
 DynaSim makes it easy to simulate arbitrary systems of ordinary
