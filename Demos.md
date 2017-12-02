@@ -68,3 +68,7 @@ Simulated data can be easily plotted using the resulting data structure:
 figure; plot(data.pop1_x,data.pop1_z); % <-- Figure 1 in DynaSim paper
 title('Lorenz equations'); xlabel('x'); ylabel('z')
 ```
+
+![lorenz](https://github.com/DynaSim/docs/blob/master/lorenz.png)
+
+Next demo...
