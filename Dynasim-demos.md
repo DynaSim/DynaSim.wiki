@@ -1,4 +1,3 @@
-DynaSim Demos
 ---
 - [Lorenz equations with phase plot](#lorenz)
 ---
