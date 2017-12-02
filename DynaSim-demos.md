@@ -6,10 +6,10 @@
   - [Sparse Pyramidal-Interneuron-Network-Gamma rhythm](#pyramidal-interneuron-network-gamma)
 - [DynaSim Graphical User Interface](#graphical-interface)
 - [Running sets of simulations varying model parameters](#varying-parameters)
-- [Saving data from a set of simulations](#saving-data)
-- [Cluster and parallel computing (running sets of simulations in parallel)](#high-performance-computing)
-  - Cluster computing
-  - Parallel computing
+- [Saving simulated data](#saving-data)
+- [High performance computing](#high-performance-computing)
+  - Cluster computing (running simulations on different nodes of a computer cluster)
+  - Parallel computing (running simulations on different cores of a computer)
   - Compilation
 - [Modeling using predefined populations without writing equations](#predefined-populations)
 - [Multicompartment neurons](#multicompartment-neurons)
