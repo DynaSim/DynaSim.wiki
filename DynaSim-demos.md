@@ -9,7 +9,7 @@
 - [Cluster and parallel computing (running sets of simulations in parallel)](#high-performance-computing)
 - [Modeling using predefined populations without writing equations](#predefined-populations)
 - [Multicompartment neurons](#multicompartment-neurons)
-- [Networks of integrate-and-fire neurons with axonal delays and refractory period](#LIF-networks)
+- [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
 - [Delay differential equations](#delay-differential-equations)
 - [Poisson synaptic inputs](#poisson-inputs)
 - [Tips for efficient simulation](#efficient-simulation)
@@ -295,7 +295,7 @@ Notes:
 ## multicompartment-neurons
 
 ---
-## LIF-networks
+## integrate-and-fire-networks
 
 ---
 ## delay-differential-equations
