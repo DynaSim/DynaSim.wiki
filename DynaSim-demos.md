@@ -238,10 +238,6 @@ data=dsSimulate(s);
 
 dsPlot(data); % <-- Figure 4 in DynaSim paper
 ```
-Notes: 
-- DynaSim GUI is only supported in MATLAB at this time.
-- Launching the GUI without a model (i.e., by executing "dynasim") 
-  will load a default demo network.
 
 ![ping-dynamics](https://github.com/DynaSim/docs/blob/master/ping-dynamics.png)
 
@@ -249,9 +245,56 @@ View the connection mechanism file:
 `[~,eqnfile]=dsLocateModelFiles('iAMPA.mech'); edit(eqnfile{1});`
 
 ---
+## graphical-interface
+Explore sPING in DynaSim GUI:
+
+`dynasim(s); % Display model "s" in the DynaSim GUI`
+
+![ping-gui](https://github.com/DynaSim/docs/blob/master/ping-gui.png)
+
+Notes: 
+- DynaSim GUI is only supported in MATLAB at this time.
+- Launching the GUI without a model (i.e., by executing "dynasim") 
+  will load a default demo network.
+
+---
 ## varying-parameters
 
-Vary two parameters (run a simulation for all combinations of values)
+RUNNING SETS OF SIMULATIONS
+
+'vary' indicates the variable to vary, the values it should take, and the
+object (population or connection) whose variable should be varied.
+
+Syntax 1: vary={{object, variable, value1},{object, variable, value2},...}
+  - this is useful for simulating an arbitrary set of parameter values
+Syntax 2: vary={object, variable, values; ...}
+  - this is useful for varying parameters systematically (described later)
+
+Izhikevich study of neuro-computational properties (using Syntax 1)
+Based on: http://www.izhikevich.org/publications/izhikevich.m
+```
+eqns={
+  'a=.02; b=.2; c=-65; d=6; I=14'
+  'dv/dt=.04*v^2+5*v+140-u+I; v(0)=-70'
+  'du/dt=a*(b*v-u); u(0)=-20'
+  'if(v>=30)(v=c;u=u+d)'
+  };
+P='pop1'; % name of population
+vary={
+  {P,'a',.02; P,'b',.2 ; P,'c',-50; P,'d',2;  P,'I',15} % tonic bursting
+  {P,'a',.01; P,'b',.2 ; P,'c',-65; P,'d',8;  P,'I',30} % spike frequency adaptation
+  {P,'a',.02; P,'b',.2 ; P,'c',-65; P,'d',6;  P,'I',7}  % spike latency
+  {P,'a',.03; P,'b',.25; P,'c',-52; P,'d',0;  P,'I',0}  % rebound burst
+  {P,'a',1;   P,'b',1.5; P,'c',-60; P,'d',0;  P,'I',-65}% bistability
+  {P,'a',.02; P,'b',1  ; P,'c',-55; P,'d',4;  P,'I',1}  % accomodation
+  {P,'a',-.02;P,'b',-1 ; P,'c',-60; P,'d',8;  P,'I',80} % inhibition-induced spiking
+  {P,'a',-.026;P,'b',-1; P,'c',-45; P,'d',0;  P,'I',70} % inhibition-induced bursting
+  };
+data=dsSimulate(eqns, 'time_limits',[0 250], 'vary',vary);
+dsPlot(data);
+```
+
+Vary two parameters (run a simulation for all combinations of values) using Syntax 2:
 ```
 vary={
   'E'   ,'Iapp',[0 10 20];      % amplitude of tonic input to E-cells
@@ -268,20 +311,45 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 ![ping-vary](https://github.com/DynaSim/docs/blob/master/ping-vary.png)
 
 ---
-## graphical-interface
-Explore sPING in DynaSim GUI:
-
-`dynasim(s); % Display model "s" in the DynaSim GUI`
-
-![ping-gui](https://github.com/DynaSim/docs/blob/master/ping-gui.png)
-
-Notes: 
-- DynaSim GUI is only supported in MATLAB at this time.
-- Launching the GUI without a model (i.e., by executing "dynasim") 
-  will load a default demo network.
-
----
 ## saving-data
+
+SAVING SIMULATED DATA
+
+How to: set 'save_data_flag' to 1 and (optionally) 'study_dir' to /path/to/outputs
+
+Save data from a single simulation
+
+Example using the previous sPING model:
+```
+data=dsSimulate(s,'save_data_flag',1,'study_dir','demo_sPING_1');
+```
+
+Loading the saved data from disk:
+```
+data=dsImport('demo_sPING_1');
+```
+
+Save data for a set of simulations:
+```
+% Specify what to vary
+vary={'E','Iapp',[0 10 20]}; % vary the amplitude of tonic input to E-cells
+data=dsSimulate(s, 'save_data_flag',1, 'study_dir','demo_sPING_2','vary',vary);
+```
+
+Load and plot the saved data:
+```
+data_from_disk = dsImport('demo_sPING_2');
+dsPlot(data_from_disk);
+dsPlot(data_from_disk,'variable','E_v');
+```
+
+Tip for saving large data files:
+- By default data is saved in compatible mode between Matlab and Octave ('matCompatibility_flag' set to 1, i.e., data is saved in '-v7' mat format).
+  - Unfortunately, '-v7' mat format is not able to save variables > 2GB.
+  - If compatible saving fails, data is saved in '-v7.3' format (Matlab), or in '-hdf5' format (Octave). This allows that data can be stored in all its integrity.
+- However, if any var > 2GB is anticipated, we strongly recommend to set 'matCompatibility_flag' manually to 0 to speed up data saving.
+Example using 'matCompatibility_flag' set to 0:
+data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');
 
 ---
 ## high-performance-computing
@@ -289,7 +357,6 @@ Notes:
 
 ---
 ## predefined-populations
-
 
 ---
 ## multicompartment-neurons
