@@ -32,8 +32,8 @@ cd(output_directory);
 
 Here we go!
 
-DEFINING AND SIMULATING MODELS
-# lorenz
+# DEFINING AND SIMULATING MODELS
+## lorenz
 Lorenz equations with phase plot
 
 DynaSim makes it easy to simulate arbitrary systems of ordinary
