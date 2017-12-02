@@ -4,8 +4,8 @@
   - [Izhikevich neuron with noisy drive](#izhikevich)
   - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
   - [Sparse Pyramidal-Interneuron-Network-Gamma rhythm](#pyramidal-interneuron-network-gamma)
-- [Running sets of simulations varying model parameters](#varying-parameters)
 - [The DynaSim Graphical User Interface](#graphical-interface)
+- [Running sets of simulations varying model parameters](#varying-parameters)
 - [Saving data from a set of simulations](#saving-data)
 - [Cluster and parallel computing (running sets of simulations in parallel)](#high-performance-computing)
   - Cluster computing
