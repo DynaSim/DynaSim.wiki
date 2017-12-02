@@ -4,13 +4,13 @@
 - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
 - [Sparse Pyramidal-Interneuron-Network-Gamma rhythm](#pyramidal-interneuron-network-gamma)
 - [Running sets of simulations varying model parameters](#varying-parameters)
-- [The DynaSim Graphical User Interface](#ping-gui)
-- [Saving data from a set of simulations](#save-data)
-- [Cluster and parallel computing (running sets of simulations in parallel)](#HPC)
+- [The DynaSim Graphical User Interface](#graphical-interface)
+- [Saving data from a set of simulations](#saving-data)
+- [Cluster and parallel computing (running sets of simulations in parallel)](#high-performance-computing)
 - [Modeling using predefined populations without writing equations](#predefined-populations)
 - [Multicompartment neurons](#multicompartment-neurons)
 - [Networks of integrate-and-fire neurons with axonal delays and refractory period](#LIF-networks)
-- [Delay differential equations](#DDEs)
+- [Delay differential equations](#delay-differential-equations)
 - [Poisson synaptic inputs](#poisson-inputs)
 - [Tips for efficient simulation](#efficient-simulation)
 
@@ -268,7 +268,7 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 ![ping-vary](https://github.com/DynaSim/docs/blob/master/ping-vary.png)
 
 ---
-## ping-gui
+## graphical-interface
 Explore sPING in DynaSim GUI:
 
 `dynasim(s); % Display model "s" in the DynaSim GUI`
@@ -281,10 +281,10 @@ Notes:
   will load a default demo network.
 
 ---
-## save-data
+## saving-data
 
 ---
-## HPC
+## high-performance-computing
 (cluster computing, parallel computing)
 
 ---
@@ -292,13 +292,13 @@ Notes:
 
 
 ---
-## multicompartment neurons
+## multicompartment-neurons
 
 ---
 ## LIF-networks
 
 ---
-## DDEs
+## delay-differential-equations
 
 ---
 ## poisson-inputs
