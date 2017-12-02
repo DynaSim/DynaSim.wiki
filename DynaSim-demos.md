@@ -267,10 +267,11 @@ object (population or connection) whose variable should be varied.
 
 Syntax 1: vary={{object, variable, value1},{object, variable, value2},...}
   - this is useful for simulating an arbitrary set of parameter values
+
 Syntax 2: vary={object, variable, values; ...}
   - this is useful for varying parameters systematically (described later)
 
-Izhikevich study of neuro-computational properties (using Syntax 1)
+Izhikevich study of neuro-computational properties (using Syntax 1). 
 Based on: http://www.izhikevich.org/publications/izhikevich.m
 ```
 eqns={
