@@ -145,8 +145,10 @@ data=dsSimulate(eqns);
 
 figure; plot(data.time,data.(data.labels{1}))
 xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley neuron')
+```
 
-% Equivalent Hodgkin-Huxley neuron with predefined mechanisms
+Equivalent Hodgkin-Huxley neuron with predefined mechanisms:
+```
 data=dsSimulate('dv/dt=10+@current/Cm; Cm=1; v(0)=-65; {iNa,iK}');
 
 figure; plot(data.time,data.(data.labels{1}))
