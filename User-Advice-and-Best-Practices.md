@@ -1,4 +1,13 @@
 ## Batch Cluster Simulation
+
+* solver='rk1'
+* downsample_factor=10
+* compile_flag=1
+* parallel_flag=1
+* one_solve_file_flag=1
+* sims_per_job=10
+
+more option notes:
 * set 'compile_flag' = 1 to compile m-files to executable for speed
 * set 'sims_per_job' > 1 to reduce proportional time spent starting matlab
 * use built-in solver for adaptive time steps
