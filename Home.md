@@ -3,15 +3,14 @@
 Learn about:
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
-  * [Tutorial script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
-  * How-to guides / demos
+  * Tutorials
+    * [Getting started](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
+    * High performance computing
+    * Multi-compartment and large network modeling
+  * Examples
     * Basic demos
       * [Markdown](https://github.com/DynaSim/Dynasim/wiki/Dynasim-demos)
       * [Script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
-    * Special cases
-      * Networks of multicompartment neurons
-      * Networks with online spike-timing-dependent plasticity
-      * High performance computing
   * [Function Reference](https://dynasim.github.io/docs/)
   * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices)
   * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A)
