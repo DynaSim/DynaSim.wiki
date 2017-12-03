@@ -4,13 +4,21 @@ Learn about:
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * Tutorials
-    * [Getting started](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
+    * [Getting started](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
     * High performance computing
     * Multi-compartment and large network modeling
   * Examples
-    * Basic demos
-      * [Markdown](https://github.com/DynaSim/Dynasim/wiki/Dynasim-demos)
-      * [Script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
+    * Integrate-and-fire networks with STDP
+    * Using the Poisson input mechanism
+    * Remixing predefined populations
+    * Delay differential equations
+    * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
+    * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
+    * [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
+    * [Repo: Prefrontal cortical network model](https://github.com/jsherfey/PFC_models)
+    * [Repo: Thalamic sleep spindles](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms)
+    * [dsDemos.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
+    * [dsTutorial.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
   * [Function Reference](https://dynasim.github.io/docs/)
   * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices)
   * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A)
