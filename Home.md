@@ -1,6 +1,7 @@
-### Welcome to the DynaSim wiki!
+## Welcome to the DynaSim wiki!
 
-Learn about:
+### Documentation
+
 * For users:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * Tutorials
@@ -34,3 +35,9 @@ Learn about:
   * [Unit Testing Test Template]()
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
   * [Cluster Usage](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
+
+### Mailing lists
+- Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
+- Join the [developer mailing list](https://groups.google.com/forum/#!forum/dynasim-developers) to participate in development discussion.
+
+Report issues [here](https://github.com/DynaSim/DynaSim/issues).
