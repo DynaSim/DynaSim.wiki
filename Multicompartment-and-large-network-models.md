@@ -31,7 +31,7 @@ Below is one approach to connecting cylindrical compartments into arbors with co
 % - DynaSim specification structure 'spec' with two compartments ('Es', 'Ed')
 % - Compartment dimensions stored in variables (ls, ds) and (ld, dd) for Es and Ed, respectively.
 
-% intercompartmental connections
+% Add intercompartmental connections to 'spec'
 Ri=1.5; % axial resistance [MOhm-um], Ri=150 Ohm-cm
 % collect relevant info
 compartments={'Es' 'Ed'};  % list of names for compartments (or populations) in the specification structure
