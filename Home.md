@@ -11,11 +11,11 @@
   * Examples
     * [Using the Poisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
     * [Remixing predefined populations](https://github.com/DynaSim/DynaSim/wiki/Remixing-predefined-populations)
+    * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
     * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
     * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
     * [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
-    * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * [Cortical network with multicompartment neurons](https://github.com/jsherfey/PFC_models) (repository)
     * [Thalamic alpha rhythm](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
     * [dsDemos.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
