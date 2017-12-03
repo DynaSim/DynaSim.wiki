@@ -1,5 +1,5 @@
-Compartments can be specified using the "populations" field or the
-"compartments" field; the latter is an alias for the former; it was
+Compartments can be specified using the "`populations`" field or the
+"`compartments`" field; the latter is an alias for the former; it was
 added for conceptual clarity in the model specification.
 
 Excitatory cell S driving two-comparmtent E-cell:
@@ -22,16 +22,18 @@ dsPlot(d);
 
 For more examples that include compartmental dimensions/geometry, see
 https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_PFC_neurons/Multicompartment_PFC_neurons.m
+- This script walks through the DynaSim implementation of a NEURON model including 2-compartment pyramidal cells and fast spiking interneurons.
+- It also demonstrates using for-loops to construct more complex dendritic morphologies.
 
-TODO: Add example with morpho data in NEURON-compatible format.
+Below is one approach to connecting dendritic compartments into arbors with complex morphologies. It demonstrates the implementation of bidirectional axial current flows between compartments '`Ed`' and '`Es`'; it can be extended to connecting larger sets of compartments by adding elements for each axial current to the variables `compartments`, `lengths`, `diameters`, and `connections`. The same approach can be used to connect large sets of populations into large networks.
 ```
 % intercompartmental connections
 Ri=1.5; % axial resistance [MOhm-um], Ri=150 Ohm-cm
 % collect relevant info
-compartments={'Es' 'Ed'};
-lengths     =[ls   ld];
-diameters   =[ds   dd];
-connections={[1 2],[2 1]};
+compartments={'Es' 'Ed'};  % list of names for compartments (or populations) in the specification structure
+lengths     =[ls   ld];    % cylinder lengths for the elements of "compartments"
+diameters   =[ds   dd];    % cylinder diameters for the elements of "compartments"
+connections={[1 2],[2 1]}; % directed connections with indices into the variable "compartments". e.g.) [1 2] means to connect the first element of "compartments" to the second element of "compartments".
 % add connections to specification
 for c=1:length(connections)
   src=connections{c}(1);
