@@ -5,29 +5,10 @@ Contents:
 - [Compilation](#compilation)
 - [Tips for efficient simulation](#tips)
 
-Prepare PING model:
+Prepare model specification:
 ```
-% define equations of cell model (same for E and I populations)
-eqns='dv/dt=Iapp+@current+noise*randn(1,N_pop); Iapp=0; noise=0';
-
-% create DynaSim specification structure
-s=[];
-s.populations(1).name='E';
-s.populations(1).size=80;
-s.populations(1).equations=eqns;
-s.populations(1).mechanism_list={'iNa','iK'};
-s.populations(1).parameters={'Iapp',5,'gNa',120,'gK',36,'noise',40};
-s.populations(2).name='I';
-s.populations(2).size=20;
-s.populations(2).equations=eqns;
-s.populations(2).mechanism_list={'iNa','iK'};
-s.populations(2).parameters={'Iapp',0,'gNa',120,'gK',36,'noise',10};
-s.connections(1).direction='I->E';
-s.connections(1).mechanism_list={'iGABAa'};
-s.connections(1).parameters={'tauD',10,'gSYN',.1};
-s.connections(2).direction='E->I';
-s.connections(2).mechanism_list={'iAMPA'};
-s.connections(2).parameters={'tauD',2,'gSYN',.1};
+eqns='dv/dt=@current+I; {iNa,iK}; I=10';
+vary={'I',[0 10 20]};
 ```
 
 ## parallel-computing
@@ -53,8 +34,6 @@ Execute the following cluster examples from a login node:
 
 Run three simulations in parallel jobs and save the simulated data:
 ```
-eqns='dv/dt=@current+I; {iNa,iK}';
-vary={'','I',[0 10 20]};
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_1',...
                  'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
 ```
@@ -71,8 +50,6 @@ dsPlot(data);
 
 Repeat but also save plotted data:
 ```
-eqns='dv/dt=@current+I; {iNa,iK}';
-vary={'','I',[0 10 20]};
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_2',...
                    'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1,...
                    'plot_functions',@dsPlot);
@@ -81,8 +58,6 @@ dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_2',...
 
 Save multiple plots and pass custom options to each plotting function:
 ```
-eqns='dv/dt=@current+I; {iNa,iK}';
-vary={'','I',[0 10 20]};
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_3',...
                    'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1,...
                    'plot_functions',{@dsPlot,@dsPlot},...
@@ -114,18 +89,17 @@ it is run and is significantly faster on subsequent runs.
 Run local simulation with compilation:
 ```
 tic
-data=dsSimulate(s, 'compile_flag',1);
+data=dsSimulate(eqns, 'compile_flag',1);
 toc
 % Now run again:
 tic
-data=dsSimulate(s, 'compile_flag',1);
+data=dsSimulate(eqns, 'compile_flag',1);
 toc
 ```
 
 Combine compilation and parallelization to maximize computational speed locally:
 ```
-vary={'E','Iapp',[0 10 20]};
-data=dsSimulate(s, 'compile_flag',1, 'parallel_flag',1, 'vary', vary);
+data=dsSimulate(eqns, 'compile_flag',1, 'parallel_flag',1, 'vary', vary);
 dsPlot(data);
 ```
 
@@ -144,8 +118,6 @@ compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent
                       % Note: compilation is most beneficial when Npop>1.
 solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
 dt=.01;               % increase time step as long as solution converges
-
-eqns='dv/dt=@current+10; {iNa,iK}';
 
 % run and compile MEX file
 data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
