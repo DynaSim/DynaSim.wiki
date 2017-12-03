@@ -9,7 +9,7 @@ Learn about:
     * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   * Examples
     * [Using the Poisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
-    * Remixing predefined populations
+    * [Remixing predefined populations](https://github.com/DynaSim/DynaSim/wiki/Remixing-predefined-populations)
     * Delay differential equations
     * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
     * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
