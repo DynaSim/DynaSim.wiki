@@ -50,7 +50,7 @@ RUNNING SIMULATIONS ON A COMPUTER CLUSTER
 
 How to: set 'cluster_flag' to 1
 
-Requirement: you must be logged on to a cluster running Sun Grid Engine (i.e., uses `qsub` command).
+Requirement: you must be logged on to a cluster running Sun Grid Engine (i.e., with `qsub` command).
 
 Execute the following cluster examples from a login node:
 
