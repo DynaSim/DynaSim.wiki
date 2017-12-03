@@ -24,7 +24,7 @@ For more examples that include compartmental dimensions/geometry, see
 https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_PFC_neurons/Multicompartment_PFC_neurons.m
 
 TODO: Add example with morpho data in NEURON-compatible format.
-
+```
 % intercompartmental connections
 Ri=1.5; % axial resistance [MOhm-um], Ri=150 Ohm-cm
 % collect relevant info
@@ -49,3 +49,4 @@ end
 % s->d: g12(dd/2,ld,ds/2,ls)*(pi*ld*dd)
 % Units: [Ri]=MOhm*um, [r]=[L]=um, then [g12]=uS/um2 and [gCOM]=uS. Ra=1/gCOM
 % Reference: https://en.wikipedia.org/wiki/Compartmental_modelling_of_dendrites
+```
