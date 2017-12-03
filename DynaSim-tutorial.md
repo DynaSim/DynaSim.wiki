@@ -1,9 +1,9 @@
 ---
 - Introductory examples
-  - [Lorenz equations with phase plot](#lorenz)
+  - [Lorenz equations](#lorenz)
   - [Izhikevich neuron with noisy drive](#izhikevich)
   - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
-  - [Sparse Pyramidal-Interneuron-Network-Gamma rhythm](#pyramidal-interneuron-network-gamma)
+  - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
 - [DynaSim Graphical User Interface](#graphical-interface)
 - [Running sets of simulations varying model parameters](#varying-parameters)
 - [Saving simulated data](#saving-data)
