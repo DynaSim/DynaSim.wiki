@@ -61,8 +61,8 @@ eqns={
 data=dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
 ```
 options:
-`tspan`: time limits on integration [ms]. 
-`solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
+- `tspan`: time limits on integration [ms]. 
+- `solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
 
 All models are numerically integrated using a DynaSim solver function
 created uniquely for a given model and stored in a directory named
