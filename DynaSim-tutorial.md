@@ -13,15 +13,15 @@
   - Compilation
   - [Tips for efficient simulation](#efficient-simulation)
 - More examples
-  - [Multi-compartment neurons](#multicompartment-neurons)
-  - [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
   - [Delay differential equations](#delay-differential-equations)
+  - [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
+  - [Multi-compartment neurons](#multicompartment-neurons)
   - [Modeling using predefined populations without writing equations](#predefined-populations)
   - [Poisson synaptic inputs](#poisson-inputs)
-  - [Reaction-diffusion equations](#reaction-diffusion)
   - Complex models
     - PFC network with two-compartment PY cells from DS02 (originally in NEURON)
     - Loops for complex morphology (using data in NEURON-compatible format)
+  - [Reaction-diffusion equations](#reaction-diffusion)
 
 ---
 
