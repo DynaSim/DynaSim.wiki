@@ -59,7 +59,7 @@ Run three simulations in parallel jobs and save the simulated data:
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_1',...
                  'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
 ```
-Tips for checking job status:
+Tips for checking job status from within Matlab:
 ```
 !qstat -u <YOUR_USERNAME>
 !cat ~/batchdirs/demo_cluster_1/pbsout/sim_job1.out
