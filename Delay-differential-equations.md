@@ -8,8 +8,8 @@ the specification.mechanisms field.
 ```
 ampa_with_delay={
   'gSYN=.1; ESYN=0; tauD=2; tauR=0.4; delay=20'
-  'netcon=ones(N_pre,N_post)' % connectivity matrix
-  'ISYN(V,s)=-gSYN.*(s*netcon).*(V-ESYN)' % synaptic current
+  'netcon=ones(N_pre,N_post)'                                         % connectivity matrix
+  'ISYN(V,s)=-gSYN.*(s*netcon).*(V-ESYN)'                             % synaptic current
   'ds/dt=-s./tauD+((1-s)/tauR).*(1+tanh(V_pre(t-delay)/10)); s(0)=.1' % gate with 20ms delay
   '@current += ISYN(V_post,s)'
 };
