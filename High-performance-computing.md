@@ -7,8 +7,8 @@ Contents:
 
 Prepare model specification:
 ```
-eqns='dv/dt=@current+I; {iNa,iK}; I=10';
-vary={'I',[0 10 20]};
+eqns='dv/dt=@current+I; {iNa,iK}; I=10'; % Hodgkin-Huxley neuron
+vary={'I',[0 10 20]};                    % parameter space to explore
 ```
 
 ## parallel-computing
