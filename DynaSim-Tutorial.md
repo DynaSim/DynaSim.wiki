@@ -23,6 +23,8 @@
     - Loops for complex morphology (using data in NEURON-compatible format)
   - [Reaction-diffusion equations](#reaction-diffusion)
 
+This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
+
 ---
 
 Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
