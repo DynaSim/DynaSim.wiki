@@ -58,10 +58,10 @@ eqns={
   'dy/dt=r*x-y-x*z; y(0)=2'
   'dz/dt=-b*z+x*y;  z(0)=.5'
 };
-data=dsSimulate(eqns, 'time_limits',[0 100], 'solver','rk4');
+data=dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
 ```
 options:
-`time_limits`: time limits on integration [ms]. 
+`tspan`: time limits on integration [ms]. 
 `solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
 
 All models are numerically integrated using a DynaSim solver function
@@ -104,7 +104,7 @@ eqns={
   'monitor I'                            % indicate to store applied input during simulation
   'monitor w(t)=u.*v'                    % defining a function of state variables to monitor (note that monitor expressions follow Matlab's syntax)
 };
-data=dsSimulate(eqns, 'time_limits',[0 1000]);
+data=dsSimulate(eqns, 'tspan',[0 1000]);
 
 % plot the simulated voltage and monitored input function
 figure; % <-- Figure 2 in DynaSim paper
@@ -173,7 +173,7 @@ xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley ne
 Example of a bursting neuron model using three predefined current mechanisms
 ```
 eqns='dv/dt=Iapp+@current; {iNaF,iKDR,iM}; Iapp=5; gNaF=100; gKDR=5; gM=1.5; v(0)=-70';
-data=dsSimulate(eqns, 'time_limits',[0 200]);
+data=dsSimulate(eqns, 'tspan',[0 200]);
 figure; plot(data.time,data.(data.labels{1})) % <-- Figure 3 in DynaSim paper
 xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley-type intrinsically bursting neuron')
 ```
@@ -182,7 +182,7 @@ xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley-ty
 Example of the same bursting neuron using a predefined population
 ```
 eqns='IB'; % file name of predefined model of intrinsically bursting (IB) neuron
-data=dsSimulate(eqns, 'vary',{'IB','Iapp',5}, 'time_limits',[0 200]);
+data=dsSimulate(eqns, 'vary',{'IB','Iapp',5}, 'tspan',[0 200]);
 figure; plot(data.time,data.(data.labels{1}))
 xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Predefined Intrinsically Bursting neuron')
 ```
@@ -288,7 +288,7 @@ vary={
   {P,'a',-.02;P,'b',-1 ; P,'c',-60; P,'d',8;  P,'I',80} % inhibition-induced spiking
   {P,'a',-.026;P,'b',-1; P,'c',-45; P,'d',0;  P,'I',70} % inhibition-induced bursting
   };
-data=dsSimulate(eqns, 'time_limits',[0 250], 'vary',vary);
+data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary);
 dsPlot(data);
 ```
 
