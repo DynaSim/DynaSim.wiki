@@ -36,7 +36,7 @@ For running sets of simulations, DynaSim offers options for running them in para
 ## parallel-computing
 PARALLEL COMPUTING USING MULTIPLE CORES
 
-How to: set 'parallel_flag' to 1
+How to: set `parallel_flag` to 1
 
 Requirement: Parallel Processing toolbox
 
@@ -48,7 +48,7 @@ data=dsSimulate(eqns, 'time_limits',[0 250], 'vary',vary, 'parallel_flag',1);
 ## cluster-computing
 RUNNING SIMULATIONS ON A COMPUTER CLUSTER
 
-How to: set 'cluster_flag' to 1
+How to: set `cluster_flag` to 1
 
 Requirement: you must be running Matlab on a cluster node with Sun Grid Engine (i.e., recognizing the `qsub` command).
 
