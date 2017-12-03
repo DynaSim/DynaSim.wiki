@@ -12,22 +12,7 @@ This tutorial and code is also available as an [executable script](https://githu
 
 ---
 
-Download DynaSim toolbox as [Zip file](https://github.com/DynaSim/DynaSim/archive/master.zip), or download using git: `git clone https://github.com/dynasim/dynasim.git`.
-
-Sign up for the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users).
-
-Tip: In Matlab, you can obtain more information associated with any function "FUNCTION_NAME"
-by entering "help FUNCTION_NAME" in the command window. Use the "See also" list
-at the end of the help section to browse through related help documentation.
-
-Add DynaSim to path if it's not already there:
-```
-if exist('setupDynaSimPath','file')
-    setupDynaSimPath;
-else
-    error('Add the DynaSim folder to the MATLAB path - e.g.) addpath(genpath(''/path/to/dynasim''))');
-end
-```
+First, [install DynaSim](https://github.com/DynaSim/DynaSim/wiki/Installation).
 
 Set where to save outputs:
 
