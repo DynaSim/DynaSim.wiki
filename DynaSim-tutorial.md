@@ -13,7 +13,7 @@
   - Compilation
   - [Tips for efficient simulation](#efficient-simulation)
 - More examples
-  - [Multicompartment neurons](#multicompartment-neurons)
+  - [Multi-compartment neurons](#multicompartment-neurons)
   - [Networks of integrate-and-fire neurons with axonal delays and refractory period](#integrate-and-fire-networks)
   - [Delay differential equations](#delay-differential-equations)
   - [Modeling using predefined populations without writing equations](#predefined-populations)
