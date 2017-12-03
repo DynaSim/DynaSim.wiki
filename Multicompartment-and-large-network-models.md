@@ -2,7 +2,7 @@ Compartments can be specified using the "`populations`" field or the
 "`compartments`" field; the latter is an alias for the former; it was
 added for conceptual clarity in the model specification.
 
-Excitatory cell S driving two-comparmtent E-cell:
+Excitatory cell S driving the dendrite of a two-comparmtent E-cell:
 ```
 s=[];
 s.populations(1).name='S';
