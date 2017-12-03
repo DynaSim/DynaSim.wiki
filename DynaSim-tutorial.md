@@ -12,10 +12,9 @@ This tutorial and code is also available as an [executable script](https://githu
 
 ---
 
-Download DynaSim toolbox from https://github.com/dynasim/dynasim. 
-  or, download using git: `git clone https://github.com/dynasim/dynasim.git`
+Download DynaSim toolbox as [Zip file](https://github.com/DynaSim/DynaSim/archive/master.zip), or download using git: `git clone https://github.com/dynasim/dynasim.git`.
 
-Sign up for user mailing list at: https://groups.google.com/forum/#!forum/dynasim-users.
+Sign up for the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users).
 
 Tip: In Matlab, you can obtain more information associated with any function "FUNCTION_NAME"
 by entering "help FUNCTION_NAME" in the command window. Use the "See also" list
@@ -30,10 +29,12 @@ else
 end
 ```
 
-Set where to save outputs
+Set where to save outputs:
+
 ```output_directory = dsGetConfig('demos_path');```
 
-move to root directory where outputs will be saved
+Move to root directory where outputs will be saved:
+
 ```
 mkdir(output_directory);
 cd(output_directory);
@@ -84,7 +85,7 @@ title('Lorenz equations'); xlabel('x'); ylabel('z')
 
 Izhikevich neuron with noisy drive
 
-Reference: p274 of "Dynamical Systems in Neuroscience" by Izhikevich.
+Reference: p274 of "[Dynamical Systems in Neuroscience](https://mitpress.mit.edu/books/dynamical-systems-neuroscience)" by [Eugene Izhikevich](https://www.izhikevich.org/).
 
 The DynaSim data structure always contains the model state variables,
 time vector, and a copy of the DynaSim model structure that was
@@ -345,11 +346,3 @@ Tip for saving large data files:
 Example using 'matCompatibility_flag' set to 0:
 data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');
 
----
-# Technical details
-
-![dynasim-structures](https://github.com/DynaSim/docs/blob/master/dynasim-structures.png)
-
-![specification-and-model-structures](https://github.com/DynaSim/docs/blob/master/specification-and-model-structures.png)
-
-![single-simulation-workflow](https://github.com/DynaSim/docs/blob/master/single-simulation-workflow.png)
