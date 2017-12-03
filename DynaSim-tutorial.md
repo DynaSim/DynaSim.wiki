@@ -10,7 +10,6 @@
 - More examples
   - [Delay differential equations](#delay-differential-equations)
   - [Modeling using predefined populations without writing equations](#predefined-populations)
-  - [Poisson synaptic inputs](#poisson-inputs)
   - Complex models
     - PFC network with two-compartment PY cells from DS02 (originally in NEURON)
     - Loops for complex morphology (using data in NEURON-compatible format)
@@ -461,32 +460,6 @@ s.mechanisms(1).equations=ampa_with_delay;
 data=dsSimulate(s,'time_limits',[0 100]);
 figure; plot(data.time,data.HH_V);
 ```
-
----
-## poisson-inputs
-
-Poisson synaptic inputs
-
-```
-eqns='dV/dt=@current; {iNa,iK,iPoisson}; V(0)=-65; DC=2000; gext=.01';
-data=dsSimulate(eqns,'time_limits',[0 1000]);
-dsPlot(data,'variable',{'V','gPoisson'});
-```
-REFERENCE (default iPoisson parameters):
-
-poisson parameters:
-- baseline=0;     % sp/s, baseline rate
-- DC=2000;        % sp/s, steady component of the signal
-- AC=0;           % sp/s, oscillatory component of the signal
-- f=0;            % Hz, modulation frequency of the signal
-- phi=0;          % radians, phase at which the signal begins
-- onset=0;        % ms, start time of signal
-- offset=inf;     % ms, stop time of signal
-
-synaptic parameters
-- gext=.01;       % max synaptic conductance
-- Eext=0;         % mV, synaptic reversal potential
-- tau=2;          % ms, synaptic time constant
 
 ---
 ## reaction-diffusion
