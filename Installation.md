@@ -18,6 +18,6 @@ Installing DynaSim is VERY easy! Just follow these steps:
         - Example: If I downloaded the DynaSim code to `/home/austin/Dropbox/DynaSim`, then I would add the following to the `startup.m` file: `addpath(genpath(fullfile('/home/austin/Dropbox/DynaSim')`
         - IMPORTANT: Make sure that your startup file DOES NOT change the current directory (i.e., no uses of `cd` to change directory). This prevents problems during submission of batch jobs on a cluster.
 
-Optional: If you want to use your own models/mechanisms, you can put them inside the `models/personal` folder inside the  DynaSim code folder, or inside any folder on the MATLAB path. Alternatively, store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory.
+Optional: If you want to use your own models/mechanisms, you can put them inside the `models/personal` folder inside the  DynaSim code folder, or inside any folder on the MATLAB path. Recommended practice: store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory.
 
 That's it! This should work identically on your local computer AND the SCC cluster.
