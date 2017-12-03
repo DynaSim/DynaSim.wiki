@@ -18,7 +18,7 @@ For running a single simulation, consider adjusting these simulator options:
 ```
 downsample_factor=10; % downsampling saves time by recording fewer time points
 solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
-dt=.01;               % increase time step as long as solution converges
+dt=.01;               % you can increase time step as long as solution converges
 compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
                       % Note: compilation is most beneficial when Npop>1.
 
