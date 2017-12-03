@@ -16,7 +16,7 @@ Learn about:
     * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
     * [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
     * [Prefrontal cortical network model](https://github.com/jsherfey/PFC_models) (repository)
-    * [Thalamic sleep spindles](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
+    * [Thalamic alpha rhythm](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
     * [dsDemos.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
     * [dsTutorial.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
   * [Function Reference](https://dynasim.github.io/docs/)
