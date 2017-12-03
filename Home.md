@@ -18,7 +18,6 @@
     * [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
     * [Cortical network with multicompartment neurons](https://github.com/jsherfey/PFC_models) (repository)
     * [Thalamic alpha rhythm](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
-    * [dsDemos.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
     * [dsTutorial.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsTutorial.m)
   * [Function Reference](https://dynasim.github.io/docs/)
   * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices) (needs improvement)
