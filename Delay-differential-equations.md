@@ -25,3 +25,5 @@ s.mechanisms(1).equations=ampa_with_delay;
 data=dsSimulate(s,'time_limits',[0 100]);
 figure; plot(data.time,data.HH_V);
 ```
+
+An example integrate-and-fire network with axonal delays can be found [here](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks).
