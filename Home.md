@@ -5,16 +5,16 @@ Learn about:
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * Tutorials
     * [Getting started](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
-    * High performance computing
+    * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
     * Multi-compartment and large network modeling
   * Examples
-    * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * Using the Poisson input mechanism
     * Remixing predefined populations
     * Delay differential equations
     * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
     * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
     * [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
+    * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * [Prefrontal cortical network model](https://github.com/jsherfey/PFC_models) (repository)
     * [Thalamic alpha rhythm](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
     * [dsDemos.m](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m)
