@@ -27,6 +27,10 @@ https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_P
 
 Below is one approach to connecting cylindrical compartments into arbors with complex morphologies. As presented, it demonstrates the implementation of bidirectional axial currents between compartments `Ed` and `Es`; it can be extended to connecting larger sets of compartments by adding elements for each compartment to the variables `compartments`, `lengths`, and `diameters`, as well as adding elements for each inter-compartmental connection (i.e.,  axial current) to the variable `connections`.
 ```
+% Given: 
+% - DynaSim specification structure 'spec' with two compartments ('Es', 'Ed')
+% - Compartment dimensions stored in variables (ls, ds) and (ld, dd) for Es and Ed, respectively.
+
 % intercompartmental connections
 Ri=1.5; % axial resistance [MOhm-um], Ri=150 Ohm-cm
 % collect relevant info
