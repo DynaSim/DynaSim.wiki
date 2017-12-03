@@ -18,6 +18,7 @@
   - [Delay differential equations](#delay-differential-equations)
   - [Modeling using predefined populations without writing equations](#predefined-populations)
   - [Poisson synaptic inputs](#poisson-inputs)
+  - [Reaction-diffusion equations](#reaction-diffusion)
   - Complex models
     - PFC network with two-compartment PY cells from DS02 (originally in NEURON)
     - Loops for complex morphology (using data in NEURON-compatible format)
@@ -691,6 +692,21 @@ dsPlot(data);
 For sets of simulations:
 - multinode (on a cluster): cluster_flag=1;
 - multicore (local simulation): parallel_flag=1;
+
+---
+## reaction-diffusion
+
+Reaction-diffusion equations
+```
+s=[];
+s.pops.size=[300 300];
+s.pops.equations={'dA/dt=    del2(A)-A.*B.^2+.022*(1-A); A(0)=A_IC'
+                  'dB/dt=0.5*del2(B)+A.*B.^2-.073*B;     B(0)=B_IC'
+                  'A_IC=ones(Npop)'
+                  'B_IC=zeros(Npop); B_IC(150,125:175)=1'};
+data=dsSimulate(s,'dt',.25,'tspan',[0 4000],'solver','rk1','verbose_flag',1);
+dsPlot2D(data);
+```
 
 ---
 # More examples
