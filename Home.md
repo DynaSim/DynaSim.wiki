@@ -23,6 +23,7 @@ Learn about:
   * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices) (needs improvement)
   * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A) (needs improvement)
 * For developers:
+  * [How DynaSim works](https://github.com/DynaSim/DynaSim/wiki/Technical-details)
   * [CI Status](https://github.com/DynaSim/DynaSim/wiki/CI-Status)
   * [Code Logic Diagram](https://dynasim.github.io/docs/graph.png)
   * [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
