@@ -22,7 +22,6 @@ dt=.01;               % you can increase time step as long as solution converges
 compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
                       % Note: compilation is most beneficial when Npop>1.
 
-% run and compile MEX file
 data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
   'compile_flag',compile_flag,'solver',solver,'dt',dt);
 dsPlot(data);
