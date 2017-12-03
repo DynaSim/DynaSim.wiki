@@ -8,7 +8,7 @@ Learn about:
     * High performance computing
     * Multi-compartment and large network modeling
   * Examples
-    * Integrate-and-fire networks with STDP
+    * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * Using the Poisson input mechanism
     * Remixing predefined populations
     * Delay differential equations
