@@ -50,7 +50,7 @@ for c=1:length(connections)
   spec.connections(c).parameters={'gCOM',gCOM};
 end
 
-% equivalent gCOM calculation for coupling from 2 to 1:
+% alternative calculation for asymmetric and heterogeneous coupling strength (gCOM):
 % g12=@(r1,L1,r2,L2)(r1*r2^2)/(Ri*L1*(L1*r2^2+L2*r1^2));
 % gCOM=g12*(surface area)=g12*(2*pi*r1*L1)
 % d->s: g12(ds/2,ls,dd/2,ld)*(pi*ls*ds)
