@@ -98,7 +98,7 @@ or custom functions.
 ## compilation
 COMPILATION
 
-How to: set 'compile_flag' to 1
+How to: set `compile_flag` to 1
 
 Requirement: MATLAB Coder Toolbox
 
