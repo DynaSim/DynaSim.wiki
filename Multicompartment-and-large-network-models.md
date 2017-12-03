@@ -1,8 +1,8 @@
-Compartments can be specified using the "`populations`" field or the
-"`compartments`" field; the latter is an alias for the former; it was
+Compartments can be specified using the `populations` field or the
+`compartments` field; the latter is an alias for the former; it was
 added for conceptual clarity in the model specification.
 
-Excitatory cell S driving the dendrite of a two-comparmtent E-cell:
+Excitatory cell `S` driving the dendrite (`Edend`) of a two-comparmtent E-cell:
 ```
 s=[];
 s.populations(1).name='S';
@@ -25,7 +25,7 @@ https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_P
 - This script walks through the DynaSim implementation of a NEURON model including 2-compartment pyramidal cells and fast spiking interneurons.
 - It also demonstrates using for-loops to construct more complex dendritic morphologies.
 
-Below is one approach to connecting cylindrical compartments into arbors with complex morphologies. It demonstrates the implementation of bidirectional axial current flows between compartments '`Ed`' and '`Es`'; it can be extended to connecting larger sets of compartments by adding elements for each axial current to the variables `compartments`, `lengths`, `diameters`, and `connections`. The same for-loop approach can be used to connect large sets of populations into large networks; however, the calculation of `gCOM` should be updated as appropriate.
+Below is one approach to connecting cylindrical compartments into arbors with complex morphologies. It demonstrates the implementation of bidirectional axial current flows between compartments `Ed` and `Es`; it can be extended to connecting larger sets of compartments by adding elements for each axial current to the variables `compartments`, `lengths`, `diameters`, and `connections`. The same for-loop approach can be used to connect large sets of populations into large networks; however, the calculation of `gCOM` should be updated as appropriate.
 ```
 % intercompartmental connections
 Ri=1.5; % axial resistance [MOhm-um], Ri=150 Ohm-cm
