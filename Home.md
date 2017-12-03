@@ -6,7 +6,7 @@ Learn about:
   * Tutorials
     * [Getting started](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
     * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
-    * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-neurons)
+    * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   * Examples
     * Using the Poisson input mechanism
     * Remixing predefined populations
