@@ -1,6 +1,6 @@
 
 Contents:
-- [Parallel Computing](#parallel-computing)
+- [Parallel computing](#parallel-computing)
 - [Cluster computing](#cluster-computing)
 - [Compilation](#compilation)
 - [Tips for efficient simulation](#tips)
