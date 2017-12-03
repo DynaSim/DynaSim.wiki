@@ -346,21 +346,6 @@ Example using 'matCompatibility_flag' set to 0:
 data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');
 
 ---
-## reaction-diffusion
-
-Reaction-diffusion equations
-```
-s=[];
-s.pops.size=[300 300];
-s.pops.equations={'dA/dt=    del2(A)-A.*B.^2+.022*(1-A); A(0)=A_IC'
-                  'dB/dt=0.5*del2(B)+A.*B.^2-.073*B;     B(0)=B_IC'
-                  'A_IC=ones(Npop)'
-                  'B_IC=zeros(Npop); B_IC(150,125:175)=1'};
-data=dsSimulate(s,'dt',.25,'tspan',[0 4000],'solver','rk1','verbose_flag',1);
-dsPlot2D(data);
-```
-
----
 # Technical details
 
 ![dynasim-structures](https://github.com/DynaSim/docs/blob/master/dynasim-structures.png)
