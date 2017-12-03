@@ -1,0 +1,27 @@
+Delay differential equations (e.g., axonal delays in network of HH neurons)
+
+This example demonstrates (1) creating delay differential  equations with
+X_pre(t-delay), and (2) defining mechanisms (e.g., iampa) in the same
+script as the full model specification and storing them using
+the specification.mechanisms field.
+
+```
+ampa_with_delay={
+  'gSYN=.1; ESYN=0; tauD=2; tauR=0.4; delay=20'
+  'netcon=ones(N_pre,N_post)'
+  'ISYN(X,s)=gSYN.*(s*netcon).*(X-ESYN)'
+  'ds/dt=-s./tauD+((1-s)/tauR).*(1+tanh(X_pre(t-delay)/10)); s(0)=.1' % 20ms delay
+  '@current += -ISYN(X_post,s)'
+};
+
+s=[];
+s.populations(1).name='HH';
+s.populations(1).equations='dV/dt=@current+10*(t<50);{iNa,iK};V(0)=-65';
+s.connections(1).direction='HH->HH';
+s.connections(1).mechanism_list='iampa';
+s.connections(1).parameters={'gSYN',.1};
+s.mechanisms(1).name='iampa';
+s.mechanisms(1).equations=ampa_with_delay;
+data=dsSimulate(s,'time_limits',[0 100]);
+figure; plot(data.time,data.HH_V);
+```
