@@ -1,15 +1,38 @@
 
 Contents:
+- [Tips for efficient simulation](#tips)
 - [Parallel computing](#parallel-computing)
 - [Cluster computing](#cluster-computing)
 - [Compilation](#compilation)
-- [Tips for efficient simulation](#tips)
 
 Prepare model specification:
 ```
 eqns='HH.pop';                % predefined Hodgkin-Huxley neuron
 vary={'HH','Iapp',[0 10 20]}; % parameter space to explore
 ```
+
+## tips
+Tips for efficient simulation
+
+For running a single simulation, consider adjusting these simulator options:
+```
+downsample_factor=10; % downsampling saves time by recording fewer time points
+compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
+                      % Note: compilation is most beneficial when Npop>1.
+solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
+dt=.01;               % increase time step as long as solution converges
+
+% run and compile MEX file
+data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
+  'compile_flag',compile_flag,'solver',solver,'dt',dt);
+dsPlot(data);
+```
+
+Using compilation is often advantageous, as discussed [below](#compilation).
+
+For running sets of simulations, DynaSim offers options for running them in parallel using either
+- [Multiple cores on a single computer](#parallel-computing) by setting `parallel_flag` to 1.
+- [Multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
 
 ## parallel-computing
 PARALLEL COMPUTING USING MULTIPLE CORES
@@ -108,23 +131,3 @@ Run a set of simulations on cluster with compilation:
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag',1,...
                  'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
 ```
-
-## tips
-Tips for efficient simulation
-
-```
-downsample_factor=10; % downsampling saves time by recording fewer time points
-compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
-                      % Note: compilation is most beneficial when Npop>1.
-solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
-dt=.01;               % increase time step as long as solution converges
-
-% run and compile MEX file
-data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
-  'compile_flag',compile_flag,'solver',solver,'dt',dt);
-dsPlot(data);
-```
-
-For sets of simulations:
-- multinode (on a cluster): cluster_flag=1;
-- multicore (local simulation): parallel_flag=1;
