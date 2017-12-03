@@ -1,4 +1,6 @@
-Compartments can be specified using the `populations` field or the
+DynaSim is best suited to modeling networks with populations of single-compartment neurons. However, it can be used to model cells and networks with arbitrary complexity. In practice, implementing cell models with a few compartments is straightforward in DynaSim; however, custom scripts are needed to implement complex morphologies; we would recommend using [NEURON](https://www.neuron.yale.edu/neuron/) for modeling morphologically-detailed neurons.
+
+Compartments can be specified in DynaSim using the `populations` field or the
 `compartments` field; the latter is an alias for the former; it was
 added for conceptual clarity in the model specification.
 
