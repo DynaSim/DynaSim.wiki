@@ -680,10 +680,10 @@ compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent
 solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
 dt=.01;               % increase time step as long as solution converges
 
-eqns='dv/dt=@current+I; {iNa,iK}';
+eqns='dv/dt=@current+10; {iNa,iK}';
 
 % run and compile MEX file
-data=dsSimulate(eqns,'vary',{'I',10},'downsample_factor',downsample_factor,...
+data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
   'compile_flag',compile_flag,'solver',solver,'dt',dt);
 dsPlot(data);
 ```
