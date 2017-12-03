@@ -11,7 +11,6 @@
   - Cluster computing (running simulations on different nodes of a computer cluster)
   - Parallel computing (running simulations on different cores of a computer)
   - Compilation
-  - [Tips for efficient simulation](#efficient-simulation)
 - More examples
   - [Delay differential equations](#delay-differential-equations)
   - [Multi-compartment neurons](#multicompartment-neurons)
@@ -536,14 +535,6 @@ s.pops.equations={'dA/dt=    del2(A)-A.*B.^2+.022*(1-A); A(0)=A_IC'
 data=dsSimulate(s,'dt',.25,'tspan',[0 4000],'solver','rk1','verbose_flag',1);
 dsPlot2D(data);
 ```
-
----
-# More examples
-
-## High performance computing
-
-## Efficient simulation
-
 
 ---
 # Technical details
