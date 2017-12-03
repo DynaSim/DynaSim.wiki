@@ -16,7 +16,7 @@ First, [install DynaSim](https://github.com/DynaSim/DynaSim/wiki/Installation).
 
 Set where to save outputs:
 
-```output_directory = dsGetConfig('demos_path');```
+```output_directory = dsGetConfig('demos_path'); % this can be any directory```
 
 Move to root directory where outputs will be saved:
 
