@@ -7,10 +7,6 @@
 - [DynaSim Graphical User Interface](#graphical-interface)
 - [Running sets of simulations varying model parameters](#varying-parameters)
 - [Saving simulated data](#saving-data)
-- More examples
-  - Complex models
-    - PFC network with two-compartment PY cells from DS02 (originally in NEURON)
-    - Loops for complex morphology (using data in NEURON-compatible format)
 
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
