@@ -23,8 +23,4 @@ dsPlot(d);
 For more examples that include compartmental dimensions/geometry, see
 https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_PFC_neurons/Multicompartment_PFC_neurons.m
 
-and
-
-https://github.com/jsherfey/PFC_models/blob/master/PFC_cells.m
-
 TODO: Add example with morpho data in NEURON-compatible format.
