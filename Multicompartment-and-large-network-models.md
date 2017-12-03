@@ -26,3 +26,5 @@ https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_P
 and
 
 https://github.com/jsherfey/PFC_models/blob/master/PFC_cells.m
+
+TODO: Add example with morpho data in NEURON-compatible format.
