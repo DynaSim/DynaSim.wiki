@@ -95,7 +95,7 @@ Note: options will be passed to plot and analysis functions in the order
 given. You can pass handles and options for any built-in, pre-packaged,
 or custom functions.
 
-Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be saved. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/) for more information.
+Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be started. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/) for more information.
 
 ## compilation
 COMPILATION
