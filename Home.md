@@ -10,7 +10,7 @@
     * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   * Examples
     * [Remixing predefined populations](https://github.com/DynaSim/DynaSim/wiki/Remixing-predefined-populations)
-    * [Using the Poisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
+    * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
     * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
     * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
