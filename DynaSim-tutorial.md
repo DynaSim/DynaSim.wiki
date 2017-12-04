@@ -185,6 +185,45 @@ View the predefined population file:
 
 BUILDING LARGE MODELS WITH MULTIPLE POPULATIONS AND CONNECTIONS
 
+The above approach is sufficient for building single-compartment models
+with arbitrary complexity. However, larger multicompartment and network
+models require defining multiple compartments or cell types and connecting 
+them. DynaSim simplifies building these models as well. Behind the scenes, 
+DynaSim always converts the user-supplied equations into a DynaSim "specification"
+structure that can be used to specify any model at a low or high level of
+abstraction. Learning to define specification structures can greatly
+facilitate (1) constructing large network models and (2) parameterizing
+control of model parameters and mechanism lists in Matlab scripts. 
+The latter advantage provides a higher degree of control that is recommended for conducting
+computational research without the need to frequently manipulate equation strings.
+
+In the above examples, DynaSim first splits the user-supplied population
+equations into a 'mechanism_list', 'parameters', and 'equations'; it then
+stores those separately in a structure (the "specification" structure)
+and assigns a 'name' and 'size' to the (implicit) population. Practically 
+speaking, this approach requires the user to store the above model 
+information in a specification structure (instead of an equation string 
+or cell array of strings). The specification structure allows multiple
+populations to be defined (e.g., different compartments or cell types)
+and connected (e.g., by synapse mechanisms from a 'source' to a 'target').
+
+Schema for DynaSim specification structure (select fields shown):
+.populations(i): contains info for defining independent population models (required)
+  .name           : name of population (default: 'pop1')
+  .size           : number of elements in population (i.e., # cells) (default: 1)
+  .equations      : string listing equations (required)
+  .mechanism_list : cell array listing mechanisms (default: [])
+  .parameters     : parameters to assign across all equations in the population. provide as cell array list of key/value pairs (default: [])
+                    {'param1',value1,'param2',value2,...}
+.connections(j): contains info for linking population models (default: [])
+  .source         : name of source population (required if >1 pops)
+  .target         : name of target population (required if >1 pops)
+  .mechanism_list : list of mechanisms that link two populations (required)
+  .parameters     : parameters to assign across all equations in
+                    mechanisms in this connection's mechanism_list. (default: [])
+
+See `dsCheckSpecification` in the [Function Reference](https://dynasim.github.io/docs/) for more details.
+
 Setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING)
 
 ![ping-architecture](https://github.com/DynaSim/docs/blob/master/ping-architecture.png)
