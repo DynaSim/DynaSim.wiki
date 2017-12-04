@@ -42,7 +42,7 @@ Requirement: Parallel Processing toolbox
 
 Use `parfor` from the Parallel Processing Toolbox in order to run multiple simulations in parallel:
 ```
-data=dsSimulate(eqns, 'time_limits',[0 250], 'vary',vary, 'parallel_flag',1);
+data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parallel_flag',1);
 ```
 
 ## cluster-computing
