@@ -301,6 +301,13 @@ Syntax 1: vary={{object, variable, value1},{object, variable, value2},...}
 Syntax 2: vary={object, variable, values; ...}
   - this is useful for varying parameters systematically (described later)
 
+For instance, to vary parameter `gNa`, taking on values 100 and 120, in 
+population `E`, set `vary` to `{{'E','gNa',100},{'E','gNa',120}}` (syntax 1), or
+set `vary` to `{'E','gNa',[100 120]}` (syntax 2). To additionally vary `gSYN` 
+in the connection mechanism from `E` to `I`, set `vary` to `{'E','gNa',[100 120];'E->I','gSYN',[0 1]}`.
+Mechanism lists and equations can also be varied. (see `dsVary2Modifications` 
+in the [Function Reference](https://dynasim.github.io/docs/) for more details and examples).
+
 Izhikevich study of neuro-computational properties (using Syntax 1). 
 Based on: http://www.izhikevich.org/publications/izhikevich.m
 ```
