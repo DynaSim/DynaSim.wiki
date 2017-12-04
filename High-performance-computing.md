@@ -88,8 +88,8 @@ dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_3',...
 ```
 
 Post-simulation analyses can be performed similarly by passing
-analysis function handles and options using 'analysis_functions' and
-'analysis_options'.
+analysis function handles and options using `analysis_functions` and
+`analysis_options`.
 
 Note: options will be passed to plot and analysis functions in the order
 given. You can pass handles and options for any built-in, pre-packaged,
@@ -106,7 +106,7 @@ Requirement: MATLAB Coder Toolbox
 
 Simulating large models can be sped up significantly by compiling the
 simulation before running it. DynaSim makes this easy to do using the
-'compile_flag' option in dsSimulate. Note: compiling the model can
+`compile_flag` option in `dsSimulate`. Note: compiling the model can
 take several seconds to minutes; however, it only compiles the first time
 it is run and is significantly faster on subsequent runs.
 
