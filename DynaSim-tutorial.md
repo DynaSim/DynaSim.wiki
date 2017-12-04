@@ -208,18 +208,17 @@ populations to be defined (e.g., different compartments or cell types)
 and connected (e.g., by synapse mechanisms from a 'source' to a 'target').
 
 Schema for DynaSim specification structure (select fields shown):
-.populations(i): contains info for defining independent population models (required)
-  .name           : name of population (default: 'pop1')
-  .size           : number of elements in population (i.e., # cells) (default: 1)
-  .equations      : string listing equations (required)
-  .mechanism_list : cell array listing mechanisms (default: [])
-  .parameters     : parameters to assign across all equations in the population. provide as cell array list of key/value pairs (default: [])
+- .populations(i): contains info for defining independent population models (required)
+  -  .name           : name of population (default: 'pop1')
+  -  .size           : number of elements in population (i.e., # cells) (default: 1)
+  -  .equations      : string listing equations (required)
+  -  .mechanism_list : cell array listing mechanisms (default: [])
+  -  .parameters     : parameters to assign across all equations in the population. provide as cell array list of key/value pairs (default: [])
                     {'param1',value1,'param2',value2,...}
-.connections(j): contains info for linking population models (default: [])
-  .source         : name of source population (required if >1 pops)
-  .target         : name of target population (required if >1 pops)
-  .mechanism_list : list of mechanisms that link two populations (required)
-  .parameters     : parameters to assign across all equations in
+- .connections(j): contains info for linking population models (default: [])
+  -  .direction      : connection direction (source -> target) where 'source' and 'target' are population names
+  - .mechanism_list : list of mechanisms that link two populations (required)
+  -  .parameters     : parameters to assign across all equations in
                     mechanisms in this connection's mechanism_list. (default: [])
 
 See `dsCheckSpecification` in the [Function Reference](https://dynasim.github.io/docs/) for more details.
