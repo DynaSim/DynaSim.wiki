@@ -14,7 +14,7 @@ vary={'HH','Iapp',[0 10 20]}; % parameter space to explore
 ## tips
 Tips for efficient simulation
 
-For running a single simulation, consider adjusting these simulator options:
+For running one or more simulations, consider adjusting these simulator options:
 ```
 downsample_factor=10; % downsampling saves time by recording fewer time points
 solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
