@@ -350,7 +350,14 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 
 SAVING SIMULATED DATA
 
-How to: set 'save_data_flag' to 1 and (optionally) 'study_dir' to /path/to/outputs
+A set of simulations, analyses, and plots deriving from a common base
+model are collectively called a DynaSim "study". All results for a given
+study are saved in a directory called `study_dir` which contains
+subdirectories "data" (simulated data and results derived from analyzing
+the data), "plots", and "solve" (containing m- and mex-files that were
+used for all simulations of the study).
+
+How to: set `save_data_flag` to 1 and (optionally) `study_dir` to /path/to/outputs
 
 Save data from a single simulation
 
