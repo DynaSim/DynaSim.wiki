@@ -29,7 +29,7 @@ dsPlot(data);
 
 Using compilation is often advantageous, as discussed [below](#compilation).
 
-For running sets of simulations, DynaSim offers options for running them in parallel using either
+For sets of simulations, DynaSim offers options for running them in parallel using either
 - [Multiple cores on a single computer](#parallel-computing) by setting `parallel_flag` to 1.
 - [Multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
 
