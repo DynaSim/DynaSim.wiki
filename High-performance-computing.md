@@ -48,6 +48,11 @@ data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parallel_flag',1);
 ## cluster-computing
 RUNNING SIMULATIONS ON A COMPUTER CLUSTER
 
+DynaSim creates m-files called jobs that run `dsSimulate` for one or
+more simulations. Jobs are saved in ~/batchdirs/<study_dir> and are
+submitted to the cluster queue using the Sun Grid Engine command `qsub`. 
+Standard out and error logs for each job are saved in ~/batchdirs/<study_dir>/pbsout.
+
 How to: set `cluster_flag` to 1
 
 Requirement: you must be running Matlab on a cluster node with Sun Grid Engine (i.e., recognizing the `qsub` command).
