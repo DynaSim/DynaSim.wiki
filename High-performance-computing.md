@@ -89,7 +89,7 @@ dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_3',...
 
 Post-simulation analyses can be performed similarly by passing
 analysis function handles and options using `analysis_functions` and
-`analysis_options`.
+`analysis_options` in calls to `dsSimulate`.
 
 Note: options will be passed to plot and analysis functions in the order
 given. You can pass handles and options for any built-in, pre-packaged,
