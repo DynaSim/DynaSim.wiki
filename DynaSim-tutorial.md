@@ -76,7 +76,7 @@ The DynaSim data structure always contains the model state variables,
 time vector, and a copy of the DynaSim model structure that was
 simulated. Additionally, functions can be recorded and returned in the
 DynaSim data structure if indicated using the "monitor" keyword.
-Syntax: monitor FUNCTION
+- Syntax: `monitor FUNCTION`
 
 ```
 eqns={
