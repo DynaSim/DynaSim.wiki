@@ -264,6 +264,16 @@ dsPlot(data); % <-- Figure 4 in DynaSim paper
 View the connection mechanism file:
 `[~,eqnfile]=dsLocateModelFiles('iAMPA.mech'); edit(eqnfile{1});`
 
+Mechanisms `iAMPA` and `iGABAa` contain a fixed variable `netcon` storing
+a default connectivity matrix (all 1s for all-to-all connectivity). The
+user can specify the connectivity matrix from a source to target by
+setting `netcon` in the .parameters cell array. The dimensions of
+`netcon` should be [N_pre x N_post] where N_pre (reserved variable) is
+the size of the (presynaptic) source population and N_post (reserved
+variable) is the size of the (postsynaptic) target population. `netcon`
+can be set as a numeric matrix or a string that evaluates to a numeric
+matrix of the correct dimensions.
+
 ---
 ## graphical-interface
 Explore sPING in DynaSim GUI:
