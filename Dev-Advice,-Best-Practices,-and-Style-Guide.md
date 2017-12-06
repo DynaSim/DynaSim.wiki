@@ -1,5 +1,6 @@
 ## Overview
 * Strive for backwards compatibility anytime you change the API (application programming interface)!
+* Test Octave compatibility with new features. Or block the for octave if they don't work (check `reportUI`).
 * Add an empty folder to dynasim directory called '_dev' that is ignored by git, but that triggers developer outputs
 * Changes to many files in the codebase might be accelerated by using Codacy and writing our own patterns.
 * Always put `rethrow(err)` in a try...catch block. This enables using `dbstop if error` for debugging.
