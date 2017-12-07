@@ -22,6 +22,7 @@
   * [Function Reference](https://dynasim.github.io/docs/)
   * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices) (NEEDS IMPROVEMENT)
   * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A) (NEEDS IMPROVEMENT)
+  * [Cluster Linux Tips](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
 * For developers:
   * [How DynaSim works](https://github.com/DynaSim/DynaSim/wiki/Technical-details)
   * [CI Status](https://github.com/DynaSim/DynaSim/wiki/CI-Status)
@@ -34,7 +35,6 @@
   * [Unit Testing Function Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Function-Template)
   * [Unit Testing Test Template](https://github.com/DynaSim/unit-test/blob/master/dsUnitTemplate.m)
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
-  * [Cluster Usage](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
 
 ### Mailing lists
 - Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
