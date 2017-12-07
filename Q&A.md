@@ -4,11 +4,11 @@
   * Include all mechanisms and vary the conductance from 0
 * How to change default figure size?
   * see [this](https://github.com/DynaSim/DynaSim/issues/113#issuecomment-285517400) discussion. One way is to add code like this to the startup.m file:
-```matlab
-w = 800;
-h = 600;
-monitors = get(0,'MonitorPositions');
-x = 0.5*(monitors(1,3)-w);
-y = 0.5*(monitors(1,4)-h);
-set(0, 'DefaultFigurePosition',[x y w h]);
-```
+    ```matlab
+    w = 800;
+    h = 600;
+    monitors = get(0,'MonitorPositions');
+    x = 0.5*(monitors(1,3)-w);
+    y = 0.5*(monitors(1,4)-h);
+    set(0, 'DefaultFigurePosition',[x y w h]);
+    ```
