@@ -30,7 +30,9 @@ cd(output_directory);
 
 # DEFINING AND SIMULATING MODELS
 ## lorenz
-Lorenz equations with phase plot
+Our first example is the classic Lorenz system.
+
+"The Lorenz system is a system of ordinary differential equations first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
 
 DynaSim makes it easy to simulate arbitrary systems of ordinary
 differential equations. Simply write out the system in a cell array of
