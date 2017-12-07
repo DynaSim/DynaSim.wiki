@@ -26,6 +26,8 @@ Installing DynaSim is VERY easy! Just follow these steps:
           - `addpath(genpath(fullfile('/home/jsmith/Documents/DynaSim')`
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
 
+These same instructions are valid for your local computer and linux clusters.
+
 ## Using custom Models and Mechanisms
 If you want to use your own models/mechanisms, you may put them inside the `models/personal` folder inside the DynaSim folder, or inside any folder on the [MATLAB path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).
 
@@ -33,8 +35,7 @@ _Recommended Practice_: store copies of all files for a given model in a single 
 
 Alternatively, on Linux and Mac OS, one can make a symbolic link using `ln -s source target` and store the files elsewhere. This is useful if one's models are stored inside of a separate git repository.
 
-That's it! This should work identically on your local computer AND linux clusters.
-
+----
 Comments from Reviewer 3 (Q6):
 The online documentation needs more thorough steps in its instructions. For example: The manuscript describes DynaSim as a tool for experimentalists, too, and the installation procedure even describes how to install MATLAB for people who do not already use it. Given those constraints, I have different expectations for the online documentation than what I found. Steps such as these should also be added:
 4. At the command line, enter "dynasim" and wait for the GUI (shown in Figure X) to appear, or enter any of the code from the figures to generate the associated results graphic. If the GUI appears offset from your screen, hover the cursor over the edge of the GUI and double-click to reposition the GUI on your computer screen.
