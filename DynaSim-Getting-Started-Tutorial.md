@@ -1,7 +1,7 @@
-# OVERVIEW
+# Overview
 - Introductory examples
   - [Lorenz attractor](#lorenz-attractor)
-  - [Izhikevich neuron with noisy drive](#izhikevich)
+  - [Izhikevich neuron with noisy drive](#izhikevich-neuron)
   - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
   - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
 - [DynaSim Graphical User Interface](#graphical-interface)
@@ -10,7 +10,7 @@
 
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
-# SETUP
+# Setup
 First, [install DynaSim](https://github.com/DynaSim/DynaSim/wiki/Installation).
 
 Set where to save outputs:
@@ -26,14 +26,13 @@ cd(output_directory);
 ```
  - ignore a warning like `Warning: Directory already exists.`
 
-# DEFINING AND SIMULATING MODELS
+# Defining and Simulating Models
 ## Lorenz Attractor
-Our first example to simulate is the classic Lorenz attractor:
-"The Lorenz system is a system of ordinary differential equations first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
-
 DynaSim makes it easy to simulate arbitrary systems of ordinary
-differential equations. Simply write out the system in a [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of
-strings. Equations can be placed in different strings, the same string
+differential equations. Thus, our first example is the classic Lorenz attractor from general dynamic systems theory:
+"The Lorenz system is a system of ordinary differential equations (ODEs) first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
+
+To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings, the same string
 separated by semicolons, or a mixture of the two as with the example below.
 
 Here are the equations that define the Lorenz attractor, written in DynaSim notation:
@@ -44,76 +43,89 @@ eqns={
   'dy/dt = r*x - y - x*z; y(0)=2'
   'dz/dt = -b*z + x*y;  z(0)=.5'
 };
-data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
 ```
 
-The function [`dsSimulate`](https://github.com/DynaSim/DynaSim/blob/master/functions/dsSimulate.m) is called to simulate the model.
+The function [`dsSimulate`](https://github.com/DynaSim/DynaSim/blob/master/functions/dsSimulate.m) is called to simulate the model:
+`data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');`
 
-options:
-- `tspan`: time limits on integration [ms].
-- `solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
+### dsSimulate
+The [`dsSimulate`](https://github.com/DynaSim/DynaSim/blob/master/functions/dsSimulate.m) function has the form: `data = dsSimulate(model, 'option1',value1, 'option2',value2,...)`. The options and values are paired. Here, we introduce two 'option' keys:
+  - `tspan`: time limits for the integration in units of milliseconds [ms], given as a numeric vector of length 2.
+  - `solver`: numerical method used to solve (i.e., integrate) the ODEs. The default is `rk4`, a [4th-order Runge-Kutta method](https://en.wikipedia.org/wiki/Runge–Kutta_methods). Other options include:
+    - 'euler': [fixed time-step Euler](https://en.wikipedia.org/wiki/Euler_method)
+    - 'rk2': [fixed time-step 2nd-order Runge-Kutta/Modified Euler](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
+    - 'rk4': [fixed time-step 4th-order Runge-Kutta](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
+    - any [built-in matlab solver](https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html), e.g., 'ode45' or 'ode23s'
 
-All models are numerically integrated using a DynaSim solver function
-created uniquely for a given model and stored in a directory named
-"solve". The file that solves the system (i.e,. numerically integrates
-it) is stored in data.simulator_options and can be viewed or rerun afterwards:
-`edit(data.simulator_options.solve_file)`
-Every component of the model is assigned to a "population", and the
-population name (default: 'pop1') is prepended to all variable and
-function names.
+The choice of solver is a trade-off between accuracy and simulation speed and memory usage.
 
-Simulated data can be easily plotted using the resulting data structure:
+When solving a model, DynaSim creates and saves a unique m-file function that will solve the model. This file is stored in a directory named _solve_. The location of the file that solves the system (i.e., numerically integrates it) is stored in `data.simulator_options` and can be viewed or rerun afterwards with the command:
+`edit(data.simulator_options.solve_file)`.
+
+Every component of the model is assigned to a _population_ (a.k.a., _node_), and the population name (default: '_pop1_') is prepended to all variable and function names.
+
+Simulated data can be easily [plotted](https://www.mathworks.com/help/matlab/learn_matlab/basic-plotting-functions.html) using the returned data structure:
+```matlab
+figure; % make a new figure window
+plot(data.pop1_x,data.pop1_z); % <-- Figure 1 in DynaSim paper
+title('Lorenz equations'); % asign the figure a title
+xlabel('x'); % asign the x-axis label
+ylabel('z'); % asign the y-axis label
 ```
-figure; plot(data.pop1_x,data.pop1_z); % <-- Figure 1 in DynaSim paper
-title('Lorenz equations'); xlabel('x'); ylabel('z')
-```
 
-![lorenz](https://github.com/DynaSim/docs/blob/master/lorenz.png)
+Here is the resulting plot:
+![lorenz attractor simulation plot](https://github.com/DynaSim/docs/blob/master/lorenz.png)
 
-## izhikevich
+## Izhikevich Neuron
 
-Izhikevich neuron with noisy drive
+While DynaSim can solve an arbitrary system of ODEs, it was created with neuroscience applications in mind. Hence, our next example is [Eugene M. Izhikevich](https://www.izhikevich.org/)'s simple model of spiking neurons, commonly referred to as the _Izhikevich neuron_. As Izhikevich [writes](https://www.izhikevich.org/publications/spikes.htm), "the model combines the biologically plausibility of [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model)-type dynamics and the computational efficiency of [integrate-and-fire](https://en.wikipedia.org/wiki/Biological_neuron_model#Integrate-and-fire) neurons." For more information, see page 274 of Izhikevich's book, [_Dynamical Systems in Neuroscience_](https://mitpress.mit.edu/books/dynamical-systems-neuroscience).
 
-Reference: p274 of "[Dynamical Systems in Neuroscience](https://mitpress.mit.edu/books/dynamical-systems-neuroscience)" by [Eugene Izhikevich](https://www.izhikevich.org/).
-
-The DynaSim data structure always contains the model state variables,
-time vector, and a copy of the DynaSim model structure that was
-simulated. Additionally, functions can be recorded and returned in the
-DynaSim data structure if indicated using the "monitor" keyword.
-- Syntax: `monitor FUNCTION`
-
-```
+Simulating the Izhikevich neuron:
+```matlab
 eqns={
   'C=100; vr=-60; vt=-40; k=.7; Iapp=70; ton=200; toff=800'
   'a=.03; b=-2; c=-50; d=100; vpeak=35'
-  'dv/dt=(k*(v-vr)*(v-vt)-u+I(t))/C; v(0)=vr'
-  'du/dt=a*(b*(v-vr)-u); u(0)=0'
+  'dv/dt = (k*(v-vr)*(v-vt)-u+I(t))/C; v(0)=vr'
+  'du/dt = a*(b*(v-vr)-u); u(0)=0'
   'if(v>vpeak)(v=c; u=u+d)'
-  'I(t)=Iapp*(t>ton&t<toff).*(1+.5*rand(1,Npop))' % define applied input using reserved variables 't' for time and 'dt' for fixed time step of numerical integration
-  'monitor I'                            % indicate to store applied input during simulation
-  'monitor w(t)=u.*v'                    % defining a function of state variables to monitor (note that monitor expressions follow Matlab's syntax)
+  'I(t) = Iapp*(t>ton&t<toff) . *(1+.5*rand(1,Npop))' % define applied input using reserved variables 't' for time and 'dt' for fixed time step of numerical integration
+  'monitor I'                              % indicate to store applied input during simulation
+  'monitor w(t) = u.*v'                    % defining a function of state variables to monitor (note that monitor expressions follow Matlab's syntax)
 };
-data=dsSimulate(eqns, 'tspan',[0 1000]);
+data = dsSimulate(eqns, 'tspan',[0 1000]);
+```
+- The DynaSim data structure always contains the model state variables,
+time vector, and a copy of the DynaSim model structure that was
+simulated.
+- Additionally, functions can be recorded and returned in the
+DynaSim data structure if indicated using the _monitor_ keyword.
+  - Syntax: `monitor FUNCTION`
+- _t_, _dt_, and _T_ are special variables that can be used in model equations.
+  - _t_ represents the current time point of the simulation.
+  - _dt_ is the fixed time step used for numeric integration.
+  - _T_ is the full simulated time vector defined before simulation begins.
 
-% plot the simulated voltage and monitored input function
+Plotting the simulated voltage and monitored input function:
+```matlab
 figure; % <-- Figure 2 in DynaSim paper
-subplot(2,1,1); plot(data.time,data.pop1_v); % plot voltage
-xlabel('time (ms)'); ylabel('v'); title('Izhikevich neuron')
-subplot(2,1,2); plot(data.time,data.pop1_I); % plot input function
-xlabel('time (ms)'); ylabel('Iapp');
+subplot(2,1,1);
+plot(data.time,data.pop1_v); % plot voltage
+xlabel('time (ms)');
+ylabel('v');
+title('Izhikevich neuron')
+
+subplot(2,1,2);
+plot(data.time,data.pop1_I); % plot input function
+xlabel('time (ms)');
+ylabel('Iapp');
 ```
 
-![izhikevich](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
-
-Note: "t", "dt", and "T" are special variables that can be used in model
-equations. "t" represents the current time point of the simulation.
-"dt" is the fixed time step used for numeric integration. "T" is the full
-simulated time vector defined before simulation begins.
+![izhikevich neuron simulation](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
 
 ---
-## hodgkin-huxley
+## Hodgkin-Huxley Model
 
-QUICKLY BUILDING LARGE MODELS FROM EXISTING "MECHANISMS"
+The [Izhikevich neuron](#izhikevich-neuron) is a simplified mathematical neuron model whose parameters do not directly map onto physiology. In contrast, the [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model) model is a more biophysically realistic conductance-based model with an electrical circuit analog. It has the property that each parameter has a physiological correlate that is measurable experimentally.
 
 Mechanisms are predefined reusable sub-models meant to be incorporated
 in larger complete models. Examples of mechanisms in neuron models include
