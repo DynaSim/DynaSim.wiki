@@ -6,6 +6,7 @@
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * Tutorials
     * [Getting started](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
+    * [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
     * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
     * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   * Examples
