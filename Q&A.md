@@ -4,8 +4,8 @@
   * To prevent recompiles when using `compile_flag=1`, include all mechanisms and vary the conductance from 0
 * How to change a parameter midway through a simulation?
   * The way to achieve this is to define the parameter as a function of time.
+  * Example: (leak current turns on at t=50ms)
     ```matlab
-    Example: (leak current turns on at t=50ms)
     eqns='dV/dt=10+@current+gl(t)*(V+65); {iNa,iK}; gl(t)=0*(t<50)+.8*(t>50)';
     dsPlot(dsSimulate(eqns));
     ```
