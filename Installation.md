@@ -10,7 +10,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
         `git clone https://github.com/dynasim/dynasim.git`
       - For updates using git, run the command `git pull` from inside the DynaSim directory.
       - Alternatively, you can also use [GitHub Desktop](https://desktop.github.com/)
-2. Add the toolbox to your Matlab path using either:
+1. Add the toolbox to your Matlab path using either:
     - Edit `pathdef.m`. e.g.) From the Matlab Command Window:
       - `addpath(genpath('YOUR/PATH/TO/DynaSim'))`
       - `savepath`
