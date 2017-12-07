@@ -1,6 +1,6 @@
 ---
 - Introductory examples
-  - [Lorenz equations](#lorenz)
+  - [Lorenz system](#lorenz)
   - [Izhikevich neuron with noisy drive](#izhikevich)
   - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
   - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
@@ -29,7 +29,7 @@ cd(output_directory);
  - ignore a warning like `Warning: Directory already exists.`
 
 # DEFINING AND SIMULATING MODELS
-## lorenz
+## Lorenz Attractor
 Our first example is the classic Lorenz system.
 
 "The Lorenz system is a system of ordinary differential equations first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
