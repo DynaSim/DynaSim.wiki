@@ -32,7 +32,7 @@
   * [Dev Advice, Best Practices, and Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide)
   * [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
   * [Unit Testing Function Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Function-Template)
-  * [Unit Testing Test Template]()
+  * [Unit Testing Test Template](https://github.com/DynaSim/unit-test/blob/master/dsUnitTemplate.m)
   * [Extensions Code](https://github.com/cogrhythms/DynaSimExtensions)
   * [Cluster Usage](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
 
