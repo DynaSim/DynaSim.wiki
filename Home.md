@@ -9,6 +9,7 @@
     * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
     * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   * Examples
+    * [Connecting cortical and thalamic networks](https://github.com/DynaSim/DynaSim/wiki/Connecting-cortical-and-thalamic-models)
     * [Remixing predefined populations](https://github.com/DynaSim/DynaSim/wiki/Remixing-predefined-populations)
     * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
     * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
