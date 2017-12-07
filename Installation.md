@@ -29,9 +29,3 @@ Installing DynaSim is VERY easy! Just follow these steps:
 These same instructions are valid for your local computer and linux clusters.
 
 &rarr; [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
-
-----
-Comments from Reviewer 3 (Q6):
-The online documentation needs more thorough steps in its instructions. For example: The manuscript describes DynaSim as a tool for experimentalists, too, and the installation procedure even describes how to install MATLAB for people who do not already use it. Given those constraints, I have different expectations for the online documentation than what I found. Steps such as these should also be added:
-4. At the command line, enter "dynasim" and wait for the GUI (shown in Figure X) to appear, or enter any of the code from the figures to generate the associated results graphic. If the GUI appears offset from your screen, hover the cursor over the edge of the GUI and double-click to reposition the GUI on your computer screen.
-Note: if you have chosen to open the GUI but then decide to enter code in the command line, preface the "plot" commands with "figure;" to prevent the results from displaying over various sections of the GUI (usually wherever you last clicked on the GUI).
