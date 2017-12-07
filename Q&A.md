@@ -21,3 +21,8 @@
     y = 0.5*(monitors(1,4)-h);
     set(0, 'DefaultFigurePosition',[x y w h]);
     ```
+* How to get data from the calculation functions called by the plot functions (e.g. peak frequency from peak power)?
+  * All calc functions used in the plot function can be independently called to get results stored in the desired fields
+  * Analysis results should be obtained using the calc functions (i.e., not the plot functions)
+  * If the calc function is called first and the fields are present in data, then dsPlot() uses the values in the field without re-analyzing the data.
+  * see [issue #56](https://github.com/DynaSim/DynaSim/issues/56)
