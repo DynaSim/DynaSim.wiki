@@ -1,5 +1,7 @@
 # How to set a proper environment in SCC
 
+Note: These tips are for the Boston University cluster but are likely applicable to many linux clusters.
+
 Edit your bash profile `~/.bash_profile` in SCC (all nodes will see that environment):
 
 - For Matlab add: `module load matlab/2017b` (example for using Matlab 2017b, adjust it to your preference!)
