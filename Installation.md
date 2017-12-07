@@ -9,6 +9,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
     - [Git clone](https://github.com/DynaSim/DynaSim.git) (provides an interface for simpler updating)
       - If using Git on the Mac/Linux command line (aka Terminal), run the command
         `git clone https://github.com/dynasim/dynasim.git`
+        - [Additional info on git clone](https://help.github.com/articles/cloning-a-repository/)
       - For updates using git, run the command `git pull` from inside the DynaSim directory.
       - Alternatively, you can also use [GitHub Desktop](https://desktop.github.com/)
 1. Add the toolbox to your Matlab path using either:
