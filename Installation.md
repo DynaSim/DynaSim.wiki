@@ -22,7 +22,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
     - _Option 2_: using [`startup.m`](https://www.mathworks.com/help/matlab/matlab_env/startup-options.html#brlkmbe-1):
       - If not already present, create a file named `startup.m` in your `Documents/MATLAB` folder
       - Add this line to the `startup.m` file: `addpath(genpath(fullfile('your', 'custom', 'path', 'to', 'DynaSim')))`.
-        - Example: If one downloads the DynaSim code to `/home/jsmith/Documents/DynaSim`, then one would add the following to the `startup.m` file (located in `/home/jsmith/Documents/DynaSim`):
+        - Example: If one downloads the DynaSim code to `/home/jsmith/Documents/DynaSim`, then one would add the following to the `startup.m` file:
           - `addpath(genpath(fullfile('/home/jsmith/Documents/DynaSim')`
         - IMPORTANT: Make sure that your startup file DOES NOT change the current directory (i.e., no uses of `cd` to change directory). This prevents problems during submission of batch jobs on a cluster.
 
