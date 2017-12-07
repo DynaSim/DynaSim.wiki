@@ -20,7 +20,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 _Optional_: If you want to use your own models/mechanisms, you can put them inside the `models/personal` folder inside the  DynaSim code folder, or inside any folder on the MATLAB path. Recommended practice: store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory (Alternatively, on Linux and Mac OS, one can make a symbolic link using `ln -s source target` and store the files elsewhere. This is sometimes useful if one's models are stored inside of a separate git repository).
 
-That's it! This should work identically on your local computer AND the SCC cluster.
+That's it! This should work identically on your local computer AND linux clusters.
 
 Comments from Reviewer 3 (Q6):
 The online documentation needs more thorough steps in its instructions. For example: The manuscript describes DynaSim as a tool for experimentalists, too, and the installation procedure even describes how to install MATLAB for people who do not already use it. Given those constraints, I have different expectations for the online documentation than what I found. Steps such as these should also be added:
