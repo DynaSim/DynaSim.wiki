@@ -28,6 +28,8 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 These same instructions are valid for your local computer and linux clusters.
 
+–> [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
+
 ----
 Comments from Reviewer 3 (Q6):
 The online documentation needs more thorough steps in its instructions. For example: The manuscript describes DynaSim as a tool for experimentalists, too, and the installation procedure even describes how to install MATLAB for people who do not already use it. Given those constraints, I have different expectations for the online documentation than what I found. Steps such as these should also be added:
