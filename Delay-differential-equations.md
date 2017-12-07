@@ -3,7 +3,7 @@ Delay differential equations (e.g., axonal delays in network of HH neurons)
 This example demonstrates (1) creating delay differential  equations with
 `X(t-delay`), and (2) defining mechanisms (e.g., `iampa`) in the same
 script as the full model specification and storing them using
-the specification.mechanisms field.
+the `specification.mechanisms` field.
 
 ```
 ampa_with_delay={
