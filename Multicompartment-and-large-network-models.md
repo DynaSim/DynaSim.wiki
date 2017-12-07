@@ -27,6 +27,8 @@ https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_P
 - [This script](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Multicompartment_PFC_neurons/Multicompartment_PFC_neurons.m) walks through the DynaSim implementation of a NEURON model including 2-compartment pyramidal cells and fast spiking interneurons.
 - It also demonstrates using for-loops to construct more complex dendritic morphologies.
 
+---
+
 Below is one approach to connecting cylindrical compartments into arbors with complex morphologies. As presented, it demonstrates the implementation of bidirectional axial currents between compartments `Ed` and `Es`; it can be extended to connect larger sets of compartments by adding elements for each compartment to the variables `compartments`, `lengths`, and `diameters`, as well as adding to the variable `connections` the corresponding direction ([from to]) for each inter-compartmental connection (i.e.,  axial current via the `iCOM` mechanism).
 ```
 % Given: 
