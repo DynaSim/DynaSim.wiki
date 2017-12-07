@@ -1,6 +1,6 @@
 # How to set a proper environment in SCC
 
-Note: These tips are for the Boston University cluster but are likely applicable to many linux clusters.
+_Note: These tips are for the Boston University cluster but are likely applicable to many linux clusters._
 
 Edit your bash profile `~/.bash_profile` in SCC (all nodes will see that environment):
 
