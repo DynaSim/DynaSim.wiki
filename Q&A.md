@@ -9,6 +9,7 @@
     eqns='dV/dt=10+@current+gl(t)*(V+65); {iNa,iK}; gl(t)=0*(t<50)+.8*(t>50)';
     dsPlot(dsSimulate(eqns));
     ```
+  * see [issue #62](https://github.com/DynaSim/DynaSim/issues/62)
 * How to vary a specific mechanism's parameter when the parameter name is shared by multiple mechanisms?
   * Use `{'pop.mech','param',values}` in the vary cell array
 * How to change default figure size?
