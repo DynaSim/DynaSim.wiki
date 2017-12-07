@@ -6,7 +6,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
 1. Download the DynaSim toolbox using either:
     - [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates)
       - To update, redownload the zip file and overwrite the dynasim directory. Be sure to backup the `model/personal` first and then copy it back after overwriting the directory.
-    - [Git clone](https://github.com/DynaSim/DynaSim.git) (so you have access to all the latest updates)
+    - [Git clone](https://github.com/DynaSim/DynaSim.git) (provides an interface for simpler updating)
       - If using Git on the Mac/Linux command line (aka Terminal), run the command
         `git clone https://github.com/dynasim/dynasim.git`
       - For updates using git, run the command `git pull` from inside the DynaSim directory.
