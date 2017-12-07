@@ -16,13 +16,13 @@ Installing DynaSim is VERY easy! Just follow these steps:
         - [Getting Started with Github Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
 1. Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html):
     - [How to change folders on the matlab search path](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
-    - From the Matlab Command Window type these 2 commands:
+    - _Option 1_: from the Matlab Command Window type these 2 commands
       - [`addpath`](https://www.mathworks.com/help/matlab/ref/addpath.html)`(genpath('YOUR/PATH/TO/DynaSim'))`
       - [`savepath`](https://www.mathworks.com/help/matlab/ref/savepath.html?searchHighlight=savepath&s_tid=doc_srchtitle)
-    - Using `startup.m`:
-      - Create a file named `startup.m` in your `Documents/MATLAB` folder
+    - _Option 2_ Using `startup.m`:
+      - If not already present, create a file named `startup.m` in your `Documents/MATLAB` folder
       - Add this line to the `startup.m` file: `addpath(genpath(fullfile('your', 'custom', 'path', 'to', 'DynaSim')))`.
-        - Example: If I downloaded the DynaSim code to `/home/austin/Dropbox/DynaSim`, then I would add the following to the `startup.m` file: `addpath(genpath(fullfile('/home/austin/Dropbox/DynaSim')`
+        - Example: If I downloaded the DynaSim code to `/home/jsmith/Dropbox/DynaSim`, then I would add the following to the `startup.m` file: `addpath(genpath(fullfile('/home/jsmith/Dropbox/DynaSim')`
         - IMPORTANT: Make sure that your startup file DOES NOT change the current directory (i.e., no uses of `cd` to change directory). This prevents problems during submission of batch jobs on a cluster.
 
 _Optional_: If you want to use your own models/mechanisms, you can put them inside the `models/personal` folder inside the  DynaSim code folder, or inside any folder on the MATLAB path. Recommended practice: store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory (Alternatively, on Linux and Mac OS, one can make a symbolic link using `ln -s source target` and store the files elsewhere. This is sometimes useful if one's models are stored inside of a separate git repository).
