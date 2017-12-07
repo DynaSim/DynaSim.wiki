@@ -28,13 +28,6 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 These same instructions are valid for your local computer and linux clusters.
 
-## Using custom Models and Mechanisms
-If you want to use your own models/mechanisms, you may put them inside the `models/personal` folder inside the DynaSim folder, or inside any folder on the [MATLAB path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).
-
-_Recommended Practice_: store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory. If the model contains many files and the files are located in a folder hierarchy, use one of the techniques above for adding the toolbox to the matlab path to add your model folder to the path.
-
-Alternatively, on Linux and Mac OS, one can make a symbolic link using `ln -s source target` and store the files elsewhere. This is useful if one's models are stored inside of a separate git repository.
-
 ----
 Comments from Reviewer 3 (Q6):
 The online documentation needs more thorough steps in its instructions. For example: The manuscript describes DynaSim as a tool for experimentalists, too, and the installation procedure even describes how to install MATLAB for people who do not already use it. Given those constraints, I have different expectations for the online documentation than what I found. Steps such as these should also be added:
