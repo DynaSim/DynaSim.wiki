@@ -1,4 +1,4 @@
----
+# Overview:
 - Introductory examples
   - [Lorenz attractor](#lorenz-attractor)
   - [Izhikevich neuron with noisy drive](#izhikevich)
