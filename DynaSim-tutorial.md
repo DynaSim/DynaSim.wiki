@@ -1,6 +1,6 @@
 ---
 - Introductory examples
-  - [Lorenz system](#lorenz-attractor)
+  - [Lorenz attractor](#lorenz-attractor)
   - [Izhikevich neuron with noisy drive](#izhikevich)
   - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
   - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
@@ -30,8 +30,7 @@ cd(output_directory);
 
 # DEFINING AND SIMULATING MODELS
 ## Lorenz Attractor
-Our first example is the classic Lorenz system.
-
+Our first example to simulate is the classic Lorenz attractor:
 "The Lorenz system is a system of ordinary differential equations first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
 
 DynaSim makes it easy to simulate arbitrary systems of ordinary
@@ -39,15 +38,17 @@ differential equations. Simply write out the system in a cell array of
 strings, separating equations into different strings or the same string
 separated by semicolons.
 
-```
+Here are the equations that define the Lorenz attractor, written in DynaSim notation:
+```matlab
 eqns={
   's=10; r=27; b=2.666'
-  'dx/dt=s*(y-x);   x(0)=1'
-  'dy/dt=r*x-y-x*z; y(0)=2'
-  'dz/dt=-b*z+x*y;  z(0)=.5'
+  'dx/dt = s*(y-x);   x(0)=1'
+  'dy/dt = r*x - y - x*z; y(0)=2'
+  'dz/dt = -b*z + x*y;  z(0)=.5'
 };
 data=dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
 ```
+
 options:
 - `tspan`: time limits on integration [ms]. 
 - `solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
@@ -56,7 +57,7 @@ All models are numerically integrated using a DynaSim solver function
 created uniquely for a given model and stored in a directory named
 "solve". The file that solves the system (i.e,. numerically integrates
 it) is stored in data.simulator_options and can be viewed or rerun afterwards:
-```edit(data.simulator_options.solve_file)```
+`edit(data.simulator_options.solve_file)`
 Every component of the model is assigned to a "population", and the
 population name (default: 'pop1') is prepended to all variable and
 function names.
