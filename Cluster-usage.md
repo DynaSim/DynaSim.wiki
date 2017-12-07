@@ -2,13 +2,13 @@
 
 _Note: These tips are for the Boston University cluster but are likely applicable to many linux clusters._
 
-Edit your bash profile `~/.bash_profile` in SCC (all nodes will see that environment):
+Edit your bash profile `~/.bash_profile` in the SCC (all nodes will see that environment):
 
 - For Matlab add: `module load matlab/2017b` (example for using Matlab 2017b, adjust it to your preference!)
 
 - For Octave (current stable version, Octave 4.2.1, requires centos7 nodes) add:
 
-  ```
+  ```bash
   module use /share/module/centos7
   module load octave/4.2.1
   ```
