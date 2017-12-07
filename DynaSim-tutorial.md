@@ -1,4 +1,4 @@
-# Overview:
+# OVERVIEW
 - Introductory examples
   - [Lorenz attractor](#lorenz-attractor)
   - [Izhikevich neuron with noisy drive](#izhikevich)
@@ -10,9 +10,7 @@
 
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
----
-
-# Setup
+# SETUP
 First, [install DynaSim](https://github.com/DynaSim/DynaSim/wiki/Installation).
 
 Set where to save outputs:
@@ -31,12 +29,12 @@ cd(output_directory);
 # DEFINING AND SIMULATING MODELS
 ## Lorenz Attractor
 Our first example to simulate is the classic Lorenz attractor:
-"The Lorenz system is a system of ordinary differential equations first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
+"The Lorenz system is a system of ordinary differential equations first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
 
 DynaSim makes it easy to simulate arbitrary systems of ordinary
-differential equations. Simply write out the system in a cell array of
-strings, separating equations into different strings or the same string
-separated by semicolons.
+differential equations. Simply write out the system in a [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of
+strings. Equations can be placed in different strings, the same string
+separated by semicolons, or a mixture of the two as with the example below.
 
 Here are the equations that define the Lorenz attractor, written in DynaSim notation:
 ```matlab
@@ -46,11 +44,13 @@ eqns={
   'dy/dt = r*x - y - x*z; y(0)=2'
   'dz/dt = -b*z + x*y;  z(0)=.5'
 };
-data=dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
+data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
 ```
 
+The function [`dsSimulate`](https://github.com/DynaSim/DynaSim/blob/master/functions/dsSimulate.m) is called to simulate the model.
+
 options:
-- `tspan`: time limits on integration [ms]. 
+- `tspan`: time limits on integration [ms].
 - `solver`: numerical method to use (default: rk4 = "4th-order Runge-Kutta").
 
 All models are numerically integrated using a DynaSim solver function
@@ -396,4 +396,3 @@ Tip for saving large data files:
 - However, if any var > 2GB is anticipated, we strongly recommend to set 'matCompatibility_flag' manually to 0 to speed up data saving.
 Example using 'matCompatibility_flag' set to 0:
 data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');
-
