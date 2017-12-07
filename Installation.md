@@ -15,8 +15,9 @@ Installing DynaSim is VERY easy! Just follow these steps:
       - Alternatively, you can also use [GitHub Desktop](https://desktop.github.com/)
         - [Getting Started with Github Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
 1. Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html) using either:
+    - [How to change folders on the matlab search path](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
     - Edit `pathdef.m` (e.g. from the Matlab Command Window):
-      - `addpath(genpath('YOUR/PATH/TO/DynaSim'))`
+      - `addpath(genpath('YOUR/PATH/TO/DynaSim'))` [(more info on addpath)](https://www.mathworks.com/help/matlab/ref/addpath.html)
       - `savepath`
     - `startup.m`
       - Create a file named `startup.m` in your `Documents/MATLAB` folder
