@@ -1,6 +1,6 @@
 ---
 - Introductory examples
-  - [Lorenz system](#lorenz)
+  - [Lorenz system](#lorenz-attractor)
   - [Izhikevich neuron with noisy drive](#izhikevich)
   - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
   - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
