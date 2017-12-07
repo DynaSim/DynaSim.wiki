@@ -12,20 +12,21 @@ This tutorial and code is also available as an [executable script](https://githu
 
 ---
 
+# Setup
 First, [install DynaSim](https://github.com/DynaSim/DynaSim/wiki/Installation).
 
 Set where to save outputs:
-
-```output_directory = dsGetConfig('demos_path'); % this can be any directory```
-
-Move to root directory where outputs will be saved:
-
+```matlab
+output_directory = dsGetConfig('demos_path'); % or this can be any other directory
 ```
+- _Note_: this makes a file called 'dsConfig.txt' in the dynasim root directory which can be edited with any text editor
+
+Make and move to the root directory where outputs will be saved:
+```matlab
 mkdir(output_directory);
 cd(output_directory);
 ```
-
-Here we go!
+ - ignore a warning like `Warning: Directory already exists.`
 
 # DEFINING AND SIMULATING MODELS
 ## lorenz
