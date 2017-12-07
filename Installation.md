@@ -26,7 +26,12 @@ Installing DynaSim is VERY easy! Just follow these steps:
           - `addpath(genpath(fullfile('/home/jsmith/Documents/DynaSim')`
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
 
-_Optional_: If you want to use your own models/mechanisms, you can put them inside the `models/personal` folder inside the  DynaSim code folder, or inside any folder on the [MATLAB path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). Recommended practice: store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory (Alternatively, on Linux and Mac OS, one can make a symbolic link using `ln -s source target` and store the files elsewhere. This is sometimes useful if one's models are stored inside of a separate git repository).
+## Using custom Models and Mechanisms
+If you want to use your own models/mechanisms, you may put them inside the `models/personal` folder inside the DynaSim folder, or inside any folder on the [MATLAB path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).
+
+_Recommended Practice_: store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory. If the model contains many files and the files are located in a folder hierarchy, use one of the techniques above for adding the toolbox to the matlab path to add your model folder to the path.
+
+Alternatively, on Linux and Mac OS, one can make a symbolic link using `ln -s source target` and store the files elsewhere. This is useful if one's models are stored inside of a separate git repository.
 
 That's it! This should work identically on your local computer AND linux clusters.
 
