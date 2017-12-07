@@ -28,4 +28,4 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 These same instructions are valid for your local computer and linux clusters.
 
-&rarr; [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-tutorial)
+&rarr; [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
