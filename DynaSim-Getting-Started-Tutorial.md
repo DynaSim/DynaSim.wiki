@@ -1,8 +1,8 @@
 # Overview
 - Introductory examples
   - [Lorenz attractor](#lorenz-attractor)
-  - [Izhikevich neuron with noisy drive](#izhikevich-neuron)
-  - [Hodgkin-Huxley-type neurons](#hodgkin-huxley)
+  - [Izhikevich neuron](#izhikevich-neuron)
+  - [Hodgkin-Huxley neuron](#hodgkin-huxley-model)
   - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
 - [DynaSim Graphical User Interface](#graphical-interface)
 - [Running sets of simulations varying model parameters](#varying-parameters)
@@ -32,8 +32,7 @@ DynaSim makes it easy to simulate arbitrary systems of ordinary
 differential equations. Thus, our first example is the classic Lorenz attractor from general dynamic systems theory:
 "The Lorenz system is a system of ordinary differential equations (ODEs) first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
 
-To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings, the same string
-separated by semicolons, or a mixture of the two as with the example below.
+To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a string or [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings of a cell array, the same string separated by semicolons, or a mixture of the two as with the example below.
 
 Here are the equations that define the Lorenz attractor, written in DynaSim notation:
 ```matlab
@@ -55,7 +54,7 @@ The [`dsSimulate`](https://github.com/DynaSim/DynaSim/blob/master/functions/dsSi
     - 'euler': [fixed time-step Euler](https://en.wikipedia.org/wiki/Euler_method)
     - 'rk2': [fixed time-step 2nd-order Runge-Kutta/Modified Euler](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
     - 'rk4': [fixed time-step 4th-order Runge-Kutta](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
-    - any [built-in matlab solver](https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html), e.g., 'ode45' or 'ode23s'
+    - any [built-in matlab solver](https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html) (e.g., 'ode45' or 'ode23s')
 
 The choice of solver is a trade-off between accuracy and simulation speed and memory usage.
 
@@ -75,6 +74,7 @@ ylabel('z'); % asign the y-axis label
 
 Here is the resulting plot:
 ![lorenz attractor simulation plot](https://github.com/DynaSim/docs/blob/master/lorenz.png)
+
 
 ## Izhikevich Neuron
 
@@ -111,35 +111,28 @@ figure; % <-- Figure 2 in DynaSim paper
 subplot(2,1,1);
 plot(data.time,data.pop1_v); % plot voltage
 xlabel('time (ms)');
-ylabel('v');
-title('Izhikevich neuron')
+ylabel('output, v');
+title('Izhikevich neuron with noisy drive')
 
 subplot(2,1,2);
 plot(data.time,data.pop1_I); % plot input function
 xlabel('time (ms)');
-ylabel('Iapp');
+ylabel('INput, I(t)');
 ```
 
 ![izhikevich neuron simulation](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
 
----
+
 ## Hodgkin-Huxley Model
 
 The [Izhikevich neuron](#izhikevich-neuron) is a simplified mathematical neuron model whose parameters do not directly map onto physiology. In contrast, the [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model) model is a more biophysically realistic conductance-based model with an electrical circuit analog. It has the property that each parameter has a physiological correlate that is measurable experimentally.
 
-Mechanisms are predefined reusable sub-models meant to be incorporated
-in larger complete models. Examples of mechanisms in neuron models include
-ion currents, pumps, etc. Once defined, they can be easily incorporated
-into larger models by simply listing the name of the file containing their
-equations, without the need to re-write any of the mechanism equations.
-This greatly simplifies large model prototyping and re-configuration.
-
-Hodgkin-Huxley neuron equations (without predefined mechanisms)
-```
+A Hodgkin-Huxley neuron simulation:
+```matlab
 eqns={
   'gNa=120; gK=36; Cm=1'
-  'INa(v,m,h) = gNa.*m.^3.*h.*(v-50)'
-  'IK(v,n) = gK.*n.^4.*(v+77)'
+  'INa(v,m,h) = gNa.*m.^3.*h.*(v-50)' % Inactivating sodium current
+  'IK(v,n) = gK.*n.^4.*(v+77)' % Potassium current
   'dv/dt = (10-INa(v,m,h)-IK(v,n))/Cm; v(0)=-65'
   'dm/dt = aM(v).*(1-m)-bM(v).*m; m(0)=.1'
   'dh/dt = aH(v).*(1-h)-bH(v).*h; h(0)=.1'
@@ -151,52 +144,76 @@ eqns={
   'aN(v) = (.1-.01*(v+65))./(exp(1-.1*(v+65))-1)'
   'bN(v) = .125*exp(-(v+65)/80)'
 };
-data=dsSimulate(eqns);
+data = dsSimulate(eqns);
 
-figure; plot(data.time,data.(data.labels{1}))
-xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley neuron')
+% plotting
+figure;
+plot(data.time,data.(data.labels{1}))
+xlabel('time (ms)');
+ylabel('membrane potential (mV)');
+title('Hodgkin-Huxley neuron')
 ```
 
-Equivalent Hodgkin-Huxley neuron with predefined mechanisms:
-```
-data=dsSimulate('dv/dt=10+@current/Cm; Cm=1; v(0)=-65; {iNa,iK}');
+<!-- TODO Insert figure -->
 
-figure; plot(data.time,data.(data.labels{1}))
-xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley neuron')
+### Mechanisms
+Mechanisms are predefined reusable sub-models meant to be incorporated in larger complete models. Examples of mechanisms in neuron models include ion currents, pumps, etc. Once defined, they can be easily incorporated into larger models by simply listing the name of the file containing their equations, without the need to re-write any of the mechanism equations. This greatly simplifies large model prototyping and re-configuration.
+
+With mechanisms, one can rewrite the above Hodgkin-Huxley simulation to make it more modular and reusable, with the added benefit of simplifying the code.
+
+Here is the equivalent Hodgkin-Huxley neuron using predefined mechanisms:
+```matlab
+data = dsSimulate('dv/dt = 10 + @current/Cm; Cm=1; v(0)=-65; {iNa,iK}'); % the cell {iNa,iK} specifies the mechanisms to use
+
+% plotting
+figure;
+plot(data.time,data.(data.labels{1}))
+xlabel('time (ms)');
+ylabel('membrane potential (mV)');
+title('Hodgkin-Huxley neuron')
 
 % View the mechanism files:
-[~,eqnfile]=dsLocateModelFiles('iNa.mech'); edit(eqnfile{1});
-[~,eqnfile]=dsLocateModelFiles('iK.mech');  edit(eqnfile{1});
-% Mechanisms can be custom built; however, DynaSim does come pakaged with
-% some common ones like popular ion currents (see <dynasim>/models).
+[~,eqnfile] = dsLocateModelFiles('iNa.mech'); edit(eqnfile{1});
+[~,eqnfile] = dsLocateModelFiles('iK.mech');  edit(eqnfile{1});
 ```
 
-Example of a bursting neuron model using three predefined current mechanisms
-```
+The built-in DynaSim mechanism library has models for many common ion currents (see the _models_ folder). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
+
+Using this modular framework, let's add another ion current to our previous model in order to make it [burst](http://www.scholarpedia.org/article/Burst): the [M-current](https://en.wikipedia.org/wiki/M_current) (we will also use slightly different Na and K currents). As described in the spike frequency adaptation chapter of [Christoph Börgers](http://emerald.tufts.edu/~cborgers/)' modeling book, [_An Introduction to Modeling Neuronal Dynamics_](http://www.springer.com/us/book/9783319511702)), "M-currents are depolarization-activated, slowly decaying, hyperpolarizing potassium currents. The name comes from the fact that they are down-regulated by activation of the muscarinic acetylcholine receptors (the M stands for muscarinic)." As Izhikevich mentions in his chapter on bursting, an M-current provides negative feedback to stop spiking temporarily, thus creating a burst.
+
+Here is an example of a bursting neuron model using three predefined current mechanisms:
+```matlab
 eqns='dv/dt=Iapp+@current; {iNaF,iKDR,iM}; Iapp=5; gNaF=100; gKDR=5; gM=1.5; v(0)=-70';
-data=dsSimulate(eqns, 'tspan',[0 200]);
-figure; plot(data.time,data.(data.labels{1})) % <-- Figure 3 in DynaSim paper
-xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Hodgkin-Huxley-type intrinsically bursting neuron')
-```
-![IB](https://github.com/DynaSim/docs/blob/master/IB.png)
+data = dsSimulate(eqns, 'tspan',[0 200]);
 
-Example of the same bursting neuron using a predefined population
+% plotting
+figure;
+plot(data.time,data.(data.labels{1})) % <-- Figure 3 in DynaSim paper
+xlabel('time (ms)');
+ylabel('membrane potential (mV)');
+title('Hodgkin-Huxley-type intrinsically bursting neuron')
 ```
+![bursting neuron simulation](https://github.com/DynaSim/docs/blob/master/IB.png)
+
+In addition to predefining the model mechanisms, it is also possible to predefine the population (i.e., a model with a collection of mechanisms). This permits the modular combination of different predefined neuron types for example. Predefined populations are stored in text files (e.g., 'IB.pop', using the preferred _pop_ extension), and simulated by passing the file name to dsSimulate (e.g., `dsSimulate('IB')`) or by equating population equations to it in the DynaSim specification structure (see below).
+
+Example of the same bursting neuron using a predefined population:
+```matlab
 eqns='IB'; % file name of predefined model of intrinsically bursting (IB) neuron
-data=dsSimulate(eqns, 'vary',{'IB','Iapp',5}, 'tspan',[0 200]);
-figure; plot(data.time,data.(data.labels{1}))
-xlabel('time (ms)'); ylabel('membrane potential (mV)'); title('Predefined Intrinsically Bursting neuron')
+data = dsSimulate(eqns, 'vary',{'IB','Iapp',5}, 'tspan',[0 200]);
+
+% plotting
+figure;
+plot(data.time,data.(data.labels{1}))
+xlabel('time (ms)');
+ylabel('membrane potential (mV)');
+title('Predefined Intrinsically Bursting neuron');
+
+% View the predefined population file:
+[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});
 ```
 
-Predefined populations are stored in text files (e.g., 'IB.pop') and 
-simulated by passing the file name to dsSimulate (e.g., dsSimulate('IB'))
-or by equating population equations to it in the DynaSim specification
-structure (see below).
 
-View the predefined population file:
-`[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
-
----
 ## pyramidal-interneuron-network-gamma
 
 BUILDING LARGE MODELS WITH MULTIPLE POPULATIONS AND CONNECTIONS
@@ -243,7 +260,7 @@ Setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING)
 
 ![ping-architecture](https://github.com/DynaSim/docs/blob/master/ping-architecture.png)
 
-```
+```matlab
 % define equations of cell model (same for E and I populations)
 eqns={
   'dv/dt=Iapp+@current+noise*randn(1,N_pop); Iapp=0; noise=0'
@@ -326,7 +343,7 @@ in the [Function Reference](https://dynasim.github.io/docs/) for more details an
 
 Izhikevich study of neuro-computational properties (using Syntax 1). 
 Based on: http://www.izhikevich.org/publications/izhikevich.m
-```
+```matlab
 eqns={
   'a=.02; b=.2; c=-65; d=6; I=14'
   'dv/dt=.04*v^2+5*v+140-u+I; v(0)=-70'
@@ -349,7 +366,7 @@ dsPlot(data);
 ```
 
 Vary two parameters (run a simulation for all combinations of values) using Syntax 2:
-```
+```matlab
 vary={
   'E'   ,'Iapp',[0 10 20];      % amplitude of tonic input to E-cells
   'I->E','tauD',[5 10 15]       % inhibition decay time constant from I to E
@@ -378,24 +395,24 @@ How to: set `save_data_flag` to 1 and (optionally) `study_dir` to /path/to/outpu
 Save data from a single simulation
 
 Example using the previous sPING model:
-```
+```matlab
 data=dsSimulate(s,'save_data_flag',1,'study_dir','demo_sPING_1');
 ```
 
 Loading the saved data from disk:
-```
+```matlab
 data=dsImport('demo_sPING_1');
 ```
 
 Save data for a set of simulations:
-```
+```matlab
 % Specify what to vary
 vary={'E','Iapp',[0 10 20]}; % vary the amplitude of tonic input to E-cells
 data=dsSimulate(s, 'save_data_flag',1, 'study_dir','demo_sPING_2','vary',vary);
 ```
 
 Load and plot the saved data:
-```
+```matlab
 data_from_disk = dsImport('demo_sPING_2');
 dsPlot(data_from_disk);
 dsPlot(data_from_disk,'variable','E_v');
