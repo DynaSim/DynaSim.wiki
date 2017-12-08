@@ -73,6 +73,7 @@ ylabel('z'); % asign the y-axis label
 ```
 
 Here is the resulting plot:
+
 ![lorenz attractor simulation plot](https://github.com/DynaSim/docs/blob/master/lorenz.png)
 
 
