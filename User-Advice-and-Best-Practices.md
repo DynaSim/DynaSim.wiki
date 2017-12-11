@@ -1,7 +1,6 @@
 ## Managing model files
 
-- Store all model files in a single directory. If using predefined mechanisms or populations from the default library, copy all files from the `DynaSim/models` directory into that directory.
-- Execute calls to `dsSimulate` from that working directory.
+- https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms#recommended-practice
 
 ## Batch Cluster Simulation
 
