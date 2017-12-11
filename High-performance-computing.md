@@ -49,6 +49,8 @@ data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parallel_flag',1);
 ## cluster-computing
 RUNNING SIMULATIONS ON A COMPUTER CLUSTER
 
+Users are advised to check whether their institution has a linux [cluster](https://en.wikipedia.org/wiki/Computer_cluster)/supercomputer. If not, users may get a [free allocation](https://www.nsgportal.org/gest/reg.php) on the [Neuroscience Gateway (NSG)](http://www.nsgportal.org/). The "NSG, a resource for the neuroscience community, is funded by current and past grants from the US National Science Foundation, the US National Institute of Health, and the UK Biotechnology and Biological Sciences Research Council."
+
 DynaSim creates m-files called jobs that run `dsSimulate` for one or
 more simulations. Jobs are saved in ~/batchdirs/<study_dir> and are
 submitted to the cluster queue using the Sun Grid Engine command `qsub`. 
