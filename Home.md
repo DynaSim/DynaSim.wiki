@@ -6,12 +6,12 @@
   * [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
   * Tutorials
     * [Getting started](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
-    * [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
     * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
     * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   * Examples
     * [Connecting cortical and thalamic networks](https://github.com/DynaSim/DynaSim/wiki/Connecting-cortical-and-thalamic-models)
     * [Remixing predefined populations](https://github.com/DynaSim/DynaSim/wiki/Remixing-predefined-populations)
+    * [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
     * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
     * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
     * [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
