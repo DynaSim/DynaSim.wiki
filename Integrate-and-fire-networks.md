@@ -4,7 +4,7 @@ Networks of integrate-and-fire neurons with axonal delays and refractory period
 - delay [ms]: axonal delay
 - tspike: reserved variable for storing past spike times when monitoring spikes
 
-1 E-cell driving 1 I-cell:
+1 E-cell (excitatory) driving 1 I-cell (inhibitory):
 ```matlab
 LIF={
     'dV/dt=(E-V+R*I+noise*randn-@isyn)/tau; V(0)=-65'
