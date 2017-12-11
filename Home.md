@@ -21,7 +21,7 @@
 * [Function Reference](https://dynasim.github.io/docs/function_reference)
 * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices) (NEEDS IMPROVEMENT)
 * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A) (NEEDS IMPROVEMENT)
-* [Cluster Linux Tips](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
+* [Linux Cluster Help](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
 
 ### Support
 - Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
