@@ -25,7 +25,7 @@
 
 ### Support
 - Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
-- Report issues [here](https://github.com/DynaSim/DynaSim/issues).
+- Report code bugs and feature requests on the [issues page](https://github.com/DynaSim/DynaSim/issues).
 
 ### Developers
 - [Developer Central](https://github.com/DynaSim/DynaSim/wiki/Developer-Central)
