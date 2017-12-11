@@ -1,5 +1,4 @@
-
-Contents:
+## Overview:
 - [Tips for efficient simulation](#tips)
 - [Parallel computing](#parallel-computing)
 - [Cluster computing](#cluster-computing)
