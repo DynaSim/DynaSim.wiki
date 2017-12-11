@@ -17,4 +17,4 @@
 ### Mailing lists
 - Join the [developer mailing list](https://groups.google.com/forum/#!forum/dynasim-developers) to participate in development discussion.
 
-[Issues ](https://github.com/DynaSim/DynaSim/issues).
+[Issues](https://github.com/DynaSim/DynaSim/issues).
