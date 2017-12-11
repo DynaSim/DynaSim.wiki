@@ -13,7 +13,7 @@ vary={'HH','Iapp',[0 10 20]}; % parameter space to explore
 ```
 
 ## tips
-Tips for efficient simulation
+[Best practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#batch-cluster-simulation)
 
 For running one or more simulations, consider adjusting these simulator options:
 ```
