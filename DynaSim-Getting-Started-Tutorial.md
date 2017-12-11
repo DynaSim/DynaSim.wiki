@@ -214,6 +214,8 @@ title('Predefined Intrinsically Bursting neuron');
 [~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});
 ```
 
+For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
+
 
 ## pyramidal-interneuron-network-gamma
 
