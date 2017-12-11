@@ -5,6 +5,8 @@ Contents:
 - [Cluster computing](#cluster-computing)
 - [Compilation](#compilation)
 
+***
+
 Prepare model specification:
 ```
 eqns='HH.pop';                % predefined Hodgkin-Huxley neuron
