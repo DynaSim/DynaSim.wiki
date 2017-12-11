@@ -1,0 +1,20 @@
+### Getting Started
+* [How DynaSim works](https://github.com/DynaSim/DynaSim/wiki/Technical-details)
+* [Code Logic Diagram](https://dynasim.github.io/docs/graph.png)
+* [DynaSim Git "Feature Branch" Workflow](https://github.com/DynaSim/DynaSim/wiki/Feature-Branch-Workflow-Tutorial)
+* [Branch Update Workflow](https://github.com/DynaSim/DynaSim/wiki/Branch-Update-Workflow)
+* [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
+* [Dev Advice, Best Practices, and Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide)
+
+### Function Documentation
+* [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
+
+### Testing
+* [CI Status](https://github.com/DynaSim/DynaSim/wiki/CI-Status)
+* [Unit Testing Function Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Function-Template)
+* [Unit Testing Test Template](https://github.com/DynaSim/unit-test/blob/master/dsUnitTemplate.m)
+
+### Mailing lists
+- Join the [developer mailing list](https://groups.google.com/forum/#!forum/dynasim-developers) to participate in development discussion.
+
+[Issues ](https://github.com/DynaSim/DynaSim/issues).
