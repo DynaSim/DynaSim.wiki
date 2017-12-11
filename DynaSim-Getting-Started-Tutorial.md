@@ -74,7 +74,7 @@ ylabel('z'); % asign the y-axis label
 
 Here is the resulting plot:
 
-![lorenz attractor simulation plot](https://github.com/DynaSim/docs/blob/master/lorenz.png)
+![lorenz attractor simulation plot](https://github.com/DynaSim/docs/blob/master/img/lorenz.png)
 
 
 ## Izhikevich Neuron
@@ -121,7 +121,7 @@ xlabel('time (ms)');
 ylabel('INput, I(t)');
 ```
 
-![izhikevich neuron simulation](https://github.com/DynaSim/docs/blob/master/izhikevich.png)
+![izhikevich neuron simulation](https://github.com/DynaSim/docs/blob/master/img/izhikevich.png)
 
 
 ## Hodgkin-Huxley Model
@@ -194,7 +194,7 @@ xlabel('time (ms)');
 ylabel('membrane potential (mV)');
 title('Hodgkin-Huxley-type intrinsically bursting neuron')
 ```
-![bursting neuron simulation](https://github.com/DynaSim/docs/blob/master/IB.png)
+![bursting neuron simulation](https://github.com/DynaSim/docs/blob/master/img/IB.png)
 
 In addition to predefining the model mechanisms, it is also possible to predefine the population (i.e., a model with a collection of mechanisms). This permits the modular combination of different predefined neuron types for example. Predefined populations are stored in text files (e.g., 'IB.pop', using the preferred _pop_ extension), and simulated by passing the file name to dsSimulate (e.g., `dsSimulate('IB')`) or by equating population equations to it in the DynaSim specification structure (see below).
 
@@ -259,7 +259,7 @@ See `dsCheckSpecification` in the [Function Reference](https://dynasim.github.io
 
 Setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING)
 
-![ping-architecture](https://github.com/DynaSim/docs/blob/master/ping-architecture.png)
+![ping-architecture](https://github.com/DynaSim/docs/blob/master/img/ping-architecture.png)
 
 ```matlab
 % define equations of cell model (same for E and I populations)
@@ -293,7 +293,7 @@ data=dsSimulate(s);
 dsPlot(data); % <-- Figure 4 in DynaSim paper
 ```
 
-![ping-dynamics](https://github.com/DynaSim/docs/blob/master/ping-dynamics.png)
+![ping-dynamics](https://github.com/DynaSim/docs/blob/master/img/ping-dynamics.png)
 
 View the connection mechanism file:
 `[~,eqnfile]=dsLocateModelFiles('iAMPA.mech'); edit(eqnfile{1});`
@@ -314,7 +314,7 @@ Explore sPING in DynaSim GUI:
 
 `dynasim(s); % Display model "s" in the DynaSim GUI`
 
-![ping-gui](https://github.com/DynaSim/docs/blob/master/ping-gui.png)
+![ping-gui](https://github.com/DynaSim/docs/blob/master/img/ping-gui.png)
 
 Notes: 
 - DynaSim GUI is only supported in MATLAB at this time.
@@ -377,7 +377,7 @@ dsPlot(data,'plot_type','rastergram'); % <-- Figure 5 in DynaSim paper
 dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 ```
 
-![ping-vary](https://github.com/DynaSim/docs/blob/master/ping-vary.png)
+![ping-vary](https://github.com/DynaSim/docs/blob/master/img/ping-vary.png)
 
 ---
 ## saving-data
