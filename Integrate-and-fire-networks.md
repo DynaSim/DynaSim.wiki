@@ -1,4 +1,4 @@
-Networks of integrate-and-fire neurons with axonal delays and refractory period
+Networks of [integrate-and-fire neurons](https://en.wikipedia.org/wiki/Biological_neuron_model#Integrate-and-fire) with axonal delays and refractory period
 - tau [ms]: membrane time constant (RC)
 - tref [ms]: absolute refractory period
 - delay [ms]: axonal delay
