@@ -5,6 +5,7 @@
 * [Branch Update Workflow](https://github.com/DynaSim/DynaSim/wiki/Branch-Update-Workflow)
 * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
 * [Dev Advice, Best Practices, and Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide)
+* [Matlab–Octave Programming Differences](https://en.wikibooks.org/wiki/MATLAB_Programming/Differences_between_Octave_and_MATLAB)
 
 ### Function Documentation
 * [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
