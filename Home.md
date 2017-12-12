@@ -19,7 +19,7 @@
   * [Cortical network with multicompartment neurons](https://github.com/jsherfey/PFC_models) (repository)
   * [Thalamic alpha rhythm](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
 * Reference
-  * [Function Reference](https://dynasim.github.io/docs/function_reference)
+  * [Function Reference](https://dynasim.github.io/docs/function_reference/menu)
   * [Option Reference](https://github.com/DynaSim/DynaSim/wiki/Option-reference)
 * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices) (NEEDS IMPROVEMENT)
 * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A) (NEEDS IMPROVEMENT)
