@@ -26,6 +26,7 @@
 * [Linux Cluster Usage](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
 
 ### Support
+- [How to get the most effective support](https://github.com/DynaSim/DynaSim/wiki/Support-Guidance)
 - Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
 - Report code bugs and feature requests on the [issues page](https://github.com/DynaSim/DynaSim/issues).
 
