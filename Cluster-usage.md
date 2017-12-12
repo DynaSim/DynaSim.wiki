@@ -24,4 +24,4 @@ For more help, see the [online BU SCC cluster support](https://www.bu.edu/tech/s
 ## Accessing nodes
 The way to access centos7 nodes manually is by adding the directive `-l centos7=TRUE`, so you can connect to a node like this: `qrsh -l centos7=TRUE`
 
-DynaSim manages that for you transparently when submitting loop batches (although it remains to be ported to `array` and `array_one_file`, see issue https://github.com/DynaSim/DynaSim/issues/249).
+DynaSim manages that for you transparently when submitting loop batches (although it remains to be ported to `array` and `array_one_file`, see issue [#249](https://github.com/DynaSim/DynaSim/issues/249)).
