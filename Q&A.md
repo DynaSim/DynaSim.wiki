@@ -11,7 +11,7 @@
     ```
   * see [issue #62](https://github.com/DynaSim/DynaSim/issues/62)
 * How to vary a specific mechanism's parameter when the parameter name is shared by multiple mechanisms?
-  * Use `{'pop.mech','param',values}` in the vary cell array
+  * Use `{'popX.mechY','param',values}` in the vary cell array
 * How to change default figure size?
   * see [issue #113](https://github.com/DynaSim/DynaSim/issues/113) discussion. One way is to add code like this to the startup.m file:
     ```matlab
