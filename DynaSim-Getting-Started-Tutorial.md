@@ -44,11 +44,11 @@ eqns={
 };
 ```
 
-The function [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate.html) is called to simulate the model:
+The function [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate) is called to simulate the model:
 `data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');`
 
 ### dsSimulate
-The [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate.html) function has the form: `data = dsSimulate(model, 'option1',value1, 'option2',value2,...)`. The options and values are paired. Here, we introduce two 'option' keys:
+The [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate) function has the form: `data = dsSimulate(model, 'option1',value1, 'option2',value2,...)`. The options and values are paired. Here, we introduce two 'option' keys:
   - `tspan`: time limits for the integration in units of milliseconds [ms], given as a numeric vector of length 2.
   - `solver`: numerical method used to solve (i.e., integrate) the ODEs. The default is `rk4`, a [4th-order Runge-Kutta method](https://en.wikipedia.org/wiki/Runge–Kutta_methods). Other options include:
     - 'euler': [fixed time-step Euler](https://en.wikipedia.org/wiki/Euler_method)
