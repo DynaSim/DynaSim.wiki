@@ -11,7 +11,7 @@ The cortical model can be found here: https://github.com/jsherfey/PFC_models. Th
 2. download [thalamic model](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms)
     - `git clone git@github.com:asoplata/ching2010_tcre_dynasim_mechanisms.git`
     - move ching2010_tcre_dynasim_mechanisms/models/*.mech files to MODEL_DIR; or, run script and save *.mat
-3. Combine models
+3. Combine models using one of the following approaches:
     - In Matlab, given two model specifications stored in separate MAT files:
         1. load PFC and thalamic models
         2. add synaptic connection mechanisms
