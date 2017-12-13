@@ -11,7 +11,7 @@
   * [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
   * [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
   * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
-  * [Integrate-and-fire networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
+  * [Monitoring spikes in LIF networks with STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   * [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
   * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
   * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
