@@ -1,8 +1,16 @@
 Networks of [integrate-and-fire neurons](https://en.wikipedia.org/wiki/Biological_neuron_model#Integrate-and-fire) with axonal delays and refractory period
+
+Model parameters:
 - tau [ms]: membrane time constant (RC)
 - tref [ms]: absolute refractory period
 - delay [ms]: axonal delay
 - tspike: reserved variable for storing past spike times when monitoring spikes
+
+Monitoring spikes in DynaSim: 
+- how to: include the statement `monitor VAR.spikes(threshold)` or `monitor VAR.spikes(threshold,buffer_size)` with the equations defining the dynamics of state variable `VAR`.
+- threshold: spike detection threshold for upward crossing of state variable `VAR` (e.g., `V`). value: numeric or parameter name.
+- buffer_size: number of spikes to store in spike buffer (default: 2). value: numeric.
+- spike times from the buffer can be incorporated into equations using the reserved variable names `tspike` in intrinsic population dynamics or `tspike_pre` and `tspike_post` in the equations of connection mechanisms.
 
 1 E-cell (excitatory, e.g., [pyramidal cell](https://en.wikipedia.org/wiki/Pyramidal_cell)) driving 1 I-cell (inhibitory, e.g., [interneuron](https://en.wikipedia.org/wiki/Interneuron)):
 ```matlab
@@ -10,7 +18,7 @@ LIF={
     'dV/dt=(E-V+R*I+noise*randn-@isyn)/tau; V(0)=-65'
     'if( any(t<tspike + tref, 1) )(V=reset)'
     'tau=10; tref=10; E=-70; thresh=-55; reset=-75; R=9; I=1.55; noise=100'
-    'monitor V.spikes(thresh)'
+    'monitor V.spikes(thresh,2)'
      };
 
 iampa={
