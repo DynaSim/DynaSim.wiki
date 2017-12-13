@@ -53,3 +53,9 @@ s.cons(1).mechanism_list='iAMPA';
 s.cons(2).direction='TC->PYd';
 s.cons(2).mechanism_list={'iAMPA','iNMDA'}.
 ```
+
+Documentation: Using predefined model objects from the DynaSim library:
+
+- Predefined mechanisms are stored in *.mech files (e.g., mech1.mech, mech2.mech) and include linkers that make their functions and state variables available for use in other mechanism and population equations. They can be specified in spec.populations.equations as 'dX/dt=f(X,t); ...; {mech1,mech2,...}' or using spec.populations.mechanism_list = {'mech1','mech2',...}.
+- Predefined populations of point neurons are stored in *.pop files (e.g., pop1.pop) and are standalone population models. They can be specified in spec.populations.equations (e.g., spec.populations.equations='pop1').
+- Predefined networks and multicompartment neurons are stored using functions (in *.m files) (e.g., net1.m, net2.m) that return specification structures, which also specify standalone models. They can be used the same way specification structures are used; e.g., dsPlot(dsSimulate(net1)), dsPlot(dsSimulate(dsApplyModifications(net1,{'object','key',value}))), and dsPlot(dsSimulate(dsCombineSpecifications(net1,net2))).
