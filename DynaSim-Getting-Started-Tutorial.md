@@ -312,7 +312,7 @@ can be set as a numeric matrix or a string that evaluates to a numeric
 matrix of the correct dimensions.
 
 ---
-## graphical-interface
+## DynaSim Graphical User Interface
 Explore sPING in DynaSim GUI:
 
 `dynasim(s); % Display model "s" in the DynaSim GUI`
