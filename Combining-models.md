@@ -5,6 +5,7 @@ Contents:
 - [Method 2: use `dsApplyModifications` to add connections](#using-dsapplymodifications-to-add-connections)
 - [Specifying connectivity matrices](#specifying-connectivity-matrices)
 - [Advanced tips](#advanced-tips)
+- [Using predefined model objects](#using-predefined-model-objects-from-the-dynaSim-library)
 
 Procedure: load two specifications and connection one or more populations
 (or compartments) in one specification to populations (or compartments)
@@ -30,7 +31,7 @@ populations or compartments defined in them.
 ## Manually add connections
 
 ```
-s=dsCombineSpecifications(s1,s2);
+s=dsCombineSpecifications(s1,s2); % concatenate specifications
 s.connections(1).direction='RS->FS';               % "RS" and "FS" are population names in "RS.pop" and "FS.pop"
 s.connections(1).mechanism_list={'iAMPA','iNMDA'}; % see DynaSim/models for a list of mechanisms in the DynaSim library (e.g., iAMPA.mech, iNMDA.mech)
 s.connections(2).direction='FS->RS';
@@ -41,19 +42,19 @@ vary={'FS->RS.iGABAa','gSYN',[0 1]    % enter "open iGABAa.mech" to see GABAa pa
       'RS->FS.iNMDA' ,'gNMDA',[0 20]};% enter "open iNMDA.mech" to see NMDA parameters
 simulator_options={'vary',vary,'tspan',[0 1000],'solver','rk1','dt',.01,'verbose_flag',1};
 
-data=dsSimulate(s,simulator_options{:});
-dsPlot(data,'plot_type','waveform');
+data=dsSimulate(s,simulator_options{:}); % run simulation
+dsPlot(data,'plot_type','waveform');     % plot results
 ```
 
 ## Using `dsApplyModifications` to add connections
 
 ```
-s=dsCombineSpecifications(s1,s2);
-s=dsApplyModifications(s,{'RS->FS','mechanism_list','+(iAMPA,iNMDA)'});
-s=dsApplyModifications(s,{'FS->RS','mechanism_list','+iGABAa'});
-data=dsSimulate(s,simulator_options{:});
-dsPlot(data,'plot_type','waveform');
-dsPlot(data,'plot_type','raster');
+s=dsCombineSpecifications(s1,s2); % concatenate specifications
+s=dsApplyModifications(s,{'RS->FS','mechanism_list','+(iAMPA,iNMDA)'}); % add AMPA and NMDA synapses from RS to FS
+s=dsApplyModifications(s,{'FS->RS','mechanism_list','+iGABAa'});        % add GABAa synapse from FS to RS
+data=dsSimulate(s,simulator_options{:}); % run simulation
+dsPlot(data,'plot_type','waveform');     % waveform plots
+dsPlot(data,'plot_type','raster');       % raster plots
 ```
 
 In these examples, each specification contains a point neuron model.
@@ -79,102 +80,55 @@ repositories could be similarly combined:
 
 Using connectivity matrices defined in script:
 ```
-nRS=10;
-nFS=2;
+nRS=10; % # of RS cells
+nFS=2;  % # of FS cells
 netcon=rand(nFS,nRS)<.5; % this can be any matrix with dimensions [N_pre x N_post]
-s=dsApplyModifications(s,{'RS','size',nRS});
-s=dsApplyModifications(s,{'FS','size',nFS});
-s=dsApplyModifications(s,{'FS->RS','netcon',netcon});
-data=dsSimulate(s,simulator_options{:});
-dsPlot(data,'plot_type','raster');
+s=dsApplyModifications(s,{'RS','size',nRS}); % set size of RS population
+s=dsApplyModifications(s,{'FS','size',nFS}); % set size of FS population
+s=dsApplyModifications(s,{'FS->RS','netcon',netcon}); % set connectivity matrix "netcon" from FS to RS cells
+data=dsSimulate(s,simulator_options{:}); % run simulation
+dsPlot(data,'plot_type','raster');       % plot results
 ```
 
 Using expressions that evaluate to the appropriate connectivity matrix:
 ```
-s=dsApplyModifications(s,{'FS->RS','netcon','rand(Npre,Npost)<.5'});
-data=dsSimulate(s,simulator_options{:});
-dsPlot(data,'plot_type','raster');
+s=dsApplyModifications(s,{'FS->RS','netcon','rand(Npre,Npost)<.5'}); % set connectivity matrix "netcon"
+data=dsSimulate(s,simulator_options{:}); % run simulation
+dsPlot(data,'plot_type','raster');       % plot results
 ```
 
 ## Advanced tips
 
-Advanced tip: the fastest simulation with a custom connectivity matrix can 
-be achieved by specifying the desired custom matrix within the connection
-mechanism *.mech file. This can be achieved in three ways: (1) specify the
-connectivity using built-in Matlab functions in a single line in the mechanism 
-file (e.g., `netcon=rand(N_pre,N_post)<prob; prob=.5` in `myAMPA.mech`), 
-(2) creating an external function (e.g., `get_connectivity`) that
+Other tips for working with predefined specifications using `dsApplyModifications`:
+- Rename populations to avoid duplicate names: 
+    e.g.) `s=dsApplyModifications(s,{'RS','name','CtxRS'});`
+- Modify population size without searching the specification: 
+  e.g.) `s=dsApplyModifications(s,{'RS','size',10});`
+- Modify parameters without searching the specification: 
+  e.g.) `s=dsApplyModifications(s,{'RS','Cm',1.2});`
+- Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS): 
+  e.g.) `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
+
+Efficient synapse computation:
+- The fastest simulation with a custom connectivity matrix can be achieved by specifying the desired custom matrix within the connection mechanism *.mech file. This can be achieved in three ways:
+    - Specify the connectivity using built-in Matlab functions in a single line in the mechanism 
+file (e.g., `netcon=rand(N_pre,N_post)<prob; prob=.5` in `myAMPA.mech`)
+    - Creating an external function (e.g., `get_connectivity`) that
 returns the desired connectivity matrix and using the output to define the
 connectivity matrix in the mechanism file (e.g.,
-`netcon=get_connectivity(N_pre,N_post)` in `myAMPA.mech`), or (3) saving the
-matrix to a MAT file and using it to define connectivity in the mechanism
+`netcon=get_connectivity(N_pre,N_post)` in `myAMPA.mech`)
+    - Saving the matrix to a MAT file and using it to define connectivity in the mechanism
 file (e.g., `netcon=getfield(load('my_connectivity.mat','netcon'))` in
 `myAMPA.mech`). Note: the variable `netcon` can be given any other name in
 the custom `myAMPA.mech` file.
+- In some cases, use sparse matrices can be more efficient. Sparse connectivity matrices will be used if `sparse_flag` is set to `1` in the call to `dsSimulate`.
 
 Tips for storing specifications to facilitate combination:
-- Specifications stored in MAT file
-- Specifications stored in m-file functions
-Other tips for working with remixed specifications:
-- Rename populations using dsApplyModifications to avoid duplicate names
-  e.g.) `s=dsApplyModifications(s,{'RS','name','CtxRS'});`
-- Modify pop size using dsApplyModifications without searching the spec
-  e.g.) `s=dsApplyModifications(s,{'RS','size',10});`
-- Modify parameters using dsApplyModifications without searching the spec
-  e.g.) `s=dsApplyModifications(s,{'RS','Cm',1.2});`
-- Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS)
-  e.g.) `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
+- Specifications stored in MAT file. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
+- Specifications stored in m-file functions. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`.
 
-## Working with model specifications stored in MAT files
+## Using predefined model objects from the DynaSim library
 
-Example: (thalamus and cortex specifications stored variable "spec" in MAT files) 
-```
-load('thalamus.mat'),'spec'); s1=spec;
-load('cortex.mat'),'spec'); s2=spec;
-```
-Everything else is the same as before.
-
----
-
-- `git clone git@github.com:jsherfey/PFC_models.git`
-- `git clone git@github.com:asoplata/ching2010_tcre_dynasim_mechanisms.git`
-
-- In Matlab, given two sets of model files (e.g., *.mech, *.pop) stored in separate model directories (e.g., two repositories)
-- In Matlab, given two m-files defining model specifications for two models
-
-Simple approach:
-```
-Create dsCombineSpecifications(): concatenate pops, cons, and .mechanisms from two specifications
-Example: combine my PFC model with Austin's thalamic model
-s1=get_thalamus('awake'); % given function: get_thalamus.m
-s2=get_PFC('DS02'); % given function: get_PFC.m
-s=dsCombineSpecifications(s1,s2);
-s=dsApplyModifications(s,{'PYa->TC','mechanism_list','+iAMPA'});
-s=dsApplyModifications(s,{'TC->PYd','mechanism_list','+(iAMPA,iNMDA)''});
-AND
-s1=getfield(load('thalamus_awake.mat'),'specification');
-s2=getfield(load('PFC_DS02.mat'),'specification');
-...
-OR (equivalently) --
-
-More complicated approach using a single specification structure:
-
-Create isfunction(): https://blogs.mathworks.com/loren/2013/08/26/what-kind-of-matlab-file-is-this/
-Create dsCheckSpecification/findspecinscript(file): run(file); vars=who; for var in vars: if isfield(var,'populations'), s=var; end
-in dsCheckSpecification: if .eqns == 'file.m', if isfunction('file'), s2=eval('file'); else s2=findspecinscript('file'); end; elseif .eqns == 'file.mat', s2=getfield(load('file.mat'),'spec'); end; s=dsCombineSpecifications(s,s2)
-Need to support setting s.pops.eqns to a full specification. e.g., s.pops(i).eqns=get_cell('DS02PYjs',100). approach: remove pops(i) then concatenate s and pops(i).
-Example: combine my PFC model with Austin's thalamic model
-s.pops(1).eqns=get_thalamus('awake'); % returns full specification for the awake thalamic network
-s.pops(2).eqns=get_PFC('DS02'); % returns full specification for the prefrontal network with multicompartment cells
-s.cons(1).direction='PYa->TC';
-s.cons(1).mechanism_list='iAMPA';
-s.cons(2).direction='TC->PYd';
-s.cons(2).mechanism_list={'iAMPA','iNMDA'}.
-```
-
-Documentation: Using predefined model objects from the DynaSim library:
-
-- Predefined mechanisms are stored in *.mech files (e.g., mech1.mech, mech2.mech) and include linkers that make their functions and state variables available for use in other mechanism and population equations. They can be specified in spec.populations.equations as 'dX/dt=f(X,t); ...; {mech1,mech2,...}' or using spec.populations.mechanism_list = {'mech1','mech2',...}.
-- Predefined populations of point neurons are stored in *.pop files (e.g., pop1.pop) and are standalone population models. They can be specified in spec.populations.equations (e.g., spec.populations.equations='pop1').
-- Predefined networks and multicompartment neurons are stored using functions (in *.m files) (e.g., net1.m, net2.m) that return specification structures, which also specify standalone models. They can be used the same way specification structures are used; e.g., dsPlot(dsSimulate(net1)), dsPlot(dsSimulate(dsApplyModifications(net1,{'object','key',value}))), and dsPlot(dsSimulate(dsCombineSpecifications(net1,net2))).
-
+- Predefined mechanisms are stored in *.mech files (e.g., mech1.mech, mech2.mech) and include linkers that make their functions and state variables available for use in other mechanism and population equations. They can be specified using `spec.populations.equations='dX/dt=f(X,t); ...; {mech1,mech2,...}'` or `spec.populations.mechanism_list = {'mech1','mech2',...}`.
+- Predefined populations of point neurons are stored in *.pop files (e.g., popX.pop) and are standalone population models. They can be specified in spec.populations.equations (e.g., `spec.populations.equations='popX'`).
+- Predefined networks and multicompartment neurons are stored using functions (in *.m files) (e.g., net1.m, net2.m) that return specification structures, which also specify standalone models. They can be used the same way specification structures are used; e.g., `dsPlot(dsSimulate(net1))`, `dsPlot(dsSimulate(dsApplyModifications(net1,{'object','key',value})))`, and `dsPlot(dsSimulate(dsCombineSpecifications(net1,net2)))`.
