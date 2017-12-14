@@ -1,10 +1,9 @@
 DynaSim makes it easy to combine two or more existing DynaSim models. For instance, if you created a cortical model and someone else created a thalamic model, it is easy to combine them into a larger, thalamocortical model by concatenating their specifications and adding connections between their populations or compartments. This tutorial demonstrates how that can be achieved in DynaSim. The procedure is the same whether cells have one or more compartments and whether networks have one or more populations. This page demonstrates using the [`dsCombineSpecifications`](https://dynasim.github.io/docs/function_reference/functions/internal/dsCombineSpecifications) function to concatenate the specifications and adding connections between them either manually or using the [`dsApplyModifications`](https://dynasim.github.io/docs/function_reference/functions/internal/dsApplyModifications) function.
 
 Contents:
-- [Method 1: manually add connections](#manually-add-connections)
+- [Method 1: manually add connections to specification structure](#manually-add-connections)
 - [Method 2: use `dsApplyModifications` to add connections](#using-dsapplymodifications-to-add-connections)
 - [Specifying connectivity matrices](#specifying-connectivity-matrices)
-- [Advanced tips](#advanced-tips)
 - [Combining predefined model objects](#combining-predefined-model-objects)
 
 Procedure: load two specifications and connect one or more populations
