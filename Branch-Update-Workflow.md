@@ -4,7 +4,7 @@ Monthly (last Friday of each month), the branches should be merged in a particul
 1. Unit test debug and proceed if no errors
 1. Update master from debug
     - `git checkout master`
-    - `git merge debug --no-commit`, so that one can still edit the commit
+    - Merge debug into master with `git merge debug --no-commit`, so that one can still edit the commit
     - Confirm master is production-ready
         - fix conflicts
         - check qsub* permissions are `a+x`
