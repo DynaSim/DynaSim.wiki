@@ -5,7 +5,7 @@ Contents:
 - [Method 2: use `dsApplyModifications` to add connections](#using-dsapplymodifications-to-add-connections)
 - [Specifying connectivity matrices](#specifying-connectivity-matrices)
 - [Advanced tips](#advanced-tips)
-- [Using predefined model objects](#using-predefined-model-objects-from-the-dynaSim-library)
+- [Using predefined model objects](#using-predefined-model-objects)
 
 Procedure: load two specifications and connection one or more populations
 (or compartments) in one specification to populations (or compartments)
@@ -127,7 +127,7 @@ Tips for storing specifications to facilitate combination:
 - Specifications stored in MAT file. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
 - Specifications stored in m-file functions. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`.
 
-## Using predefined model objects from the DynaSim library
+## Using predefined model objects
 
 - Predefined mechanisms are stored in *.mech files (e.g., mech1.mech, mech2.mech) and include linkers that make their functions and state variables available for use in other mechanism and population equations. They can be specified using `spec.populations.equations='dX/dt=f(X,t); ...; {mech1,mech2,...}'` or `spec.populations.mechanism_list = {'mech1','mech2',...}`.
 - Predefined populations of point neurons are stored in *.pop files (e.g., popX.pop) and are standalone population models. They can be specified in spec.populations.equations (e.g., `spec.populations.equations='popX'`).
