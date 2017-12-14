@@ -20,7 +20,7 @@ s2=dsCheckSpecification('FS.pop'); % load FS specification from default DynaSim 
 ```
 Note: `dsCheckSpecification` is used here to load a demo specification from
 the DynaSim library; it does not need to be used with any user-defined
-specifications that you may have loaded into memory.
+specifications that you may have loaded into memory and stored in the variables `s1` and `s2`.
 
 The point neurons, multi-compartment cells, networks, or whatever is 
 specified in `s1` and `s2` can be combined into a new, larger model by 
