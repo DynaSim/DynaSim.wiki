@@ -109,6 +109,10 @@ Other tips for working with predefined specifications using `dsApplyModification
 - Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS): 
   e.g.) `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
 
+Tips for storing specifications to facilitate combination:
+- Specifications stored in MAT file. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`. Note: Models saved using the [DynaSim GUI](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#dynasim-graphical-user-interface) will be stored in MAT files and can be used in a script using this method.
+- Specifications stored in m-file functions. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
+
 Efficient preparation of synaptic computation:
 - The fastest simulation with a custom connectivity matrix can be achieved by specifying the desired custom matrix within the connection mechanism *.mech file. This can be achieved in three ways:
     - Specify the connectivity using built-in Matlab functions in a single line in the mechanism 
@@ -122,10 +126,6 @@ file (e.g., `netcon=getfield(load('my_connectivity.mat','netcon'))` in
 `myAMPA.mech`). Note: the variable `netcon` can be given any other name in
 the custom `myAMPA.mech` file.
 - In some cases, using sparse matrices can be more efficient. Sparse matrices will be used if `sparse_flag` is set to `1` in the call to `dsSimulate`.
-
-Tips for storing specifications to facilitate combination:
-- Specifications stored in MAT file. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`. Note: Models saved using the [DynaSim GUI](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#dynasim-graphical-user-interface) will be stored in MAT files and can be used in a script using this method.
-- Specifications stored in m-file functions. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
 
 ## Combining predefined model objects
 
