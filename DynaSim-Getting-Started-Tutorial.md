@@ -1,9 +1,9 @@
 # Overview
 - Introductory examples
   - [Lorenz attractor](#lorenz-attractor)
-  - [Izhikevich neuron](#izhikevich-neuron)
-  - [Hodgkin-Huxley neuron](#hodgkin-huxley-model)
-  - [Pyramidal Interneuron Network Gamma PING Rhythm](#pyramidal-interneuron-network-gamma-ping-rhythm)
+  - [Izhikevich Neuron](#izhikevich-neuron)
+  - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
+  - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
 - [DynaSim Graphical User Interface](#graphical-interface)
 - [Running sets of simulations varying model parameters](#varying-parameters)
 - [Saving simulated data](#saving-data)
@@ -124,9 +124,9 @@ ylabel('INput, I(t)');
 ![izhikevich neuron simulation](https://github.com/DynaSim/docs/blob/master/img/izhikevich.png)
 
 
-## Hodgkin-Huxley Model
+## Hodgkin-Huxley Neuron
 
-The [Izhikevich neuron](#izhikevich-neuron) is a simplified mathematical neuron model whose parameters do not directly map onto physiology. In contrast, the [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model) model is a more biophysically realistic conductance-based model with an electrical circuit analog. It has the property that each parameter has a physiological correlate that is measurable experimentally.
+The [Izhikevich neuron](#izhikevich-neuron) is a simplified mathematical neuron model whose parameters do not directly map onto physiology. In contrast, the [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model) neuron model is a more biophysically realistic conductance-based model with an electrical circuit analog. It has the property that each parameter has a physiological correlate that is measurable experimentally.
 
 A Hodgkin-Huxley neuron simulation:
 ```matlab
@@ -217,7 +217,7 @@ title('Predefined Intrinsically Bursting neuron');
 For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
 
 
-## Pyramidal Interneuron Network Gamma PING Rhythm
+## PING-Pyramidal Interneuron Network Gamma Rhythm
 
 BUILDING LARGE MODELS WITH MULTIPLE POPULATIONS AND CONNECTIONS
 
