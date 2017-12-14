@@ -46,7 +46,7 @@ data=dsSimulate(s,simulator_options{:}); % run simulation
 dsPlot(data,'plot_type','waveform');     % plot results
 ```
 
-## Using `dsApplyModifications` to add connections
+## Using [`dsApplyModifications`](https://dynasim.github.io/docs/function_reference/functions/internal/dsApplyModifications) to add connections
 
 ```
 s=dsCombineSpecifications(s1,s2);                                       % concatenate specifications
