@@ -2,6 +2,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
 
 1. Install Matlab or GNU Octave.
     - [Matlab install help](https://www.mathworks.com/support/install-matlab.html)
+        - If you go to Boston University, you can go here to download MATLAB: http://www.bu.edu/tech/services/cccs/desktop/distribution/mathsci/matlab/
     - [Octave install help](https://wiki.octave.org/Category:Installation)
 1. Download the DynaSim toolbox using either:
     - [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates)
