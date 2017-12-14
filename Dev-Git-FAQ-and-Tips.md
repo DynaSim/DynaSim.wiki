@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+### Frequently Asked Questions
 
 - How to undo git changes?
   - [Use git checkout/revert/reset](https://www.atlassian.com/git/tutorials/undoing-changes).
@@ -39,7 +39,7 @@
   - In particular, use the command: `git filter-branch --index-filter 'git rm -rf --cached --ignore-unmatch DIRECTORY_NAME/' --prune-empty --tag-name-filter cat -- --all`
     - (E.g. use `--index-filter`, not `--tree-filter`)
 
-## Tips and Tricks
+### Tips and Tricks
 - [Git Tips and Tricks](https://git-scm.com/book/en/v1/Git-Basics-Tips-and-Tricks)
 - [Use hub for easier CLI github](https://hub.github.com)
 - Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
