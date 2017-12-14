@@ -1,7 +1,7 @@
 ## Managing model files
 
 - Store copies of all files for a given model in a single directory and execute calls to `dsSimulate` from that working directory.
-- If the model contains many files and the files are located in a folder hierarchy, use one of the techniques from section 3 of the [installation instructions](https://github.com/DynaSim/DynaSim/wiki/Installation) to add your model folder to the matlab path.
+  - If the model contains many files and the files are located in a folder hierarchy, use one of the techniques from section 3 of the [installation instructions](https://github.com/DynaSim/DynaSim/wiki/Installation) to add your model folder to the matlab path.
 - Store commonly use models in the `models/personal` directory
   - Alternatively, on Linux and Mac OS, one can make a [symbolic link](https://en.wikipedia.org/wiki/Symbolic_link) using [`ln -s source target`](http://man7.org/linux/man-pages/man1/ln.1.html) and store the files elsewhere. This is useful if one's models are stored inside of a separate git repository.
 - Manage versions using [git](https://git-scm.com/) with cloud sync to [github](https://github.com/) or [gitlab](https://gitlab.com/)
