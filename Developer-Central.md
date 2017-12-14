@@ -1,6 +1,7 @@
 ### Getting Started
 * [How DynaSim works](https://github.com/DynaSim/DynaSim/wiki/Technical-details)
 * [Code Logic Diagram](https://dynasim.github.io/docs/graph.png)
+* [Developer contribution using GitHub](https://github.com/DynaSim/DynaSim/wiki/Developer-contribution-using-GitHub)
 * [Branch Update Workflow](https://github.com/DynaSim/DynaSim/wiki/Branch-Update-Workflow)
 * [Developer Q&A](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
 * [Dev Advice, Best Practices, and Style Guide](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide)
