@@ -1,6 +1,3 @@
-Comment from Reviewer 3 (Q6):
-In Section 2, page 2, line 65, it says "large models can be specified easily from combinations of existing model components" but I don't think it is adequately shown how to do this.
-
 DynaSim makes it easy to combine two or more existing DynaSim models. For instance, if you created a cortical model and someone else created a thalamic model, it is easy to combine them into a larger, thalamocortical model by concatenating their specifications and adding connections between their populations or compartments. This example demonstrates how that can be achieved in DynaSim. The procedure is the same whether cells have one or more compartments and whether networks have one or more populations. This page demonstrates using the `dsCombineSpecifications` function to concatenate the specifications and adding connections between them either manually or using the `dsApplyModifications` function.
 
 Contents:
@@ -39,9 +36,9 @@ s.connections(1).mechanism_list={'iAMPA','iNMDA'}; % see DynaSim/models for a li
 s.connections(2).direction='FS->RS';
 s.connections(2).mechanism_list={'iGABAa'};
 
-vary={'FS->RS.iGABAa','gSYN',[0 1]    % enter "edit iGABAa.mech" to see GABAa parameters
-      'RS->FS.iAMPA' ,'gSYN',[0 1]    % enter "edit iAMPA.mech" to see AMPA parameters
-      'RS->FS.iNMDA' ,'gNMDA',[0 20]};% enter "edit iNMDA.mech" to see NMDA parameters
+vary={'FS->RS.iGABAa','gSYN',[0 1]    % enter "open iGABAa.mech" to see GABAa parameters
+      'RS->FS.iAMPA' ,'gSYN',[0 1]    % enter "open iAMPA.mech" to see AMPA parameters
+      'RS->FS.iNMDA' ,'gNMDA',[0 20]};% enter "open iNMDA.mech" to see NMDA parameters
 simulator_options={'vary',vary,'tspan',[0 1000],'solver','rk1','dt',.01,'verbose_flag',1};
 
 data=dsSimulate(s,simulator_options{:});
@@ -64,7 +61,7 @@ However, the same approach will work using any two specifications. For
 instance, if `s1` specifies a thalamic model, and `s2` specifies a
 cortical model, then a thalamo-cortical model can be created by following
 the same procedure, substituting the names of populations and choosing
-the desired connection mechanisms. For Method 1, the index into the
+the desired connection mechanisms. For Method 1 (Manually adding connections), the index into the
 `connections` field will need to be incremented to introduce new elements
 if any connections (e.g., between populations or compartments) already 
 exist in either `s1` or `s2`.
