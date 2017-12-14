@@ -6,7 +6,7 @@
   - Alternatively, on Linux and Mac OS, one can make a [symbolic link](https://en.wikipedia.org/wiki/Symbolic_link) using [`ln -s source target`](http://man7.org/linux/man-pages/man1/ln.1.html) and store the files elsewhere. This is useful if one's models are stored inside of a separate git repository.
 - Manage versions using [git](https://git-scm.com/) with cloud sync to [github](https://github.com/) or [gitlab](https://gitlab.com/)
 
-## Batch Cluster Simulation
+## High Performance Computing Optimization
 Recommended cluster parameter values to start with:
 * _solver_ = 'rk2'
 * _downsample_factor_ = 1/dt (note: must define dt first or assume default of 0.01 ms)
