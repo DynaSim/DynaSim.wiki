@@ -5,6 +5,7 @@
     3. submit a Pull Request to either `debug` or `dev` as listed below.
 - Some resources to learn Git include:
     - [The official online Git book](https://git-scm.com/)
+    - [Help for GitHub](https://help.github.com/)
 - Some resources to learn the Fork-and-Pull model of Git and GitHub include:
     - [A guide from Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows#forking-workflow)
     - [This gist by Chase Pettit](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
