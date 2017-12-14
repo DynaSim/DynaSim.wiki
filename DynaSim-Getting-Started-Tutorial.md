@@ -185,7 +185,7 @@ title('Hodgkin-Huxley neuron')
 [~,eqnfile] = dsLocateModelFiles('iK.mech');  edit(eqnfile{1});
 ```
 
-The built-in DynaSim mechanism library has models for many common ion currents (see the 'models' folder). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
+The built-in DynaSim mechanism library has models for many common ion currents (see the ['models' folder](https://github.com/DynaSim/DynaSim/tree/master/models)). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
 
 Using this modular framework, let's add another ion current to our previous model in order to make it [burst](http://www.scholarpedia.org/article/Burst): the [M-current](https://en.wikipedia.org/wiki/M_current) (we will also use slightly different Na and K currents). As described in the spike frequency adaptation chapter of [Christoph Börgers](http://emerald.tufts.edu/~cborgers/)' modeling book, [_An Introduction to Modeling Neuronal Dynamics_](http://www.springer.com/us/book/9783319511702)), 
 > "M-currents are depolarization-activated, slowly decaying, hyperpolarizing potassium currents. The name comes from the fact that they are down-regulated by activation of the muscarinic acetylcholine receptors (the M stands for muscarinic)." 
