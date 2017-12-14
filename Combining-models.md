@@ -6,13 +6,13 @@ Contents:
 - [Specifying connectivity matrices](#specifying-connectivity-matrices)
 - [Advanced tips](#advanced-tips)
 
-# Manually add connections
+## Manually add connections
 
-# Using `dsApplyModifications` to add connections
+## Using `dsApplyModifications` to add connections
 
-# Specifying connectivity matrices
+## Specifying connectivity matrices
 
-# Advanced tips
+## Advanced tips
 
 
 add GitHub wiki example connecting cortical and thalamic models
