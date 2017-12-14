@@ -7,7 +7,7 @@ Contents:
 - [Advanced tips](#advanced-tips)
 - [Using predefined model objects](#using-predefined-model-objects)
 
-Procedure: load two specifications and connection one or more populations
+Procedure: load two specifications and connect one or more populations
 (or compartments) in one specification to populations (or compartments)
 in the other specification.
 
