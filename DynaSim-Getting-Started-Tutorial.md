@@ -5,7 +5,8 @@
   - [Izhikevich Neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
     - [Mechanisms](#mechanisms)
-  - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
+  - Larger models:
+    - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
 - [DynaSim Graphical User Interface](#dynasim-graphical-user-interface)
 - [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
 - [Saving simulated data](#saving-simulated-data)
@@ -228,8 +229,6 @@ For more information, see the page on [using predefined populations](https://git
 
 ## PING-Pyramidal Interneuron Network Gamma Rhythm
 
-BUILDING LARGE MODELS WITH MULTIPLE POPULATIONS AND CONNECTIONS
-
 The above approach is sufficient for building single-compartment models
 with arbitrary complexity. However, larger multicompartment and network
 models require defining multiple compartments or cell types and connecting 
@@ -243,9 +242,9 @@ The latter advantage provides a higher degree of control that is recommended for
 computational research without the need to frequently manipulate equation strings.
 
 In the above examples, DynaSim first splits the user-supplied population
-equations into a 'mechanism_list', 'parameters', and 'equations'; it then
+equations into `mechanism_list`, `parameters`, and `equations` variables; it then
 stores those separately in a structure (the "specification" structure)
-and assigns a 'name' and 'size' to the (implicit) population. Practically 
+and assigns a `name` and `size` to the (implicit) population. Practically 
 speaking, this approach requires the user to store the above model 
 information in a specification structure (instead of an equation string 
 or cell array of strings). The specification structure allows multiple
@@ -253,22 +252,22 @@ populations to be defined (e.g., different compartments or cell types)
 and connected (e.g., by synapse mechanisms from a 'source' to a 'target').
 
 Schema for DynaSim specification structure (select fields shown):
-- .populations(i): contains info for defining independent population models (required)
-  -  .name           : name of population (default: 'pop1')
-  -  .size           : number of elements in population (i.e., # cells) (default: 1)
-  -  .equations      : string listing equations (required)
-  -  .mechanism_list : cell array listing mechanisms (default: [])
-  -  .parameters     : parameters to assign across all equations in the population. provide as cell array list of key/value pairs (default: [])
+- `.populations(i)`: contains info for defining independent population models (required)
+  -  `.name`           : name of population (default: 'pop1')
+  -  `.size`           : number of elements in population (i.e., # cells) (default: 1)
+  -  `.equations`      : string listing equations (required)
+  -  `.mechanism_list` : cell array listing mechanisms (default: [])
+  -  `.parameter`s     : parameters to assign across all equations in the population. provide as cell array list of key/value pairs (default: [])
                     {'param1',value1,'param2',value2,...}
-- .connections(j): contains info for linking population models (default: [])
-  -  .direction      : connection direction (source -> target) where 'source' and 'target' are population names
-  - .mechanism_list : list of mechanisms that link two populations (required)
-  -  .parameters     : parameters to assign across all equations in
+- `.connections(j)`: contains info for linking population models (default: [])
+  - `.direction`      : connection direction (source -> target) where 'source' and 'target' are population names
+  - `.mechanism_list` : list of mechanisms that link two populations (required)
+  - `.parameters`     : parameters to assign across all equations in
                     mechanisms in this connection's mechanism_list. (default: [])
 
-See `dsCheckSpecification` in the [Function Reference](https://dynasim.github.io/docs/) for more details.
+See `dsCheckSpecification` in the [Function Reference](https://dynasim.github.io/docs/function_reference/menu) for more details.
 
-Setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING)
+How to setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING):
 
 ![ping-architecture](https://github.com/DynaSim/docs/blob/master/img/ping-architecture.png)
 
@@ -306,15 +305,16 @@ dsPlot(data); % <-- Figure 4 in DynaSim paper
 
 ![ping-dynamics](https://github.com/DynaSim/docs/blob/master/img/ping-dynamics.png)
 
-View the connection mechanism file:
+To view the connection mechanism file, run:
+
 `[~,eqnfile]=dsLocateModelFiles('iAMPA.mech'); edit(eqnfile{1});`
 
 Mechanisms `iAMPA` and `iGABAa` contain a fixed variable `netcon` storing
 a default connectivity matrix (all 1s for all-to-all connectivity). The
 user can specify the connectivity matrix from a source to target by
 setting `netcon` in the .parameters cell array. The dimensions of
-`netcon` should be [N_pre x N_post] where N_pre (reserved variable) is
-the size of the (presynaptic) source population and N_post (reserved
+`netcon` should be `[N_pre x N_post]` where `N_pre` (reserved variable) is
+the size of the (presynaptic) source population and `N_post` (reserved
 variable) is the size of the (postsynaptic) target population. `netcon`
 can be set as a numeric matrix or a string that evaluates to a numeric
 matrix of the correct dimensions.
