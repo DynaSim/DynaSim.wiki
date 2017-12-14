@@ -5,12 +5,15 @@
   - [Izhikevich Neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
     - [Mechanisms](#mechanisms)
-  - Larger models:
-    - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
-- [DynaSim Graphical User Interface](#dynasim-graphical-user-interface)
-- [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
-- [Saving simulated data](#saving-simulated-data)
-- [How to use DynaSim mechanisms to simplify model creation](#mechanisms)
+    - [Predefined Populations](#predefined-populations)
+- [Network models](#network-models):
+    - [Pyramidal Interneuron Network Gamma Rhythm (PING)](#pyramidal-interneuron-network-gamma-rhythm-ping)
+- Guides:
+  - [DynaSim Graphical User Interface](#dynasim-graphical-user-interface)
+  - [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
+  - [Saving simulated data](#saving-simulated-data)
+  - [Using DynaSim _mechanisms_ to simplify model creation](#mechanisms)
+  - [Using DynaSim _predefined populations_ to simplify model creation](#predefined-populations)
 
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
@@ -30,10 +33,11 @@ cd(output_directory);
 ```
  - ignore a warning like `Warning: Directory already exists.`
 
+
 # Defining and Simulating Models
+
 ## Lorenz Attractor
-DynaSim makes it easy to simulate arbitrary systems of ordinary
-differential equations. Thus, our first example is the classic Lorenz attractor from general dynamic systems theory:
+DynaSim makes it easy to simulate arbitrary systems of ordinary differential equations. Thus, our first example is the classic Lorenz attractor from general dynamic systems theory:
 > "The Lorenz system is a system of ordinary differential equations (ODEs) first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
 
 To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a string or [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings of a cell array, the same string separated by semicolons, or a mixture of the two as with the example below.
@@ -187,7 +191,7 @@ title('Hodgkin-Huxley neuron')
 
 The built-in DynaSim mechanism library has models for many common ion currents (see the ['models' folder](https://github.com/DynaSim/DynaSim/tree/master/models)). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
 
-Using this modular framework, let's add another ion current to our previous model in order to make it [burst](http://www.scholarpedia.org/article/Burst): the [M-current](https://en.wikipedia.org/wiki/M_current) (we will also use slightly different Na and K currents). As described in the spike frequency adaptation chapter of [Christoph Börgers](http://emerald.tufts.edu/~cborgers/)' modeling book, [_An Introduction to Modeling Neuronal Dynamics_](http://www.springer.com/us/book/9783319511702)), 
+Using this modular framework, let's add another ion current to our previous model in order to make it [burst](http://www.scholarpedia.org/article/Burst): the [M-current](https://en.wikipedia.org/wiki/M_current) (we will also use slightly different Na and K currents). As described in the spike frequency adaptation chapter of [Christoph Börgers][borgers]' modeling book, [_An Introduction to Modeling Neuronal Dynamics_][borgersBook]), 
 > "M-currents are depolarization-activated, slowly decaying, hyperpolarizing potassium currents. The name comes from the fact that they are down-regulated by activation of the muscarinic acetylcholine receptors (the M stands for muscarinic)." 
 
 As Izhikevich mentions in his chapter on bursting, an M-current provides negative feedback to stop spiking temporarily, thus creating a burst.
@@ -205,6 +209,8 @@ ylabel('membrane potential (mV)');
 title('Hodgkin-Huxley-type intrinsically bursting neuron')
 ```
 ![bursting neuron simulation](https://github.com/DynaSim/docs/blob/master/img/IB.png)
+
+### Predefined Populations
 
 In addition to predefining the model mechanisms, it is also possible to predefine the population (i.e., a model with a collection of mechanisms). This permits the modular combination of different predefined neuron types for example. Predefined populations are stored in text files (e.g., 'IB.pop', using the preferred _pop_ extension), and simulated by passing the file name to dsSimulate (e.g., `dsSimulate('IB')`) or by equating population equations to it in the DynaSim specification structure (see below).
 
@@ -227,10 +233,10 @@ title('Predefined Intrinsically Bursting neuron');
 For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
 
 
-## PING-Pyramidal Interneuron Network Gamma Rhythm
+# Network Models
 
 The above approach is sufficient for building single-compartment models
-with arbitrary complexity. However, larger multicompartment and network
+with arbitrary complexity. However, larger multi-compartment and network
 models require defining multiple compartments or cell types and connecting 
 them. DynaSim simplifies building these models as well. Behind the scenes, 
 DynaSim always converts the user-supplied equations into a DynaSim "specification"
@@ -266,6 +272,18 @@ Schema for DynaSim specification structure (select fields shown):
                     mechanisms in this connection's mechanism_list. (default: [])
 
 See [`dsCheckSpecification` in the Function Reference](https://dynasim.github.io/docs/function_reference/functions/internal/dsCheckSpecification.html) for more details.
+
+## Pyramidal Interneuron Network Gamma Rhythm (PING)
+
+One of the simplest biophysical neural network models using Hodgkin-Huxley neurons is the Pyramidal Interneuron Network Gamma Rhythm (PING). As described in the 'The PING Model of Gamma Rhythms' chapter of the [Börgers][borgers] [modeling book][borgersBook], 
+> "When populations of excitatory and inhibitory neurons are synaptically connected, oscillations often emerge. The reason is apparent: Activity of the excitatory neurons...generates activity of the inhibitory neurons (I-cells). The activity of the I-cells causes the activity of the E-cells to cease transiently, and when it resumes, the E-cell population is closer to synchrony...In particular, brain oscillations with frequencies of about 30–80Hz are thought to arise in this way in many instances. Oscillations in the 30–80 Hz frequency range are called gamma oscillations or gamma rhythms. They are seen in EEG traces and in local field potentials, and are correlated with perception, attention, and memory."
+
+For more information:
+- [Scholarpedia article on fast oscillations](http://www.scholarpedia.org/article/Fast_oscillations)
+- [PING](https://link.springer.com/article/10.1023%2FA%3A1008839312043) paper
+- [Gamma oscillations review paper](https://www.ncbi.nlm.nih.gov/pubmed/24809619)
+
+The PING network model is incredibly easy to simulate in DynaSim, especially when using predefined mechanisms as described [previously](#mechanisms). Using [predefined populations](#predefined-populations) simplifies this further.
 
 How to setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING):
 
@@ -319,7 +337,7 @@ variable) is the size of the (postsynaptic) target population. `netcon`
 can be set as a numeric matrix or a string that evaluates to a numeric
 matrix of the correct dimensions.
 
----
+
 ## DynaSim Graphical User Interface
 Explore sPING in DynaSim GUI:
 
@@ -329,26 +347,21 @@ Explore sPING in DynaSim GUI:
 
 Notes: 
 - DynaSim GUI is only supported in MATLAB at this time.
-- Launching the GUI without a model (i.e., by executing "dynasim") 
-  will load a default demo network.
+- Launching the GUI without a model (i.e., by executing `dynasim`), will load a default demo network.
 - If you have chosen to open the GUI but then decide to enter code in the command line, preface the `plot` commands with `figure;` to prevent the results from displaying over various sections of the GUI (usually wherever you last clicked on the GUI).
 
----
+
 ## Running sets of simulations by varying model parameters
 
 `vary` indicates the variable to vary, the values it should take, and the
 object (population or connection) whose variable should be varied.
 
 Syntax 1: 
-```
-vary={{object, variable, value1},{object, variable, value2},...}
-```
+`vary={{object, variable, value1},{object, variable, value2},...}`
   - this is useful for simulating an arbitrary set of parameter values
 
 Syntax 2:
-```
-vary={object, variable, values; ...}
-```
+`vary={object, variable, values; ...}`
   - this is useful for varying parameters systematically (described later)
 
 For instance, to vary parameter `gNa`, taking on values 100 and 120, in 
@@ -395,7 +408,7 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 
 ![ping-vary](https://github.com/DynaSim/docs/blob/master/img/ping-vary.png)
 
----
+
 ## Saving simulated data
 
 A set of simulations, analyses, and plots deriving from a common base
@@ -411,19 +424,19 @@ Saving data from a single simulation:
 
 Example using the previous sPING model:
 ```matlab
-data=dsSimulate(s,'save_data_flag',1,'study_dir','demo_sPING_1');
+data = dsSimulate(s, 'save_data_flag',1, 'study_dir','demo_sPING_1');
 ```
 
 Loading the saved data from disk:
 ```matlab
-data=dsImport('demo_sPING_1');
+data = dsImport('demo_sPING_1');
 ```
 
 Save data for a set of simulations:
 ```matlab
 % Specify what to vary
-vary={'E','Iapp',[0 10 20]}; % vary the amplitude of tonic input to E-cells
-data=dsSimulate(s, 'save_data_flag',1, 'study_dir','demo_sPING_2','vary',vary);
+vary = {'E','Iapp',[0 10 20]}; % vary the amplitude of tonic input to E-cells
+data = dsSimulate(s, 'save_data_flag',1, 'study_dir','demo_sPING_2', 'vary',vary);
 ```
 
 Load and plot the saved data:
@@ -440,3 +453,7 @@ Tip for saving large data files:
 - However, if any var > 2GB is anticipated, we strongly recommend to set `matCompatibility_flag` manually to 0 to speed up data saving.
 Example using `matCompatibility_flag` set to 0:
 `data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');`
+
+<!-- Link Refs -->
+[borgers]: http://emerald.tufts.edu/~cborgers/
+[borgersBook]: http://www.springer.com/us/book/9783319511702
