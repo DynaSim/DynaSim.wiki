@@ -23,6 +23,22 @@ more option notes:
 
 For more information, see [dsSimulate](https://dynasim.github.io/docs/function_reference/functions/dsSimulate.html) documentation.
 
+TODO
+
+
+For running one or more simulations, consider adjusting these simulator options:
+```
+downsample_factor=10; % downsampling saves time by recording fewer time points
+solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
+dt=.01;               % you can increase time step as long as solution converges
+compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
+                      % Note: compilation is most beneficial when Npop>1.
+
+data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
+  'compile_flag',compile_flag,'solver',solver,'dt',dt);
+dsPlot(data);
+```
+
 ## Miscellaneous
 * Naming Convention for Connections: Post_Pre_VariableName
 * Some versions of Hodgkin Huxley equations can divide by 0.  This may be remedied by changing from the alpha/beta notation to the inf/tau version or visa versa.
