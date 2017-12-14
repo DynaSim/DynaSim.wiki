@@ -8,7 +8,7 @@
   - [Multi-compartment and large network models](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   - [Combining models](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
   - [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
-  - [Using custom models and mechanisms (TODO)](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
+  - [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) TODO
 - Examples
   - [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   - [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
