@@ -12,7 +12,7 @@ Installing DynaSim is VERY easy! Just follow these steps:
       - To update, redownload the zip file and overwrite the dynasim directory. Be sure to backup the `model/personal` first and then copy it back after overwriting the directory.
     - [`git clone`](https://git-scm.com/docs/git-clone) (provides an interface for simpler updating)
       - [Help with using Git and Github](https://help.github.com/)
-      - If using Git on the Mac/Linux command line (aka Terminal), you can "clone" the DynaSim code ([see here for what that means](https://help.github.com/articles/cloning-a-repository/)) using this command:
+      - If using Git on the Mac/Linux command line (aka Terminal), you can [clone](https://help.github.com/articles/cloning-a-repository/) the DynaSim code using this command:
 
           `git clone https://github.com/dynasim/dynasim.git`
 
