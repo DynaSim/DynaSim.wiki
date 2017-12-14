@@ -34,7 +34,7 @@ For sets of simulations, DynaSim offers options for running them in parallel usi
 - [Multiple cores on a single computer](#parallel-computing) by setting `parallel_flag` to 1.
 - [Multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
 
-## parallel-computing
+## Parallel Computing
 PARALLEL COMPUTING USING MULTIPLE CORES
 
 How to: set `parallel_flag` to 1
@@ -46,7 +46,7 @@ Use `parfor` from the Parallel Processing Toolbox in order to run multiple simul
 data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parallel_flag',1);
 ```
 
-## cluster-computing
+## Cluster Computing
 RUNNING SIMULATIONS ON A COMPUTER CLUSTER
 
 Users are advised to check whether their institution has a linux [cluster](https://en.wikipedia.org/wiki/Computer_cluster)/supercomputer. If not, users may get a [free allocation](https://www.nsgportal.org/gest/reg.php) on the [Neuroscience Gateway (NSG)](http://www.nsgportal.org/). The "NSG, a resource for the neuroscience community, is funded by current and past grants from the US National Science Foundation, the US National Institute of Health, and the UK Biotechnology and Biological Sciences Research Council."
@@ -105,7 +105,7 @@ or custom functions.
 
 Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be started. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/) for more information.
 
-## compilation
+## Compilation
 COMPILATION
 
 How to: set `compile_flag` to 1
