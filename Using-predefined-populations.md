@@ -1,15 +1,14 @@
 Modeling using predefined populations without writing equations!
 
 Predefined populations are stored in text files (e.g., 'IB.pop') and 
-simulated by passing the file name to dsSimulate (e.g., dsSimulate('IB'))
+simulated by passing the file name to dsSimulate (e.g., `dsSimulate('IB')`)
 or by equating population equations to it in the DynaSim specification
 structure (see below).
 
-View the predefined population file:
+To view the predefined population file, run:
 `[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
 
-Script-based modeling using predefined objects without writing equations.
-swapping out population models:
+For script-based modeling using predefined objects without writing equations, you can easily "swap" out population models:
 ```
 T=[0 200]; % ms, [beg end], simulation time limits
 
@@ -58,7 +57,7 @@ s.populations.parameters={'stim_amp',5,'noise_amp',1e3};
 dsPlot(dsSimulate(s,'time_limits',T));
 ```
 
-Layer 2/3 somatosensory RS/FS network (adapted from Kramer 2008):
+Here's an example of a Layer 2/3 somatosensory RS/FS network (adapted from Kramer 2008):
 ```
 s=[];
 s.populations(1).equations='RS';              % excitatory (E) population
