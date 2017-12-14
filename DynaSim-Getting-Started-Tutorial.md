@@ -336,13 +336,19 @@ Notes:
 ---
 ## Running sets of simulations by varying model parameters
 
-'vary' indicates the variable to vary, the values it should take, and the
+`vary` indicates the variable to vary, the values it should take, and the
 object (population or connection) whose variable should be varied.
 
-Syntax 1: vary={{object, variable, value1},{object, variable, value2},...}
+Syntax 1: 
+```
+vary={{object, variable, value1},{object, variable, value2},...}
+```
   - this is useful for simulating an arbitrary set of parameter values
 
-Syntax 2: vary={object, variable, values; ...}
+Syntax 2:
+```
+vary={object, variable, values; ...}
+```
   - this is useful for varying parameters systematically (described later)
 
 For instance, to vary parameter `gNa`, taking on values 100 and 120, in 
@@ -350,10 +356,10 @@ population `E`, set `vary` to `{{'E','gNa',100},{'E','gNa',120}}` (syntax 1), or
 set `vary` to `{'E','gNa',[100 120]}` (syntax 2). To additionally vary `gSYN` 
 in the connection mechanism from `E` to `I`, set `vary` to `{'E','gNa',[100 120];'E->I','gSYN',[0 1]}`.
 Mechanism lists and equations can also be varied. (see `dsVary2Modifications` 
-in the [Function Reference](https://dynasim.github.io/docs/) for more details and examples).
+in the [Function Reference](https://dynasim.github.io/docs/function_reference/menu) for more details and examples).
 
-Izhikevich study of neuro-computational properties (using Syntax 1). 
-Based on: http://www.izhikevich.org/publications/izhikevich.m
+Below is a Izhikevich study of neuro-computational properties (using Syntax 1), based on http://www.izhikevich.org/publications/izhikevich.m:
+
 ```matlab
 eqns={
   'a=.02; b=.2; c=-65; d=6; I=14'
@@ -376,7 +382,7 @@ data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary);
 dsPlot(data);
 ```
 
-Vary two parameters (run a simulation for all combinations of values) using Syntax 2:
+To vary two parameters (run a simulation for all combinations of values) using Syntax 2:
 ```matlab
 vary={
   'E'   ,'Iapp',[0 10 20];      % amplitude of tonic input to E-cells
@@ -394,14 +400,14 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 
 A set of simulations, analyses, and plots deriving from a common base
 model are collectively called a DynaSim "study". All results for a given
-study are saved in a directory called `study_dir` which contains
-subdirectories "data" (simulated data and results derived from analyzing
-the data), "plots", and "solve" (containing m- and mex-files that were
+study are saved in a directory corresponding to the `study_dir` variable. This directory contains
+subdirectories 'data' (simulated data and results derived from analyzing
+the data), 'plots', and 'solve' (containing m- and mex-files that were
 used for all simulations of the study).
 
-How to: set `save_data_flag` to 1 and (optionally) `study_dir` to /path/to/outputs
+How to: set `save_data_flag` to 1 and (optionally) `study_dir` to `/path/to/outputs`
 
-Save data from a single simulation
+Saving data from a single simulation:
 
 Example using the previous sPING model:
 ```matlab
@@ -428,9 +434,9 @@ dsPlot(data_from_disk,'variable','E_v');
 ```
 
 Tip for saving large data files:
-- By default data is saved in compatible mode between Matlab and Octave ('matCompatibility_flag' set to 1, i.e., data is saved in '-v7' mat format).
+- By default data is saved in compatible mode between Matlab and Octave (`matCompatibility_flag` set to 1, i.e., data is saved in '-v7' mat format).
   - Unfortunately, '-v7' mat format is not able to save variables > 2GB.
   - If compatible saving fails, data is saved in '-v7.3' format (Matlab), or in '-hdf5' format (Octave). This allows that data can be stored in all its integrity.
-- However, if any var > 2GB is anticipated, we strongly recommend to set 'matCompatibility_flag' manually to 0 to speed up data saving.
-Example using 'matCompatibility_flag' set to 0:
-data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');
+- However, if any var > 2GB is anticipated, we strongly recommend to set `matCompatibility_flag` manually to 0 to speed up data saving.
+Example using `matCompatibility_flag` set to 0:
+`data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');`
