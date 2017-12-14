@@ -8,16 +8,16 @@
 
 ## Batch Cluster Simulation
 Recommended cluster parameter values to start with:
-* solver='rk2'
-* downsample_factor=1/dt (note: must define dt first or assume default of 0.01 ms)
-* compile_flag=1
-* parallel_flag=1
-* one_solve_file_flag=1
-* sims_per_job=10
+* _solver_ = 'rk2'
+* _downsample_factor_ = 1/dt (note: must define dt first or assume default of 0.01 ms)
+* _compile_flag_ = 1
+* _parallel_flag_ = 1
+* _one_solve_file_flag_ = 1
+* _sims_per_job_ = 10
 
 more option notes:
-* set 'compile_flag' = 1 to compile m-files to binary for speed
-* set 'sims_per_job' > 1 to reduce proportional time spent starting matlab
+* set –compile_flag_ = 1 to compile m-files to binary for speed
+* set _sims_per_job_ > 1 to reduce proportional time spent starting matlab
 * use built-in solver for adaptive time steps
 * make your startup.m file is as minimal as possible to reduce service unit time wasted on matlab startup
 
