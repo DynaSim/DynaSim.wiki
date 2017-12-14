@@ -17,7 +17,7 @@
   * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
   * [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
   * [Cortical network with multicompartment neurons](https://github.com/jsherfey/PFC_models) (repository)
-  * [Thalamic alpha rhythm](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
+  * [Thalamic TC/RE model](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms) (repository)
 * Reference
   * [Function Reference](https://dynasim.github.io/docs/function_reference/)
   * [Option Reference](https://github.com/DynaSim/DynaSim/wiki/Option-reference)
