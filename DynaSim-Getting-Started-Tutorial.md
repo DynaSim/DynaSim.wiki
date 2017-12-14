@@ -31,7 +31,7 @@ cd(output_directory);
 ## Lorenz Attractor
 DynaSim makes it easy to simulate arbitrary systems of ordinary
 differential equations. Thus, our first example is the classic Lorenz attractor from general dynamic systems theory:
-"The Lorenz system is a system of ordinary differential equations (ODEs) first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
+> "The Lorenz system is a system of ordinary differential equations (ODEs) first studied by Edward Lorenz. It is notable for having chaotic solutions for certain parameter values and initial conditions. In particular, the Lorenz attractor is a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight." — [Wikipedia](https://en.wikipedia.org/wiki/Lorenz_system)
 
 To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a string or [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings of a cell array, the same string separated by semicolons, or a mixture of the two as with the example below.
 
@@ -57,7 +57,7 @@ The [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/d
     - 'rk4': [fixed time-step 4th-order Runge-Kutta](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
     - any [built-in matlab solver](https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html) (e.g., 'ode45' or 'ode23s')
 
-The choice of solver is a trade-off between accuracy and simulation speed and memory usage.
+The choice of solver is a trade-off between accuracy, simulation speed, and memory usage.
 
 When solving a model, DynaSim creates and saves a unique m-file function that will solve the model. This file is stored in a directory named _solve_. The location of the file that solves the system (i.e., numerically integrates it) is stored in `data.simulator_options` and can be viewed or rerun afterwards with the command:
 `edit(data.simulator_options.solve_file)`.
