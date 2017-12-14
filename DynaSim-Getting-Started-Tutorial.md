@@ -265,7 +265,7 @@ Schema for DynaSim specification structure (select fields shown):
   - `.parameters`     : parameters to assign across all equations in
                     mechanisms in this connection's mechanism_list. (default: [])
 
-See `dsCheckSpecification` in the [Function Reference](https://dynasim.github.io/docs/function_reference/menu) for more details.
+See [`dsCheckSpecification` in the Function Reference](https://dynasim.github.io/docs/function_reference/functions/internal/dsCheckSpecification.html) for more details.
 
 How to setup Sparse Pyramidal-Interneuron-Network-Gamma (sPING):
 
