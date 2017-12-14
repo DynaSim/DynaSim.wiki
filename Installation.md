@@ -7,17 +7,16 @@ Installing DynaSim is VERY easy! Just follow these steps:
         - If are affiliated with Boston University, you can [download MATLAB for free](http://www.bu.edu/tech/services/cccs/desktop/distribution/mathsci/matlab/)
     - [Octave install help](https://wiki.octave.org/Category:Installation)
       - Octave is free and [open-source](https://en.wikipedia.org/wiki/Open-source_software), and uses a syntax very similar to matlab such that most code is interchangeable.
-1. Download the DynaSim toolbox using either:
-    - [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates)
-      - To update, redownload the zip file and overwrite the dynasim directory. Be sure to backup the `model/personal` first and then copy it back after overwriting the directory.
-    - [`git clone`](https://git-scm.com/docs/git-clone) (provides an interface for simpler updating)
+1. Download the DynaSim toolbox using one of the following options:
+    - _Beginner_: [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates)
+      - To update, re-download the zip file and overwrite the dynasim directory. Be sure to backup the `model/personal` first and then copy it back after overwriting the directory.
+    - _Intermediate_: [GitHub Desktop](https://desktop.github.com/) (provides a graphical interface for simpler updating)
+      - [Getting start with GitHub Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/).
+    - _Advanced_: [`git clone`](https://git-scm.com/docs/git-clone) (provides a command-line interface for automatic updating and power user features; this is recommended for developers)
       - [Help with using Git and Github](https://help.github.com/)
       - If using Git on the Mac/Linux command line (aka Terminal), you can [clone](https://help.github.com/articles/cloning-a-repository/) the DynaSim code using this command:
-
           `git clone https://github.com/dynasim/dynasim.git`
-
       - To download updates using git, run the command `git pull` from inside the DynaSim directory.
-      - Alternatively, you can also use [GitHub Desktop](https://desktop.github.com/). See [here for a guide](https://help.github.com/desktop/guides/getting-started-with-github-desktop/).
 1. Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html):
     - [How to change folders on the matlab search path](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
     - _Option 1_: from the Matlab Command Window type these 2 commands
