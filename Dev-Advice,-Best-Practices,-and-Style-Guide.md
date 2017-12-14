@@ -11,7 +11,7 @@
 - Use `fileparts2` instead of `fileparts`. Use `..` instead of `fileparts` for parent directory.
 - Use `getAbsolutePath(thePath)` instead of `fullfile(pwd, thePath)` to avoid double pwd concatenation bugs
 - use `mfileFnName` instead of `mfilename` to allow for package support
-- [Update git version on cluster for easier use of submodules](https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
+- [Update git version on cluster for easier use of submodules](https://github.com/DynaSim/DynaSim/wiki/Dev-Git-FAQ-and-Tips)
 
 ## Naming Conventions
 - User functions are camelCase with no underscore.
