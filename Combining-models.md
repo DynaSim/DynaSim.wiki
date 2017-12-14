@@ -2,7 +2,7 @@ DynaSim makes it easy to combine two or more existing DynaSim models. For instan
 
 Contents:
 - [Method 1: manually add connections](#manually-add-connections)
-- [Method 2: use `dsApplyModifications` to add connections](#useing-dsapplymodifications-to-add-connections)
+- [Method 2: use `dsApplyModifications` to add connections](#using-dsapplymodifications-to-add-connections)
 - [Specifying connectivity matrices](#specifying-connectivity-matrices)
 - [Advanced tips](#advanced-tips)
 
