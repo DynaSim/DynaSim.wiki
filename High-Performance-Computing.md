@@ -1,8 +1,8 @@
 ## Overview:
 - [Introduction](#introduction)
+- [Compilation](#compilation)
 - [Multicore computing](#multicore-computing)
 - [Cluster computing](#cluster-computing)
-- [Compilation](#compilation)
 
 ***
 
