@@ -1,40 +1,61 @@
 ## Overview:
-- [Tips for efficient simulation](#tips-for-efficient-simulation)
-- [Parallel computing](#parallel-computing)
+- [Introduction](#introduction)
+- [Multicore computing](#multicore-computing)
 - [Cluster computing](#cluster-computing)
 - [Compilation](#compilation)
 
 ***
 
-Prepare model specification:
+## Introduction
+
+DynaSim offers several methods for utilizing professional HPC assets. Note that you can use all of the below options *simultaneously* for extremely powerful distributed simulation using only a single command!
+
+1. DynaSim can compile your simulation code as discussed [below](#compilation).
+2. DynaSim can run parallel simulations using [multiple cores on a single computer](#multicore-computing) by setting `parallel_flag` to 1.
+3. DynaSim can run parallel simulations using [multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
+
+See the [best practices page](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#high-performance-computing-optimization) for recommendations on how to optimize your use of HPC assets.
+
+Here is an example model with parameter variation to get started using the HPC options of DynaSim:
 ```
 eqns='HH.pop';                % predefined Hodgkin-Huxley neuron
 vary={'HH','Iapp',[0 10 20]}; % parameter space to explore
 ```
 
-## Tips for Efficient Simulation
-[Best practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#batch-cluster-simulation)
+## Compilation
+- How to: set `compile_flag` to 1
+- Dependencies: MATLAB Coder Toolbox
 
-For running one or more simulations, consider adjusting these simulator options:
+Simulating large models can be sped up significantly by compiling the
+simulation before running it; this is done by automatically compiling the simulation into C code using the MATLAB Coder. DynaSim makes this easy to do using the
+`compile_flag` option in `dsSimulate`. Note: compiling the model can
+take several seconds to minutes; however, it only compiles the first time
+it is run and is significantly faster on subsequent runs.
+
+To see the effects of running a local simulation with compilation:
 ```
-downsample_factor=10; % downsampling saves time by recording fewer time points
-solver='euler';       % Euler integration requires fewer calculations than 4th-order Runge Kutta
-dt=.01;               % you can increase time step as long as solution converges
-compile_flag=1;       % takes longer to compile on 1st run; faster on subsequent runs
-                      % Note: compilation is most beneficial when Npop>1.
+tic
+data=dsSimulate(eqns, 'compile_flag',1);
+toc
+% Now run again:
+tic
+data=dsSimulate(eqns, 'compile_flag',1);
+toc
+```
 
-data=dsSimulate(eqns,'vary',[],'downsample_factor',downsample_factor,...
-  'compile_flag',compile_flag,'solver',solver,'dt',dt);
+Combine compilation and [multicore parallelization](#multicore-computing) to maximize computational speed locally:
+```
+data=dsSimulate(eqns, 'compile_flag',1, 'parallel_flag',1, 'vary', vary);
 dsPlot(data);
 ```
 
-Using compilation is often advantageous, as discussed [below](#compilation).
+Run a set of simulations [on a cluster](#cluster-computing) with compilation:
+```
+dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag',1,...
+                 'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
+```
 
-For sets of simulations, DynaSim offers options for running them in parallel using either
-- [Multiple cores on a single computer](#parallel-computing) by setting `parallel_flag` to 1.
-- [Multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
-
-## Parallel Computing
+## Multicore Computing
 PARALLEL COMPUTING USING MULTIPLE CORES
 
 How to: set `parallel_flag` to 1
@@ -105,38 +126,3 @@ or custom functions.
 
 Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be started. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/) for more information.
 
-## Compilation
-COMPILE MODEL INTO C CODE USING MATLAB CODER
-
-How to: set `compile_flag` to 1
-
-Requirement: MATLAB Coder Toolbox
-
-Simulating large models can be sped up significantly by compiling the
-simulation before running it. DynaSim makes this easy to do using the
-`compile_flag` option in `dsSimulate`. Note: compiling the model can
-take several seconds to minutes; however, it only compiles the first time
-it is run and is significantly faster on subsequent runs.
-
-Run local simulation with compilation:
-```
-tic
-data=dsSimulate(eqns, 'compile_flag',1);
-toc
-% Now run again:
-tic
-data=dsSimulate(eqns, 'compile_flag',1);
-toc
-```
-
-Combine compilation and parallelization to maximize computational speed locally:
-```
-data=dsSimulate(eqns, 'compile_flag',1, 'parallel_flag',1, 'vary', vary);
-dsPlot(data);
-```
-
-Run a set of simulations on cluster with compilation:
-```
-dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag',1,...
-                 'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
-```
