@@ -5,7 +5,7 @@ Contents:
 - [Method 2: use `dsApplyModifications` to add connections](#using-dsapplymodifications-to-add-connections)
 - [Specifying connectivity matrices](#specifying-connectivity-matrices)
 - [Advanced tips](#advanced-tips)
-- [Using predefined model objects](#using-predefined-model-objects)
+- [Combining predefined model objects](#using-predefined-model-objects)
 
 Procedure: load two specifications and connect one or more populations
 (or compartments) in one specification to populations (or compartments)
