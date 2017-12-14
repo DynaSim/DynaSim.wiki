@@ -1,5 +1,5 @@
 ## Overview:
-- [Tips for efficient simulation](#tips)
+- [Tips for efficient simulation](#tips-for-efficient-simulation)
 - [Parallel computing](#parallel-computing)
 - [Cluster computing](#cluster-computing)
 - [Compilation](#compilation)
@@ -12,7 +12,7 @@ eqns='HH.pop';                % predefined Hodgkin-Huxley neuron
 vary={'HH','Iapp',[0 10 20]}; % parameter space to explore
 ```
 
-## Tips
+## Tips for Efficient Simulation
 [Best practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#batch-cluster-simulation)
 
 For running one or more simulations, consider adjusting these simulator options:
