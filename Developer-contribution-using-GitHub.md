@@ -11,4 +11,4 @@
 - `debug` is the working branch for debugging monthly feature updates. Commit hotfixes and bug fixes to `debug`.
   - Make sure to add new [unit test](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide#user-content-unit-testing) or [`assert`](https://www.mathworks.com/help/matlab/ref/assert.html) statement for each bug.
 - `dev` is the working branch for **ALL other changes**! New features merged into dev branch from separate issue branches. In other words, most of your work should be going onto the `dev` branch.
-- Branches should be merged monthly according to [this algorithm](https://github.com/DynaSim/DynaSim/wiki/Branch-Merging-Workflow)
+- Branches should be merged monthly according to [this algorithm](https://github.com/DynaSim/DynaSim/wiki/Branch-Merging-Workflow).
