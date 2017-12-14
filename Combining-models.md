@@ -57,7 +57,7 @@ dsPlot(data,'plot_type','waveform');     % waveform plots
 dsPlot(data,'plot_type','raster');       % raster plots
 ```
 
-In these examples, each specification contains a point neuron model.
+In the above examples, each specification contains a point neuron model.
 However, the same approach will work using any two specifications. For
 instance, if `s1` specifies a thalamic model, and `s2` specifies a
 cortical model, then a thalamo-cortical model can be created by following
@@ -75,6 +75,20 @@ To construct a thalamo-cortical model, specifications from the following
 repositories could be similarly combined:
 - [Thalamic model](https://github.com/asoplata/ching2010_tcre_dynasim_mechanisms)
 - [Cortical model](https://github.com/jsherfey/PFC_models)
+
+Tips for storing specifications to facilitate combination:
+- Store specification in MAT file. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`. Note: Models saved using the [DynaSim GUI](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#dynasim-graphical-user-interface) will be stored in MAT files and can be used in a script using this method.
+- Create a function that defines and outputs the specification. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
+
+Other tips for working with predefined specifications using `dsApplyModifications`:
+- Rename populations to avoid duplicate names. e.g.)
+    - `s=dsApplyModifications(s,{'RS','name','CtxRS'});`
+- Modify population size without indexing the specification. e.g.)
+    - `s=dsApplyModifications(s,{'RS','size',10});`
+- Modify parameters without indexing the specification. e.g.)
+    - `s=dsApplyModifications(s,{'RS','Cm',1.2});`
+- Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS). e.g.)
+    - `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
 
 ## Specifying connectivity matrices
 
@@ -110,22 +124,6 @@ file (e.g., `netcon=getfield(load('my_connectivity.mat','netcon'))` in
 `myAMPA.mech`). Note: the variable `netcon` can be given any other name in
 the custom `myAMPA.mech` file.
 - In some cases, using sparse matrices can be more efficient. Sparse matrices will be used if `sparse_flag` is set to `1` in the call to `dsSimulate`.
-
-## Advanced tips
-
-Other tips for working with predefined specifications using `dsApplyModifications`:
-- Rename populations to avoid duplicate names. e.g.)
-    - `s=dsApplyModifications(s,{'RS','name','CtxRS'});`
-- Modify population size without indexing the specification. e.g.)
-    - `s=dsApplyModifications(s,{'RS','size',10});`
-- Modify parameters without indexing the specification. e.g.)
-    - `s=dsApplyModifications(s,{'RS','Cm',1.2});`
-- Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS). e.g.)
-    - `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
-
-Tips for storing specifications to facilitate combination:
-- Store specification in MAT file. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`. Note: Models saved using the [DynaSim GUI](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#dynasim-graphical-user-interface) will be stored in MAT files and can be used in a script using this method.
-- Create a function that defines and outputs the specification. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
 
 ## Combining predefined model objects
 
