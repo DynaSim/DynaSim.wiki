@@ -6,6 +6,7 @@ or by equating population equations to it in the DynaSim specification
 structure (see below).
 
 To view the predefined population file, run:
+
 `[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
 
 For script-based modeling using predefined objects without writing equations, you can easily "swap" out population models:
