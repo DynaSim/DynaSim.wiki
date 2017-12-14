@@ -109,7 +109,7 @@ Other tips for working with predefined specifications using `dsApplyModification
 - Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS): 
   e.g.) `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
 
-Efficient preparation for synaptic computation:
+Efficient preparation of synaptic computation:
 - The fastest simulation with a custom connectivity matrix can be achieved by specifying the desired custom matrix within the connection mechanism *.mech file. This can be achieved in three ways:
     - Specify the connectivity using built-in Matlab functions in a single line in the mechanism 
 file (e.g., `netcon=rand(N_pre,N_post)<prob; prob=.5` in a custom connection mechanism `myAMPA.mech`)
