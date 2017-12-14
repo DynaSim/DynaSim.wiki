@@ -339,6 +339,7 @@ variable) is the size of the (postsynaptic) target population. `netcon`
 can be set as a numeric matrix or a string that evaluates to a numeric
 matrix of the correct dimensions.
 
+See [Specifying connectivity matrices](https://github.com/DynaSim/DynaSim/wiki/Combining-models#specifying-connectivity-matrices) for more details.
 
 ## DynaSim Graphical User Interface
 Explore sPING in DynaSim GUI:
