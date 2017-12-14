@@ -5,9 +5,9 @@
 * Tutorials
   * [Getting started](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
   * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
-  * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
+  * [Multi-compartment and large network models](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
+  * [Combining models](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
 * Examples
-  * [Combining models (e.g., networks, multicompartment neurons)](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
   * [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   * [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
   * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
