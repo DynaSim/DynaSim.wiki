@@ -16,7 +16,7 @@ Recommended cluster parameter values to start with:
 * _sims_per_job_ = 10
 
 more option notes:
-* set –compile_flag_ = 1 to compile m-files to binary for speed
+* set _compile_flag_ = 1 to compile m-files to binary for speed
 * set _sims_per_job_ > 1 to reduce proportional time spent starting matlab
 * use built-in solver for adaptive time steps
 * make your startup.m file is as minimal as possible to reduce service unit time wasted on matlab startup
