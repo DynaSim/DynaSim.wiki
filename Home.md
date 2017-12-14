@@ -8,10 +8,10 @@
   * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
 * Examples
   * [Combining models (e.g., networks, multicompartment neurons)](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
+  * [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   * [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
   * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
   * [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
-  * [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   * [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
   * [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
   * [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
