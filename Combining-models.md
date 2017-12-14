@@ -112,7 +112,7 @@ Other tips for working with predefined specifications using `dsApplyModification
 Efficient synapse computation:
 - The fastest simulation with a custom connectivity matrix can be achieved by specifying the desired custom matrix within the connection mechanism *.mech file. This can be achieved in three ways:
     - Specify the connectivity using built-in Matlab functions in a single line in the mechanism 
-file (e.g., `netcon=rand(N_pre,N_post)<prob; prob=.5` in `myAMPA.mech`)
+file (e.g., `netcon=rand(N_pre,N_post)<prob; prob=.5` in a custom connection mechanism `myAMPA.mech`)
     - Creating an external function (e.g., `get_connectivity`) that
 returns the desired connectivity matrix and using the output to define the
 connectivity matrix in the mechanism file (e.g.,
