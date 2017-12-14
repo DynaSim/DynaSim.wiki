@@ -1,3 +1,5 @@
+## Frequently Asked Questions
+
 - How to undo git changes?
   - [Use git checkout/revert/reset](https://www.atlassian.com/git/tutorials/undoing-changes).
 - How to clean up old branches?
@@ -36,3 +38,11 @@
   - http://stackoverflow.com/questions/10067848/remove-folder-and-its-contents-from-git-githubs-history
   - In particular, use the command: `git filter-branch --index-filter 'git rm -rf --cached --ignore-unmatch DIRECTORY_NAME/' --prune-empty --tag-name-filter cat -- --all`
     - (E.g. use `--index-filter`, not `--tree-filter`)
+
+## Tips and Tricks
+- [Git Tips and Tricks](https://git-scm.com/book/en/v1/Git-Basics-Tips-and-Tricks)
+- [Use hub for easier CLI github](https://hub.github.com)
+- Good tutorial on undoing changes (using git checkout/revert/reset): https://www.atlassian.com/git/tutorials/undoing-changes.
+- Tutorial on pruning branches: http://railsware.com/blog/2014/08/11/git-housekeeping-tutorial-clean-up-outdated-branches-in-local-and-remote-repositories/
+- Dealing with submodules: see section in (https://github.com/DynaSim/DynaSim/wiki/Developer-Q&A)
+- [Saving stash as a patch that can be applied to another branch.](https://stackoverflow.com/questions/2160638/how-can-i-format-patch-with-what-i-stash-away)
