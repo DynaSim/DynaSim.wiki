@@ -46,14 +46,16 @@ Here are the equations that define the Lorenz attractor, written in DynaSim nota
 ```matlab
 eqns={
   's=10; r=27; b=2.666'
-  'dx/dt = s*(y-x);   x(0)=1'
+  'dx/dt = s*(y-x);       x(0)=1'
   'dy/dt = r*x - y - x*z; y(0)=2'
-  'dz/dt = -b*z + x*y;  z(0)=.5'
+  'dz/dt = -b*z + x*y;    z(0)=.5'
 };
 ```
 
 The function [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate) is called to simulate the model:
-`data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');`
+```
+data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
+```
 
 ### dsSimulate
 The [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate) function has the form: `data = dsSimulate(model, 'option1',value1, 'option2',value2,...)`. The options and values are paired. Here, we introduce two 'option' keys:
