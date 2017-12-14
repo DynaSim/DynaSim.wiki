@@ -121,7 +121,7 @@ connectivity matrix in the mechanism file (e.g.,
 file (e.g., `netcon=getfield(load('my_connectivity.mat','netcon'))` in
 `myAMPA.mech`). Note: the variable `netcon` can be given any other name in
 the custom `myAMPA.mech` file.
-- In some cases, using sparse matrices can be more efficient. Sparse connectivity matrices will be used if `sparse_flag` is set to `1` in the call to `dsSimulate`.
+- In some cases, using sparse matrices can be more efficient. Sparse matrices will be used if `sparse_flag` is set to `1` in the call to `dsSimulate`.
 
 Tips for storing specifications to facilitate combination:
 - Specifications stored in MAT file. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Combine `s1` with `s2` using `dsCombineSpecifications(s1,s2)`.
