@@ -10,7 +10,7 @@
 
 DynaSim offers several methods for utilizing professional HPC assets. Note that you can use all of the below options *simultaneously* for extremely powerful distributed simulation using only a single command!
 
-1. DynaSim can compile your simulation code as discussed [below](#compilation).
+1. DynaSim can [compile your simulation code](#compilation) by setting the `compile_flag` to 1.
 2. DynaSim can run parallel simulations using [multiple cores on a single computer](#multicore-computing) by setting `parallel_flag` to 1.
 3. DynaSim can run parallel simulations using [multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
 
