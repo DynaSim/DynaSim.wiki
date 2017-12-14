@@ -4,10 +4,12 @@
   - [Lorenz Attractor](#lorenz-attractor)
   - [Izhikevich Neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
+    - [Mechanisms](#mechanisms)
   - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
 - [DynaSim Graphical User Interface](#dynasim-graphical-user-interface)
 - [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
 - [Saving simulated data](#saving-simulated-data)
+- [How to use DynaSim mechanisms to simplify model creation](#mechanisms)
 
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
@@ -182,9 +184,12 @@ title('Hodgkin-Huxley neuron')
 [~,eqnfile] = dsLocateModelFiles('iK.mech');  edit(eqnfile{1});
 ```
 
-The built-in DynaSim mechanism library has models for many common ion currents (see the _models_ folder). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
+The built-in DynaSim mechanism library has models for many common ion currents (see the 'models' folder). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
 
-Using this modular framework, let's add another ion current to our previous model in order to make it [burst](http://www.scholarpedia.org/article/Burst): the [M-current](https://en.wikipedia.org/wiki/M_current) (we will also use slightly different Na and K currents). As described in the spike frequency adaptation chapter of [Christoph Börgers](http://emerald.tufts.edu/~cborgers/)' modeling book, [_An Introduction to Modeling Neuronal Dynamics_](http://www.springer.com/us/book/9783319511702)), "M-currents are depolarization-activated, slowly decaying, hyperpolarizing potassium currents. The name comes from the fact that they are down-regulated by activation of the muscarinic acetylcholine receptors (the M stands for muscarinic)." As Izhikevich mentions in his chapter on bursting, an M-current provides negative feedback to stop spiking temporarily, thus creating a burst.
+Using this modular framework, let's add another ion current to our previous model in order to make it [burst](http://www.scholarpedia.org/article/Burst): the [M-current](https://en.wikipedia.org/wiki/M_current) (we will also use slightly different Na and K currents). As described in the spike frequency adaptation chapter of [Christoph Börgers](http://emerald.tufts.edu/~cborgers/)' modeling book, [_An Introduction to Modeling Neuronal Dynamics_](http://www.springer.com/us/book/9783319511702)), 
+> "M-currents are depolarization-activated, slowly decaying, hyperpolarizing potassium currents. The name comes from the fact that they are down-regulated by activation of the muscarinic acetylcholine receptors (the M stands for muscarinic)." 
+
+As Izhikevich mentions in his chapter on bursting, an M-current provides negative feedback to stop spiking temporarily, thus creating a burst.
 
 Here is an example of a bursting neuron model using three predefined current mechanisms:
 ```matlab
