@@ -18,7 +18,7 @@ Set where to save outputs:
 ```matlab
 output_directory = dsGetConfig('demos_path'); % or this can be any other directory
 ```
-- _Note_: this makes a file called `dsConfig.txt` in the dynasim root directory which can be edited with any text editor
+- _Note_: this makes a file called 'dsConfig.txt' in the dynasim root directory which can be edited with any text editor
 
 Make and move to the root directory where outputs will be saved:
 ```matlab
@@ -59,7 +59,7 @@ The [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/d
 
 The choice of solver is a trade-off between accuracy, simulation speed, and memory usage.
 
-When solving a model, DynaSim creates and saves a unique m-file function that will solve the model. This file is stored in a directory named _solve_. The location of the file that solves the system (i.e., numerically integrates it) is stored in `data.simulator_options` and can be viewed or rerun afterwards with the command:
+When solving a model, DynaSim creates and saves a unique m-file function that will solve the model. This file is stored in a directory named 'solve'. The location of the file that solves the system (i.e., numerically integrates it) is stored in `data.simulator_options` and can be viewed or rerun afterwards with the command:
 `edit(data.simulator_options.solve_file)`.
 
 Every component of the model is assigned to a _population_ (a.k.a., _node_), and the population name (default: '_pop1_') is prepended to all variable and function names.
