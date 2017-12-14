@@ -31,7 +31,7 @@ populations or compartments defined in them.
 ## Manually add connections
 
 ```
-s=dsCombineSpecifications(s1,s2); % concatenate specifications
+s=dsCombineSpecifications(s1,s2);                  % concatenate specifications
 s.connections(1).direction='RS->FS';               % "RS" and "FS" are population names in "RS.pop" and "FS.pop"
 s.connections(1).mechanism_list={'iAMPA','iNMDA'}; % see DynaSim/models for a list of mechanisms in the DynaSim library (e.g., iAMPA.mech, iNMDA.mech)
 s.connections(2).direction='FS->RS';
@@ -49,7 +49,7 @@ dsPlot(data,'plot_type','waveform');     % plot results
 ## Using `dsApplyModifications` to add connections
 
 ```
-s=dsCombineSpecifications(s1,s2); % concatenate specifications
+s=dsCombineSpecifications(s1,s2);                                       % concatenate specifications
 s=dsApplyModifications(s,{'RS->FS','mechanism_list','+(iAMPA,iNMDA)'}); % add AMPA and NMDA synapses from RS to FS
 s=dsApplyModifications(s,{'FS->RS','mechanism_list','+iGABAa'});        % add GABAa synapse from FS to RS
 data=dsSimulate(s,simulator_options{:}); % run simulation
