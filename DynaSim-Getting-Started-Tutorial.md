@@ -80,7 +80,10 @@ Here is the resulting plot:
 
 ## Izhikevich Neuron
 
-While DynaSim can solve an arbitrary system of ODEs, it was created with neuroscience applications in mind. Hence, our next example is [Eugene M. Izhikevich](https://www.izhikevich.org/)'s simple model of spiking neurons, commonly referred to as the _Izhikevich neuron_. As Izhikevich [writes](https://www.izhikevich.org/publications/spikes.htm), "the model combines the biologically plausibility of [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model)-type dynamics and the computational efficiency of [integrate-and-fire](https://en.wikipedia.org/wiki/Biological_neuron_model#Integrate-and-fire) neurons." For more information, see page 274 of Izhikevich's book, [_Dynamical Systems in Neuroscience_](https://mitpress.mit.edu/books/dynamical-systems-neuroscience).
+While DynaSim can solve an arbitrary system of ODEs, it was created with neuroscience applications in mind. Hence, our next example is [Eugene M. Izhikevich](https://www.izhikevich.org/)'s simple model of spiking neurons, commonly referred to as the _Izhikevich neuron_. As Izhikevich [writes](https://www.izhikevich.org/publications/spikes.htm), 
+> "The model combines the biologically plausibility of [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin–Huxley_model)-type dynamics and the computational efficiency of [integrate-and-fire](https://en.wikipedia.org/wiki/Biological_neuron_model#Integrate-and-fire) neurons."
+
+For more information, see page 274 of Izhikevich's book, [_Dynamical Systems in Neuroscience_](https://mitpress.mit.edu/books/dynamical-systems-neuroscience).
 
 Simulating the Izhikevich neuron:
 ```matlab
@@ -96,16 +99,16 @@ eqns={
 };
 data = dsSimulate(eqns, 'tspan',[0 1000]);
 ```
-- The DynaSim data structure always contains the model state variables,
+- The resulting DynaSim data structure always contains the model state variables,
 time vector, and a copy of the DynaSim model structure that was
 simulated.
 - Additionally, functions can be recorded and returned in the
 DynaSim data structure if indicated using the _monitor_ keyword.
   - Syntax: `monitor FUNCTION`
-- _t_, _dt_, and _T_ are special variables that can be used in model equations.
-  - _t_ represents the current time point of the simulation.
-  - _dt_ is the fixed time step used for numeric integration.
-  - _T_ is the full simulated time vector defined before simulation begins.
+- `t`, `dt`, and `T` are special variables that can be used in model equations.
+  - `t` represents the current time point of the simulation.
+  - `dt` is the fixed time step used for numeric integration.
+  - `T` is the full simulated time vector defined before simulation begins.
 
 Plotting the simulated voltage and monitored input function:
 ```matlab
