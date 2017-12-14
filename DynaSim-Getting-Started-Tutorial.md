@@ -1,6 +1,7 @@
 # Overview
-- Introductory examples
-  - [Lorenz attractor](#lorenz-attractor)
+- [Setup](#setup)
+- [Defining and Simulating Models](#defining-and-simulating-models)
+  - [Lorenz Attractor](#lorenz-attractor)
   - [Izhikevich Neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
   - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
@@ -17,7 +18,7 @@ Set where to save outputs:
 ```matlab
 output_directory = dsGetConfig('demos_path'); % or this can be any other directory
 ```
-- _Note_: this makes a file called 'dsConfig.txt' in the dynasim root directory which can be edited with any text editor
+- _Note_: this makes a file called `dsConfig.txt` in the dynasim root directory which can be edited with any text editor
 
 Make and move to the root directory where outputs will be saved:
 ```matlab
