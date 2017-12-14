@@ -1,7 +1,7 @@
 ## "Fork-and-Pull" Model
 - We use the standard Fork-and-Pull Git/GitHub model for development. Put simply, you, a developer, 
     1. make a personal fork of the [DynaSim repo](https://github.com/DynaSim/DynaSim), 
-    2. make a new branch specific to one feature or bug and code up your commits, then 
+    2. make a new branch specific to *a single feature or bug* and code up your commits, then 
     3. submit a Pull Request to either `debug` or `dev` as listed below.
 - Some resources to learn Git include:
     - [The official online Git book](https://git-scm.com/)
