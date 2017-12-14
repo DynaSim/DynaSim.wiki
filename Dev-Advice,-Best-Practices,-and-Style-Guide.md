@@ -18,7 +18,8 @@
 - Options are lower_case with underscore.
 
 ## Branches
-- For explanation of branch names, see [Developer contribution using GitHub](https://github.com/DynaSim/DynaSim/wiki/Developer-contribution-using-GitHub).
+- Name your feature branches after both the Issue # they're related to and a tiny explanation of the content. Some good examples include `iss59_md_plotting_framework` and `iss90_one_file_mode_for_parallel`.
+    - If you don't know what "feature branches" means, see [Dev contribution using GitHub](https://github.com/DynaSim/DynaSim/wiki/Dev-contribution-using-GitHub).
 
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
