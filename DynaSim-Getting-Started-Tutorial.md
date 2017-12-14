@@ -5,9 +5,9 @@
   - [Izhikevich Neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
   - [PING-Pyramidal Interneuron Network Gamma Rhythm](#ping-pyramidal-interneuron-network-gamma-rhythm)
-- [DynaSim Graphical User Interface](#graphical-interface)
-- [Running sets of simulations varying model parameters](#varying-parameters)
-- [Saving simulated data](#saving-data)
+- [DynaSim Graphical User Interface](#dynasim-graphical-user-interface)
+- [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
+- [Saving simulated data](#saving-simulated-data)
 
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
@@ -326,9 +326,7 @@ Notes:
 - If you have chosen to open the GUI but then decide to enter code in the command line, preface the `plot` commands with `figure;` to prevent the results from displaying over various sections of the GUI (usually wherever you last clicked on the GUI).
 
 ---
-## varying-parameters
-
-RUNNING SETS OF SIMULATIONS
+## Running sets of simulations by varying model parameters
 
 'vary' indicates the variable to vary, the values it should take, and the
 object (population or connection) whose variable should be varied.
@@ -384,9 +382,7 @@ dsPlotFR(data); % examine how mean firing rate changes with Iapp and tauD
 ![ping-vary](https://github.com/DynaSim/docs/blob/master/img/ping-vary.png)
 
 ---
-## saving-data
-
-SAVING SIMULATED DATA
+## Saving simulated data
 
 A set of simulations, analyses, and plots deriving from a common base
 model are collectively called a DynaSim "study". All results for a given
