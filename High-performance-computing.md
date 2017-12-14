@@ -106,7 +106,7 @@ or custom functions.
 Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be started. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/) for more information.
 
 ## Compilation
-COMPILATION
+COMPILE MODEL INTO C CODE USING MATLAB CODER
 
 How to: set `compile_flag` to 1
 
