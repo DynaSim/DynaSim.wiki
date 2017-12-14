@@ -3,7 +3,7 @@
   - [Lorenz attractor](#lorenz-attractor)
   - [Izhikevich neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley neuron](#hodgkin-huxley-model)
-  - [Pyramidal-Interneuron-Network-Gamma (PING) rhythm](#pyramidal-interneuron-network-gamma)
+  - [Pyramidal Interneuron Network Gamma PING Rhythm](#pyramidal-interneuron-network-gamma-ping-rhythm)
 - [DynaSim Graphical User Interface](#graphical-interface)
 - [Running sets of simulations varying model parameters](#varying-parameters)
 - [Saving simulated data](#saving-data)
@@ -217,7 +217,7 @@ title('Predefined Intrinsically Bursting neuron');
 For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
 
 
-## pyramidal-interneuron-network-gamma
+## Pyramidal Interneuron Network Gamma PING Rhythm
 
 BUILDING LARGE MODELS WITH MULTIPLE POPULATIONS AND CONNECTIONS
 
