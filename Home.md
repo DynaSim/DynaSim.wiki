@@ -7,7 +7,7 @@
   * [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
   * [Multi-compartment and large network modeling](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
 * Examples
-  * [Combining models (e.g., networks, multicompartment neurons)](https://github.com/DynaSim/DynaSim/wiki/Connecting-cortical-and-thalamic-models)
+  * [Combining models (e.g., networks, multicompartment neurons)](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
   * [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
   * [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
   * [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
