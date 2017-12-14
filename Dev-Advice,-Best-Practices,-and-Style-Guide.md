@@ -18,12 +18,7 @@
 - Options are lower_case with underscore.
 
 ## Branches
-- Master is the working branch for debugging monthly feature updates
-- Hot fixes as commits in stable, then merge into master and dev.
-- Bug fixes as commits in master.
-  - add new [unit test](https://github.com/DynaSim/DynaSim/wiki/Dev-Advice,-Best-Practices,-and-Style-Guide#user-content-unit-testing) or [`assert`](https://www.mathworks.com/help/matlab/ref/assert.html) statement for each bug
-- Larger changes like new features merged into dev branch from separate issue branches.
-- Branches should be merged monthly according to [this algorithm](https://github.com/DynaSim/DynaSim/wiki/Branch-Merging-Workflow)
+- For explanation of branch names, see [Developer contribution using GitHub](https://github.com/DynaSim/DynaSim/wiki/Developer-contribution-using-GitHub).
 
 ## Unit Testing
 * [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
