@@ -100,14 +100,14 @@ dsPlot(data,'plot_type','raster');       % plot results
 ## Advanced tips
 
 Other tips for working with predefined specifications using `dsApplyModifications`:
-- Rename populations to avoid duplicate names: 
-    e.g.) `s=dsApplyModifications(s,{'RS','name','CtxRS'});`
-- Modify population size without searching the specification: 
-  e.g.) `s=dsApplyModifications(s,{'RS','size',10});`
-- Modify parameters without searching the specification: 
-  e.g.) `s=dsApplyModifications(s,{'RS','Cm',1.2});`
-- Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS): 
-  e.g.) `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
+- Rename populations to avoid duplicate names. e.g.)
+    - `s=dsApplyModifications(s,{'RS','name','CtxRS'});`
+- Modify population size without indexing the specification. e.g.)
+    - `s=dsApplyModifications(s,{'RS','size',10});`
+- Modify parameters without indexing the specification. e.g.)
+    - `s=dsApplyModifications(s,{'RS','Cm',1.2});`
+- Remove mechanisms (e.g., remove the anomalous rectifier h-current from RS). e.g.)
+    - `s=dsApplyModifications(s,{'RS','mechanism_list','-iAR'});`
 
 Tips for storing specifications to facilitate combination:
 - Store specification in MAT file. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`. Note: Models saved using the [DynaSim GUI](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#dynasim-graphical-user-interface) will be stored in MAT files and can be used in a script using this method.
