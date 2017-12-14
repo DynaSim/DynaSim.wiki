@@ -7,9 +7,9 @@
 - Manage versions using [git](https://git-scm.com/) with cloud sync to [github](https://github.com/) or [gitlab](https://gitlab.com/)
 
 ## Batch Cluster Simulation
-
-* solver='rk1'
-* downsample_factor=10
+Recommended cluster parameter values to start with:
+* solver='rk2'
+* downsample_factor=1/dt (note: must define dt first or assume default of 0.01 ms)
 * compile_flag=1
 * parallel_flag=1
 * one_solve_file_flag=1
@@ -20,6 +20,8 @@ more option notes:
 * set 'sims_per_job' > 1 to reduce proportional time spent starting matlab
 * use built-in solver for adaptive time steps
 * make your startup.m file is as minimal as possible to reduce service unit time wasted on matlab startup
+
+For more information, see [dsSimulate](https://dynasim.github.io/docs/function_reference/functions/dsSimulate.html) documentation.
 
 ## Miscellaneous
 * Naming Convention for Connections: Post_Pre_VariableName
