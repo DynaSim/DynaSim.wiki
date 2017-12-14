@@ -21,6 +21,7 @@
 * Reference
   * [Function Reference](https://dynasim.github.io/docs/function_reference/)
   * [Option Reference](https://github.com/DynaSim/DynaSim/wiki/Option-reference)
+  * [Mechanism File Precedence Order](https://github.com/DynaSim/DynaSim/wiki/Mechanism-File-Precedence-Order)
 * [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices) (NEEDS IMPROVEMENT)
 * [Question and Answer](https://github.com/DynaSim/DynaSim/wiki/Q&A) (NEEDS IMPROVEMENT)
 * [Linux Cluster Usage](https://github.com/DynaSim/DynaSim/wiki/Cluster-usage)
