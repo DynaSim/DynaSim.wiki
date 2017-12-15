@@ -1,4 +1,4 @@
-## Installing DynaSim is VERY easy! Just follow these steps:
+### Installing DynaSim is VERY easy! Just follow these steps:
 
 1. ### Install Matlab or GNU Octave.
     - [Matlab installation.](https://www.mathworks.com/support/install-matlab.html)
@@ -35,6 +35,6 @@
       - This needs to be done only once, and then Matlab will use `startup.m` to find DynaSim each time it starts.
     - More help with adding paths can be found [here](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
 
-### These same instructions are valid for your local computer and linux clusters.
+### These same instructions are valid for both your local computer and for Linux clusters.
 
 &rarr; [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
