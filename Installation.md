@@ -29,10 +29,10 @@
       - Add this line to the `startup.m` file:
         `addpath(genpath(fullfile('your', 'custom', 'path', 'to', 'DynaSim')))`.
         - Example: If one downloads the DynaSim code to `/home/wgibson/Documents/DynaSim`, then one would add either of the following to the `startup.m` file:
-            `addpath(genpath(fullfile('home', 'wgibson', 'Documents', 'DynaSim')))
+            `addpath(genpath(fullfile('home', 'wgibson', 'Documents', 'DynaSim')))`
             `addpath(genpath('/home/wgibson/Documents/DynaSim'))`
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
-    - This needs to be done only once, and then Matlab will use `startup.m` to find DynaSim each time it starts.
+        - This needs to be done only once, and then Matlab will use `startup.m` to find DynaSim each time it starts.
     - More help can be found [here](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
 
 These same instructions are valid for your local computer and linux clusters.
