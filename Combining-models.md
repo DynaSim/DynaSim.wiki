@@ -110,6 +110,8 @@ data=dsSimulate(s,simulator_options{:}); % run simulation
 dsPlot(data,'plot_type','raster');       % plot results
 ```
 
+Both approaches are demonstrated in the [specification of the pyramidal-interneuron gamma-rhythmic network](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#pyramidal-interneuron-network-gamma-rhythm-ping).
+
 Tips for efficient connectivity matrices:
 - The fastest simulation with a custom connectivity matrix can be achieved by specifying the desired custom matrix within the connection mechanism *.mech file. This can be achieved in three ways:
     - Specify the connectivity using built-in Matlab functions in a single line in the mechanism 
