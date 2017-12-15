@@ -171,13 +171,14 @@ title('Hodgkin-Huxley neuron')
 <!-- TODO Insert figure -->
 
 ### Mechanisms
-Mechanisms are predefined reusable sub-models meant to be incorporated in larger complete models. Examples of mechanisms in neuron models include ion currents, pumps, etc. Once defined, they can be easily incorporated into larger models by simply listing the name of the file containing their equations, without the need to re-write any of the mechanism equations. This greatly simplifies large model prototyping and re-configuration.
+Mechanisms are predefined reusable sub-models meant to be incorporated into larger complete models. Examples of mechanisms in neuron models include ion currents, pumps, etc. Once defined, they can be easily incorporated into larger models by simply listing the name of the file containing their equations, without the need to re-write any of the mechanism equations. This greatly simplifies large model prototyping and re-configuration.
 
 With mechanisms, one can rewrite the above Hodgkin-Huxley simulation to make it more modular and reusable, with the added benefit of simplifying the code.
 
 Here is the equivalent Hodgkin-Huxley neuron using predefined mechanisms:
 ```matlab
-data = dsSimulate('dv/dt = 10 + @current/Cm; Cm=1; v(0)=-65; {iNa,iK}'); % the cell {iNa,iK} specifies the mechanisms to use
+eqns = 'dv/dt = 10 + @current/Cm; Cm=1; v(0)=-65; {iNa,iK}'; % the cell {iNa,iK} specifies the mechanisms to use
+data = dsSimulate(eqns);
 
 % plotting
 figure;
