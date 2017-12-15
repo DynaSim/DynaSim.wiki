@@ -113,7 +113,7 @@ time vector, and a copy of the DynaSim model structure that was
 simulated.
 - Additionally, functions can be recorded and returned in the
 DynaSim data structure if indicated using the _monitor_ keyword.
-  - Syntax: `monitor FUNCTION`
+  - Syntax: `'monitor FUNCTION_NAME'`
 - `t`, `dt`, and `T` are special variables that can be used in model equations.
   - `t` represents the current time point of the simulation.
   - `dt` is the fixed time step used for numeric integration.
