@@ -20,11 +20,10 @@
       - More help can be found [here](https://help.github.com/).
 1. ### Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).
     Choose one of the following methods:
-    - _From the Matlab Command Window_ type these 2 commands:
+    - _From the Matlab Command Window_ type these 2 commands (must be done every time you start Matlab):
       - [`addpath`](https://www.mathworks.com/help/matlab/ref/addpath.html)`(`[`genpath`](https://www.mathworks.com/help/matlab/ref/genpath.html)`('YOUR/PATH/TO/DynaSim'))`
       - [`savepath`](https://www.mathworks.com/help/matlab/ref/savepath.html?searchHighlight=savepath&s_tid=doc_srchtitle)
-      - This must be done every time you start Matlab.
-    - _Using [`startup.m`](https://www.mathworks.com/help/matlab/matlab_env/startup-options.html#brlkmbe-1)_:
+    - _Using [`startup.m`](https://www.mathworks.com/help/matlab/matlab_env/startup-options.html#brlkmbe-1)_ (needs to be done only once):
       - If not already present, create a file named `startup.m` in your `Documents/MATLAB` folder
       - Add this line to the `startup.m` file:
         `addpath(genpath(fullfile('your', 'custom', 'path', 'to', 'DynaSim')))`.
@@ -32,7 +31,6 @@
             `addpath(genpath(fullfile('home', 'wgibson', 'Documents', 'DynaSim')))`
             `addpath(genpath('/home/wgibson/Documents/DynaSim'))`
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
-      - This needs to be done only once, and then Matlab will use `startup.m` to find DynaSim each time it starts.
     - More help with adding paths can be found [here](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
 
 ### These same instructions are valid for both your local computer and for Linux clusters.
