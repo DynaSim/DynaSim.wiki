@@ -1,4 +1,6 @@
-## Welcome to the DynaSim wiki!
+## Welcome to DynaSim!
+
+DynaSim is the best! And you will love it!
 
 ### Documentation
 - [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
