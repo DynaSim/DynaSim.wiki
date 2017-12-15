@@ -9,7 +9,6 @@
 - [Network models](#network-models):
     - [Pyramidal Interneuron Network Gamma Rhythm (PING)](#pyramidal-interneuron-network-gamma-rhythm-ping)
 - Guides:
-  - [DynaSim Graphical User Interface](#dynasim-graphical-user-interface)
   - [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
   - [Saving simulated data](#saving-simulated-data)
   - [Using DynaSim _mechanisms_ to simplify model creation](#mechanisms)
