@@ -77,7 +77,7 @@ repositories could be similarly combined:
 
 Tips for storing specifications to facilitate combination:
 - Store specification in MAT file. e.g.) Given MAT file `thalamus.mat` with DynaSim specification `spec` for a thalamic model: `load('thalamus.mat'); s1=spec;`. Note: Models saved using the [DynaSim GUI](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#dynasim-graphical-user-interface) will be stored in MAT files and can be used in a script with this method.
-- Create a function that defines and outputs the specification. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Given a second function `get_cortex.m` that specifies a cortical model, the two specifications can be concatenated using `s=dsCombineSpecifications(get_thalamus,get_cortex)` and connected [manually](#manually-add-connections) or using `dsApplyModifications` as described [above](#using-dsapplymodifications-to-add-connections).
+- Create a function that defines and outputs the specification. e.g.) Given function `get_thalamus.m` that returns a DynaSim specification for a thalamic model: `s1=get_thalamus`. Given a second function `get_cortex.m` that specifies a cortical model, the two specifications can be concatenated using `s=dsCombineSpecifications(get_thalamus,get_cortex)` and connected [manually](#manually-add-connections) or [using `dsApplyModifications`](#using-dsapplymodifications-to-add-connections) as described above.
 
 Other tips for working with predefined specifications using `dsApplyModifications`:
 - Rename populations to avoid duplicate names. e.g.)
