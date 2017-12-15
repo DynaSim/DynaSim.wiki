@@ -33,6 +33,9 @@ cd(output_directory);
 ```
  - ignore a warning like `Warning: Directory already exists.`
 
+There are two ways to use DynaSim:
+- To use the [DynaSim Graphical Interface (GUI)](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#graphical-interface): in the MATLAB Command Window, enter `dynasim` and wait for the GUI to appear.
+- To use the DynaSim toolbox [command line interface](https://en.wikipedia.org/wiki/Command-line_interface), enter any of the code from the DynaSim paper figures or the [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial) to generate the associated graphics.
 
 # Defining and Simulating Models
 
