@@ -1,12 +1,12 @@
 Installing DynaSim is VERY easy! Just follow these steps:
 
 1. Install Matlab or GNU Octave.
-    - [Matlab install help](https://www.mathworks.com/support/install-matlab.html)
+    - [Matlab installation.](https://www.mathworks.com/support/install-matlab.html)
         - Many schools provide free access to matlab either in computer labs and/or for personal computers.
-        - Matlab also sells a [heavily discounted version for students](https://www.mathworks.com/academia/student_version.html)
-        - If are affiliated with Boston University, you can [download MATLAB for free](http://www.bu.edu/tech/services/cccs/desktop/distribution/mathsci/matlab/)
-    - [Octave install help](https://wiki.octave.org/Category:Installation)
-      - Octave is free and [open-source](https://en.wikipedia.org/wiki/Open-source_software), and uses a syntax very similar to matlab such that most code is interchangeable.
+        - Matlab also sells a [heavily discounted version for students](https://www.mathworks.com/academia/student_version.html).
+        - If are affiliated with Boston University, you can [download MATLAB for free](http://www.bu.edu/tech/services/cccs/desktop/distribution/mathsci/matlab/).
+    - [Octave installation.](https://wiki.octave.org/Category:Installation)
+      - Octave is free and [open-source](https://en.wikipedia.org/wiki/Open-source_software), and uses a syntax very similar to Matlab such that most code is interchangeable.
 1. Download the DynaSim toolbox using one of the following options:
     - _Beginner_: [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates)
       - To update, re-download the zip file and overwrite the dynasim directory. Be sure to backup the `model/personal` first and then copy it back after overwriting the directory.
