@@ -2,17 +2,17 @@
 
 DynaSim is an open-source MATLAB/GNU Octave toolbox for rapid prototyping of neural models and batch simulation management. It is designed to speed up and simplify the process of generating, sharing, and exploring network models of neurons with one or more compartments. Models can be specified by equations directly (similar to XPP or the Brian simulator) or by lists of predefined or custom model components. DynaSim supports arbitrarily complex population models and networks of interconnected populations. The toolbox also includes a large set of features that simplify exploring model dynamics over parameter spaces, running simulations in parallel using both multicore processors and high-performance computer clusters, and analyzing and plotting large numbers of simulated data sets in parallel. It includes a graphical user interface (DynaSim GUI) that supports full functionality without requiring user programming.
 
-### Documentation
-- [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
-- Tutorials
-  - [Getting started with Dynasim](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
-  - [Graphical User Interface (GUI) Tutorial](https://github.com/DynaSim/DynaSim/wiki/Dynasim-Graphical-User-Interface-(GUI)-Tutorial)
+## Documentation
+### [Installation](https://github.com/DynaSim/DynaSim/wiki/Installation)
+### Tutorials
+- [Getting started with Dynasim](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
+- [Graphical User Interface (GUI) Tutorial](https://github.com/DynaSim/DynaSim/wiki/Dynasim-Graphical-User-Interface-(GUI)-Tutorial)
   - [High performance computing](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
   - [Multi-compartment and large network models](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   - [Combining models](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
   - [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
   - [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) TODO
-- Examples
+### Examples
   - [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   - [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
   - [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
