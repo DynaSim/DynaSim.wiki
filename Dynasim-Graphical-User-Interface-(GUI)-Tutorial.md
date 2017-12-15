@@ -1,5 +1,3 @@
-## DynaSim Graphical User Interface (GUI)
-
 Explore sPING in DynaSim GUI:
 
 `dynasim(s); % Display model "s" in the DynaSim GUI`
