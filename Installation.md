@@ -8,32 +8,29 @@
     - [Octave installation.](https://wiki.octave.org/Category:Installation)
       - Octave is free and [open-source](https://en.wikipedia.org/wiki/Open-source_software), and uses a syntax very similar to Matlab such that most code is interchangeable.
 2. ## Download the DynaSim toolbox.
-    Choose your method:
+    Choose one of the following methods:
     - _Beginner_: [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates).
       - To update, re-download the zip file and overwrite your `DynaSim-master` directory. Be sure to backup any content in the `models` folder, copying it back to `DynaSim-master` after overwriting.
     - _Intermediate_: [GitHub Desktop](https://desktop.github.com/) (provides a graphical interface for simpler updating).
       - Get started [here](https://help.github.com/desktop/guides/getting-started-with-github-desktop/).
     - _Advanced_: [`git clone`](https://git-scm.com/docs/git-clone) (provides a command-line interface for automatic updating and power user features; this is recommended for developers).
-      - [Help with using Git and Github.](https://help.github.com/)
       - If using Git on the Mac/Linux command line (aka Terminal), you can [clone](https://help.github.com/articles/cloning-a-repository/) the DynaSim code using this command:
-          `git clone https://github.com/dynasim/dynasim.git`
+          `git clone https://github.com/dynasim/dynasim.git`.
       - To download updates using git, run the command `git pull` from inside the DynaSim directory.
-1. ## Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html):
-    - [How to change folders on the Matlab search path.](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
+      - More help can be found [here](https://help.github.com/).
+1. ## Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).
+    Choose one of the following methods:
     - _Option 1_: from the Matlab Command Window type these 2 commands
       - [`addpath`](https://www.mathworks.com/help/matlab/ref/addpath.html)([`genpath`](https://www.mathworks.com/help/matlab/ref/genpath.html)`('YOUR/PATH/TO/DynaSim'))`
       - [`savepath`](https://www.mathworks.com/help/matlab/ref/savepath.html?searchHighlight=savepath&s_tid=doc_srchtitle)
     - _Option 2_: using [`startup.m`](https://www.mathworks.com/help/matlab/matlab_env/startup-options.html#brlkmbe-1):
       - If not already present, create a file named `startup.m` in your `Documents/MATLAB` folder
       - Add this line to the `startup.m` file:
-
         `addpath(genpath(fullfile('your', 'custom', 'path', 'to', 'DynaSim')))`.
-
         - Example: If one downloads the DynaSim code to `/home/jsmith/Documents/DynaSim`, then one would add the following to the `startup.m` file:
-
             `addpath(genpath(fullfile('/home/jsmith/Documents/DynaSim')))`
-
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
+    - More help can be found [here](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
 
 These same instructions are valid for your local computer and linux clusters.
 
