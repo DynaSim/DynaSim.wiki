@@ -33,7 +33,6 @@ Installing DynaSim is VERY easy! Just follow these steps:
             `addpath(genpath(fullfile('/home/jsmith/Documents/DynaSim')))`
 
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
-1. To use the [DynaSim Graphical Interface (GUI)](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#graphical-interface): in the MATLAB Command Window, enter `dynasim` and wait for the GUI to appear. To use the DynaSim toolbox from the command line, enter any of the code from the DynaSim paper figures or the [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial) to generate the associated graphics.
 
 These same instructions are valid for your local computer and linux clusters.
 
