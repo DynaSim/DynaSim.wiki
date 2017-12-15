@@ -8,12 +8,12 @@ Installing DynaSim is VERY easy! Just follow these steps:
     - [Octave installation.](https://wiki.octave.org/Category:Installation)
       - Octave is free and [open-source](https://en.wikipedia.org/wiki/Open-source_software), and uses a syntax very similar to Matlab such that most code is interchangeable.
 1. Download the DynaSim toolbox using one of the following options:
-    - _Beginner_: [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates)
+    - _Beginner_: [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates).
       - To update, re-download the zip file and overwrite your `DynaSim-master` directory. Be sure to backup any content in the `models` folder, copying it back to `DynaSim-master` after overwriting.
-    - _Intermediate_: [GitHub Desktop](https://desktop.github.com/) (provides a graphical interface for simpler updating)
-      - [Getting started with GitHub Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/).
-    - _Advanced_: [`git clone`](https://git-scm.com/docs/git-clone) (provides a command-line interface for automatic updating and power user features; this is recommended for developers)
-      - [Help with using Git and Github](https://help.github.com/)
+    - _Intermediate_: [GitHub Desktop](https://desktop.github.com/) (provides a graphical interface for simpler updating).
+      - Get started [here](https://help.github.com/desktop/guides/getting-started-with-github-desktop/).
+    - _Advanced_: [`git clone`](https://git-scm.com/docs/git-clone) (provides a command-line interface for automatic updating and power user features; this is recommended for developers).
+      - [Help with using Git and Github.](https://help.github.com/)
       - If using Git on the Mac/Linux command line (aka Terminal), you can [clone](https://help.github.com/articles/cloning-a-repository/) the DynaSim code using this command:
           `git clone https://github.com/dynasim/dynasim.git`
       - To download updates using git, run the command `git pull` from inside the DynaSim directory.
