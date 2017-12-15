@@ -39,7 +39,7 @@ There are two ways to use DynaSim:
 # Defining and Simulating Models
 
 ## Lorenz Attractor
-DynaSim makes it easy to simulate arbitrary systems of ordinary differential equations. Thus, our first example is the classic [Lorenz attractor](https://en.wikipedia.org/wiki/Lorenz_system) from general dynamic systems theory, a set of chaotic solutions of the Lorenz system which, when plotted, resemble a butterfly or figure eight.
+DynaSim makes it easy to simulate arbitrary systems of ordinary differential equations. Our first example is the classic [Lorenz system](https://en.wikipedia.org/wiki/Lorenz_system) from general dynamical systems theory. We will simulate and plot the Lorenz attractor, a set of chaotic solutions of the Lorenz system resembling a butterfly or figure eight.
 
 To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a string or [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings of a cell array, the same string separated by semicolons, or a mixture of the two as with the example below.
 
