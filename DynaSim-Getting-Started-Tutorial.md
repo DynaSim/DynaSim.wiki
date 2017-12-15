@@ -41,7 +41,7 @@ There are two ways to use DynaSim:
 ## Lorenz Attractor
 DynaSim makes it easy to simulate arbitrary systems of ordinary differential equations. Our first example is the classic [Lorenz system](https://en.wikipedia.org/wiki/Lorenz_system) from general dynamical systems theory. We will use DynaSim to simulate and plot the Lorenz attractor, a set of chaotic solutions of the Lorenz system resembling a butterfly or figure eight.
 
-To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a string or [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings of a cell array, the same string separated by semicolons, or a mixture of the two as with the example below.
+To specify a DynaSim model (i.e., a system of ODEs), simply write out the equations in a string or [cell array](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-cell-array.html) of string(s). Equations can be placed in different strings of a cell array, in the same string separated by semicolons, or using a mixture of the two techniques as with the example below.
 
 Here are the equations that define the Lorenz attractor, written in DynaSim notation:
 ```matlab
@@ -61,16 +61,15 @@ data = dsSimulate(eqns, 'tspan',[0 100], 'solver','rk4');
 ### dsSimulate
 The [`dsSimulate`](https://dynasim.github.io/docs/function_reference/functions/dsSimulate) function has the form: `data = dsSimulate(model, 'option1',value1, 'option2',value2,...)`. The options and values are paired. Here, we introduce two 'option' keys:
   - `tspan`: time limits for the integration in units of milliseconds [ms], given as a numeric vector of length 2.
-  - `solver`: numerical method used to solve (i.e., integrate) the ODEs. The default is `rk4`, a [4th-order Runge-Kutta method](https://en.wikipedia.org/wiki/Runge–Kutta_methods). Other options include:
-    - 'euler': [fixed time-step Euler](https://en.wikipedia.org/wiki/Euler_method)
-    - 'rk2': [fixed time-step 2nd-order Runge-Kutta/Modified Euler](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
-    - 'rk4': [fixed time-step 4th-order Runge-Kutta](https://en.wikipedia.org/wiki/Runge–Kutta_methods)
-    - any [built-in matlab solver](https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html) (e.g., 'ode45' or 'ode23s')
+  - `solver`: numerical method used to solve (i.e., integrate) the ODEs. The default is `rk4`, a fixed time-step 4th-order [Runge-Kutta method](https://en.wikipedia.org/wiki/Runge–Kutta_methods). Other options include:
+    - 'euler': [fixed time-step Euler](https://en.wikipedia.org/wiki/Euler_method);
+    - 'rk2': a fixed time-step 2nd-order Runge-Kutta/Modified Euler;
+    - any [built-in matlab solver](https://www.mathworks.com/help/matlab/math/choose-an-ode-solver.html) (e.g., 'ode45' or 'ode23s').
 
 The choice of solver is a trade-off between accuracy, simulation speed, and memory usage.
 
-When solving a model, DynaSim creates and saves a unique m-file function that will solve the model. This file is stored in a directory named 'solve'. The location of the file that solves the system (i.e., numerically integrates it) is stored in `data.simulator_options` and can be viewed or rerun afterwards with the command:
-`edit(data.simulator_options.solve_file)`.
+When solving a model, DynaSim creates and saves a unique m-file function that will solve the model. This file is stored in a directory named 'solve'. The location of the file that solves the system (i.e., numerically integrates it) is stored in `data.simulator_options` and can be viewed or rerun afterwards, with the commands
+`edit(data.simulator_options.solve_file)` and `(data.simulator_options.solve_file)`.
 
 Every component of the model is assigned to a _population_ (a.k.a., _node_), and the population name (default: '_pop1_') is prepended to all variable and function names.
 
