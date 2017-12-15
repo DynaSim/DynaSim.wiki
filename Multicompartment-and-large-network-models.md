@@ -60,4 +60,4 @@ end
 % Units: [Ri]=MOhm*um, [r]=[L]=um, then [g12]=uS/um2 and [gCOM]=uS. Ra=1/gCOM
 % Reference: https://en.wikipedia.org/wiki/Compartmental_modelling_of_dendrites
 ```
-A similar for-loop approach can be used to connect large sets of populations into large networks; however, different connection mechanisms (e.g., `iAMPA`, `iNMDA`, `iGABAa`) should be used in that case, and connectivity matrices (e.g., `netcon`) will need to be specified, in addition to maximal conductance (e.g., `gAMPA`, `gNMDA`, `gGABA`).
+A similar for-loop approach can be used to connect large sets of populations into large networks; however, different connection mechanisms (e.g., `iAMPA`, `iNMDA`, `iGABAa`) should be used in that case, and connectivity matrices (e.g., `netcon`) will need to be specified, in addition to maximal conductance (e.g., `gAMPA`, `gNMDA`, `gGABAa`).
