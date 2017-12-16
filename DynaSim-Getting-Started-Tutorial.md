@@ -281,10 +281,7 @@ See [`dsCheckSpecification` in the Function Reference](https://dynasim.github.io
 One of the simplest biophysical neural network models using Hodgkin-Huxley neurons is the Pyramidal Interneuron Network Gamma Rhythm (PING). As described in the 'The PING Model of Gamma Rhythms' chapter of the [Börgers][borgers] [modeling book][borgersBook], 
 > "When populations of excitatory and inhibitory neurons are synaptically connected, oscillations often emerge. The reason is apparent: Activity of the excitatory neurons...generates activity of the inhibitory neurons (I-cells). The activity of the I-cells causes the activity of the E-cells to cease transiently, and when it resumes, the E-cell population is closer to synchrony...In particular, brain oscillations with frequencies of about 30–80Hz are thought to arise in this way in many instances. Oscillations in the 30–80 Hz frequency range are called gamma oscillations or gamma rhythms. They are seen in EEG traces and in local field potentials, and are correlated with perception, attention, and memory."
 
-For more information:
-- [Scholarpedia article on fast oscillations](http://www.scholarpedia.org/article/Fast_oscillations)
-- [PING](https://link.springer.com/article/10.1023%2FA%3A1008839312043) paper
-- [Gamma oscillations review paper](https://www.ncbi.nlm.nih.gov/pubmed/24809619)
+For more information, checkout the [Scholarpedia article on fast oscillations](http://www.scholarpedia.org/article/Fast_oscillations), [one of the early publications about PING](https://link.springer.com/article/10.1023%2FA%3A1008839312043), or [a more recent review paper about gamma oscillations](https://www.ncbi.nlm.nih.gov/pubmed/24809619).
 
 The PING network model is incredibly easy to simulate in DynaSim, especially when using predefined mechanisms as described [previously](#mechanisms). Using [predefined populations](#predefined-populations) simplifies this further.
 
@@ -363,7 +360,7 @@ in the connection mechanism from `E` to `I`, set `vary` to `{'E','gNa',[100 120]
 Mechanism lists and equations can also be varied. (see [`dsVary2Modifications` 
 in the Function Reference](https://dynasim.github.io/docs/function_reference/functions/internal/dsVary2Modifications.html) for more details and examples).
 
-Below is a Izhikevich study of neuro-computational properties (using Syntax 1), based on http://www.izhikevich.org/publications/izhikevich.m:
+Below is an Izhikevich study of neuro-computational properties (using Syntax 1), based on http://www.izhikevich.org/publications/izhikevich.m:
 
 ```matlab
 eqns={
