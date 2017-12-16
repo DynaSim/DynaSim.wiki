@@ -1,12 +1,12 @@
 # Overview
 - [Setup](#setup)
-- [Defining and Simulating Models](#defining-and-simulating-models)
+- [Basics of Defining and Simulating Models](#basics-of-defining-and-simulating-models)
   - [Lorenz Attractor](#lorenz-attractor)
   - [Izhikevich Neuron](#izhikevich-neuron)
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
     - [Mechanisms](#mechanisms)
     - [Predefined Populations](#predefined-populations)
-- [Network models](#network-models):
+- [Defining and Exploring Network Models](#defining-and-exploring-network-models):
     - [Pyramidal Interneuron Network Gamma Rhythm (PING)](#pyramidal-interneuron-network-gamma-rhythm-ping)
 - Guides:
   - [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
@@ -36,7 +36,7 @@ There are two ways to use DynaSim:
 - To use the [DynaSim Graphical Interface (GUI)](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#graphical-interface): in the MATLAB Command Window, enter `dynasim` and wait for the GUI to appear.
 - To use the DynaSim toolbox [command line interface](https://en.wikipedia.org/wiki/Command-line_interface), enter any of the code from the DynaSim paper figures or this Getting Started Tutorial to generate the associated graphics.
 
-# Defining and Simulating Models
+# Basics of Defining and Simulating Models
 
 ## Lorenz Attractor
 DynaSim makes it easy to simulate arbitrary systems of ordinary differential equations. Our first example is the classic [Lorenz system](https://en.wikipedia.org/wiki/Lorenz_system) from general dynamical systems theory. We will use DynaSim to simulate and plot the Lorenz attractor, a set of chaotic solutions of the Lorenz system resembling a butterfly or figure eight.
@@ -236,7 +236,7 @@ title('Predefined Intrinsically Bursting neuron');
 For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
 
 
-# Network Models
+# Designing and Exploring Network Models
 
 The above approach is sufficient for building single-compartment models
 with arbitrary complexity. However, larger multi-compartment and network
