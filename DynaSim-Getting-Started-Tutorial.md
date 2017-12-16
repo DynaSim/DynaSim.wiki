@@ -342,15 +342,15 @@ See [Specifying connectivity matrices](https://github.com/DynaSim/DynaSim/wiki/C
 
 ## Running sets of simulations by varying model parameters
 
-One of the most fun and useful ways to interact with a DynaSim model is to explore how its behavior changes as the various parameters (and even mechanisms) making up the model specification change. DynaSim makes this easy to do, with the `vary` argument to `dsSimulate`. The value of `vary` indicates which model variables (e.g. parameters or mechanisms) to vary, the values these model variables should take, and the object (population or connection) whose variable should be varied.
+One of the most fun and useful ways to interact with a DynaSim model is to explore how its behavior changes as the various parameters (and even mechanisms) making up the model specification change. DynaSim makes this easy to do, with the `vary` argument to `dsSimulate`. The value of `vary` is a cell array, indicating which model variables (e.g. parameters or mechanisms) to vary, the values these model variables should take, and the object (population or connection) whose variable should be varied. There are two possible ways to specify the `vary` array.
 
-Syntax 1: 
+Setting specific, single values: 
 `vary={{object, variable, value1},{object, variable, value2},...}`
-  - this is useful for simulating an arbitrary set of parameter values
+  - this is useful for simulating an arbitrary set of parameter values.
 
-Syntax 2:
-`vary={object, variable, values; ...}`
-  - this is useful for varying parameters systematically (described later)
+Setting ranges of values:
+`vary={object(s), variable(s), values; ...}`
+  - this is useful for varying parameters systematically, in combination and in parallel (described later).
 
 For instance, to vary parameter `gNa`, taking on values 100 and 120, in 
 population `E`, set `vary` to `{{'E','gNa',100},{'E','gNa',120}}` (syntax 1), or
