@@ -6,7 +6,7 @@
   - [Hodgkin-Huxley Neuron](#hodgkin-huxley-neuron)
     - [Mechanisms](#mechanisms)
     - [Predefined Populations](#predefined-populations)
-- [Defining and Exploring Network Models](#defining-and-exploring-network-models):
+- [Defining and Exploring Network Models](#defining-and-exploring-network-models)
     - [Pyramidal Interneuron Network Gamma Rhythm (PING)](#pyramidal-interneuron-network-gamma-rhythm-ping)
 - Guides:
   - [Running sets of simulations by varying model parameters](#running-sets-of-simulations-by-varying-model-parameters)
@@ -236,7 +236,7 @@ title('Predefined Intrinsically Bursting neuron');
 For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
 
 
-# Designing and Exploring Network Models
+# Defining and Exploring Network Models
 
 The above approach is sufficient for building single-compartment models
 with arbitrary complexity. However, larger multi-compartment and network
