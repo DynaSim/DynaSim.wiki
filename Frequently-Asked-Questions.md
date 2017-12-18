@@ -28,7 +28,7 @@
   * If the calc function is called first and the fields are present in data, then dsPlot() uses the values in the field without re-analyzing the data.
   * see [issue #56](https://github.com/DynaSim/DynaSim/issues/56)
 
-# HPC Cluster FAQ
+# High Performance Computing (HPC) Linux Cluster FAQ
 - How do I automate logging into the cluster?
   - Use expect in BASH:
     - http://sharadchhetri.com/2010/12/07/how-to-use-expect-in-bash-script/
