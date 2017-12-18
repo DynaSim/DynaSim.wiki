@@ -1,3 +1,8 @@
+# Contents
+- [General FAQ](https://github.com/DynaSim/DynaSim/wiki/Frequently-Asked-Questions#general)
+- [HPC FAQ](https://github.com/DynaSim/DynaSim/wiki/Frequently-Asked-Questions#high-performance-computing-hpc-linux-cluster-faq)
+
+# General
 * How to do voltage clamp mode?
   * Set the capacitance to infinity and control the clamped voltage by adjusting the initial voltage value
 * How to vary inclusion of mechanisms without changing model qualitatively (e.g., for use with compilation)?
