@@ -9,6 +9,7 @@
 ## High Performance Computing Optimization
 Recommended cluster parameter values to start with:
 * _solver_ = 'rk2'
+* _dt_ = .01 [ms]
 * _downsample_factor_ = 1/dt (note: must define dt first or assume default of 0.01 ms)
 * _compile_flag_ = 1
 * _parallel_flag_ = 1
