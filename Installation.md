@@ -33,6 +33,6 @@
         - **IMPORTANT**: Make sure that your startup file _DOES NOT_ change the current directory (i.e., no uses of `cd` to change directory). This helps prevent problems during submission of batch jobs on a cluster.
     - More help with adding paths can be found [here](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
 
-### These same instructions are valid for both your local computer and for Linux clusters.
+**These same instructions are valid for both your local computer and for Linux clusters.**
 
 &rarr; [Getting started tutorial](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial)
