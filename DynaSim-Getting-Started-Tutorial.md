@@ -444,7 +444,7 @@ Example using `matCompatibility_flag` set to 0:
 
 ***
 
-&rarr; [Dynasim Graphical User Interface (GUI) Tutorial](https://github.com/DynaSim/DynaSim/wiki/Dynasim-Graphical-User-Interface-(GUI)-Tutorial)
+[&rarr; Dynasim Graphical User Interface (GUI) Tutorial](https://github.com/DynaSim/DynaSim/wiki/Dynasim-Graphical-User-Interface-(GUI)-Tutorial)
 
 <!-- Link Refs -->
 [borgers]: http://emerald.tufts.edu/~cborgers/
