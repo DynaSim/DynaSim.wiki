@@ -36,7 +36,7 @@
       output = struct('eachOutput',eachOutput, 'pathsToSavedDataVar',pathsToSavedDataVar, 'localfunctions',localfunctions);
     end
     ```
-- If function has [nested](https://www.mathworks.com/help/matlab/matlab_prog/nested-functions.html)/[local](https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html) functions
+- If function has [nested](https://www.mathworks.com/help/matlab/matlab_prog/nested-functions.html) or [local](https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html) functions
     - Convert/make all nested functions into local functions (doesn't share any scope/variables with main function)
         - This also enables cutting and pasting of local function into separate function file at any time
   - In unit testing mode, if pass empty arguments to function, that function should return the local function handles without evaluating the function
