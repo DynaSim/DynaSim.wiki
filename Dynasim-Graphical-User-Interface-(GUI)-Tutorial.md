@@ -10,4 +10,5 @@ Notes:
 - If you have chosen to open the GUI but then decide to enter code in the command line, preface the `plot` commands with `figure;` to prevent the results from displaying over various sections of the GUI (usually wherever you last clicked on the GUI).
 
 ***
-[High Performance Computing Tutorial](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
+
+[&rarr; High Performance Computing Tutorial](https://github.com/DynaSim/DynaSim/wiki/High-performance-computing)
