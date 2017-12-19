@@ -11,7 +11,7 @@
 * [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
 
 ### Testing
-* [How to Get Started with Unit Testing](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Tutorial) TODO
+* [How to Get Started with Unit Testing](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Tutorial)
 * [CI Status](https://github.com/DynaSim/DynaSim/wiki/CI-Status)
 * [Unit Testing Function Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Function-Template)
 * [Unit Testing Test Template](https://github.com/DynaSim/unit-test/blob/master/dsUnitTemplate.m)
