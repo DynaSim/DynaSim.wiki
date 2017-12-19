@@ -36,8 +36,8 @@ s.connections(1).mechanism_list={'iAMPA','iNMDA'}; % tip: see DynaSim/models for
 s.connections(2).direction='FS->RS';
 s.connections(2).mechanism_list={'iGABAa'};
 
-vary={'FS->RS.iGABAa','gSYN',[0 1]    % tip: enter "open iGABAa.mech" to see GABAa parameters
-      'RS->FS.iAMPA' ,'gSYN',[0 1]    % tip: enter "open iAMPA.mech" to see AMPA parameters
+vary={'FS->RS.iGABAa','gGABAa',[0 1]  % tip: enter "open iGABAa.mech" to see GABAa parameters
+      'RS->FS.iAMPA' ,'gAMPA',[0 1]   % tip: enter "open iAMPA.mech" to see AMPA parameters
       'RS->FS.iNMDA' ,'gNMDA',[0 20]};% tip: enter "open iNMDA.mech" to see NMDA parameters
 simulator_options={'vary',vary,'tspan',[0 1000],'solver','rk1','dt',.01,'verbose_flag',1};
 
