@@ -442,6 +442,8 @@ Tip for saving large data files:
 Example using `matCompatibility_flag` set to 0:
 `data=dsSimulate(s,'matCompatibility_flag',0,'save_data_flag',1,'study_dir','demo_sPING_1_varlt2GB');`
 
+***
+
 &rarr; [Dynasim Graphical User Interface (GUI) Tutorial](https://github.com/DynaSim/DynaSim/wiki/Dynasim-Graphical-User-Interface-(GUI)-Tutorial)
 
 <!-- Link Refs -->
