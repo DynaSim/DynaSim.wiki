@@ -26,7 +26,7 @@
 - [Documentation on Class-Based Matlab Unit Testing](https://www.mathworks.com/help/matlab/class-based-unit-tests.html)
 - [Unit Testing Function Template](https://github.com/DynaSim/DynaSim/wiki/Unit-Testing-Function-Template)
 - Automatic Unit Test Data Creation
-    - flag name: 'auto_gen_test_data_flag'
+    - flag name: `auto_gen_test_data_flag`
     - mat file name: `fnName_autogen_hash.mat`
 
 - If function makes figures or saves data, function should permit last 2 arguments to be `'xUnit',1` to enable unit testing mode that changes behavior, eg suppresses data saving
