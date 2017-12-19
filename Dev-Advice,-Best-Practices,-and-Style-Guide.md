@@ -12,6 +12,7 @@
 - Use `getAbsolutePath(thePath)` instead of `fullfile(pwd, thePath)` to avoid double pwd concatenation bugs
 - use `mfileFnName` instead of `mfilename` to allow for package support
 - [Update git version on cluster for easier use of submodules](https://github.com/DynaSim/DynaSim/wiki/Dev-Git-FAQ-and-Tips)
+- Use 'X.mech' for mechanism files instead of 'X.txt'
 
 ## Naming Conventions
 - User functions are camelCase with no underscore.
