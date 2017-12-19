@@ -1,13 +1,13 @@
 ## Installing DynaSim is VERY easy! Just follow these steps:
 
-1. ### Install Matlab or GNU Octave.
+1. **Install Matlab or GNU Octave.**
     - [Matlab installation.](https://www.mathworks.com/support/install-matlab.html)
         - Many schools provide free access to matlab either in computer labs and/or for personal computers.
         - Matlab also sells a [heavily discounted version for students](https://www.mathworks.com/academia/student_version.html).
         - If are affiliated with Boston University, you can [download MATLAB for free](http://www.bu.edu/tech/services/cccs/desktop/distribution/mathsci/matlab/).
     - [Octave installation.](https://wiki.octave.org/Category:Installation)
       - Octave is free and [open-source](https://en.wikipedia.org/wiki/Open-source_software), and uses a syntax very similar to Matlab such that most code is interchangeable.
-2. ### Download the DynaSim toolbox.
+2. **Download the DynaSim toolbox.**
     Choose one of the following methods:
     - _Beginner_: [Zip download](https://github.com/DynaSim/DynaSim/archive/master.zip) (provides current version, but requires manual updates).
       - To update, re-download the zip file and overwrite your `DynaSim-master` directory. Be sure to backup any content in the `models` folder, copying it back to `DynaSim-master` after overwriting.
@@ -18,7 +18,7 @@
           `git clone https://github.com/dynasim/dynasim.git`.
       - To download updates using git, run the command `git pull` from inside the DynaSim directory.
       - More help can be found [here](https://help.github.com/).
-1. ### Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).
+1. **Add the DynaSim toolbox to your [Matlab path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html).**
     Choose one of the following methods:
     - _From the Matlab Command Window_ type these 2 commands (must be done every time you start Matlab):
       - [`addpath`](https://www.mathworks.com/help/matlab/ref/addpath.html)`(`[`genpath`](https://www.mathworks.com/help/matlab/ref/genpath.html)`('YOUR/PATH/TO/DynaSim'))`
