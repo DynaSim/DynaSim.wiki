@@ -30,7 +30,7 @@ DynaSim is an open-source MATLAB/GNU Octave toolbox for rapid prototyping of neu
   - [Frequently Asked Questions](https://github.com/DynaSim/DynaSim/wiki/Frequently-Asked-Questions)
 
 ### Support
-- [How to get the most effective support](https://github.com/DynaSim/DynaSim/wiki/Support-Guidance) TODO
+- How to get the most effective support:
   - Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
   - Report code bugs and feature requests on the [issues page](https://github.com/DynaSim/DynaSim/issues).
 - [Troubleshooting](https://github.com/DynaSim/DynaSim/wiki/Troubleshooting)
