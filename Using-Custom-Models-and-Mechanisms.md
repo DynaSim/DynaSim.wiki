@@ -5,4 +5,4 @@ Search order for DynaSim mechanisms:
 1. `models` directory of DynaSim
 1. recursive subdirectories of `models` of DynaSim
 
-[Recommended Practice](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#managing-model-files)
+For best practices in managing your model/mechanism files, [see the Best Practices page](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#managing-model-files).
