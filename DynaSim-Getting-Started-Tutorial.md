@@ -14,6 +14,8 @@
   - [Using DynaSim _mechanisms_ to simplify model creation](#mechanisms)
   - [Using DynaSim _predefined populations_ to simplify model creation](#predefined-populations)
 
+***
+
 This tutorial and code is also available as an [executable script](https://github.com/DynaSim/DynaSim/blob/master/demos/dsDemos.m).
 
 # Setup
