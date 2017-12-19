@@ -11,7 +11,7 @@
 DynaSim offers several methods for utilizing professional HPC assets. Note that you can use all of the below options *simultaneously* for extremely powerful distributed simulation using only a single command!
 
 1. DynaSim can [compile your simulation code](#compilation) by setting the `compile_flag` to 1.
-2. DynaSim can run parallel simulations using [multiple cores on a single computer](#multicore-computing) by setting `parallel_flag` to 1.
+2. DynaSim can run parallel simulations using [multiple cores on a single computer](#multicore-computing) by setting `parfor_flag` to 1.
 3. DynaSim can run parallel simulations using [multiple nodes on a computer cluster](#cluster-computing) by setting `cluster_flag` to 1.
 
 See the [best practices page](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#high-performance-computing-optimization) for recommendations on how to optimize your use of HPC assets.
@@ -45,7 +45,7 @@ toc
 
 To combine compilation and [multicore parallelization](#multicore-computing) to maximize computational speed locally:
 ```
-data=dsSimulate(eqns, 'compile_flag',1, 'parallel_flag',1, 'vary', vary);
+data=dsSimulate(eqns, 'compile_flag',1, 'parfor_flag',1, 'vary', vary);
 dsPlot(data);
 ```
 
@@ -56,12 +56,12 @@ dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag'
 ```
 
 ## Multicore Computing
-- How to: set `parallel_flag` to 1
+- How to: set `parfor_flag` to 1
 - Dependency: MATLAB Parallel Processing Toolbox
 
 DynaSim can automatically use `parfor` from the MATLAB Parallel Processing Toolbox in order to run multiple simulations in parallel on the same machine. An example:
 ```
-data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parallel_flag',1);
+data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parfor_flag',1);
 ```
 
 ## Cluster Computing
