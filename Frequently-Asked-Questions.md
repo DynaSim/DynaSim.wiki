@@ -32,6 +32,13 @@
   * Analysis results should be obtained using the calc functions (i.e., not the plot functions)
   * If the calc function is called first and the fields are present in data, then dsPlot() uses the values in the field without re-analyzing the data.
   * see [issue #56](https://github.com/DynaSim/DynaSim/issues/56)
+* How to monitor spikes?
+```matlab
+monitor VAR.spikes(#)
+monitor VAR.spikes(thresh)
+monitor VAR.spikes(thresh,#)
+monitor VAR.spikes(#,#)
+```
 
 # High Performance Computing (HPC) Linux Cluster FAQ
 - How do I automate logging into the cluster?
