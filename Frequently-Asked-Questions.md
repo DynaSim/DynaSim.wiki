@@ -35,9 +35,10 @@
 * How to monitor spikes?
   ```matlab
   monitor VAR.spikes(#)
-  monitor VAR.spikes(thresh)
-  monitor VAR.spikes(thresh,#)
+  monitor VAR.spikes(threshold)
+  monitor VAR.spikes(threshold,#)
   monitor VAR.spikes(#,#)
+  monitor VAR.spikes(threshold,buffer_size)
   ```
 
 # High Performance Computing (HPC) Linux Cluster FAQ
