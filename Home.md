@@ -25,6 +25,7 @@ DynaSim is an open-source MATLAB/GNU Octave toolbox for rapid prototyping of neu
   - [Function Reference](https://dynasim.github.io/docs/function_reference/)
   - [Option Reference](https://github.com/DynaSim/DynaSim/wiki/Option-reference)
   - [Mechanism File Precedence Order](https://github.com/DynaSim/DynaSim/wiki/Mechanism-File-Precedence-Order)
+  - [One_Solve_File_Flag](https://github.com/DynaSim/DynaSim/wiki/One-Solve-File-Flag-Mode)
 - Best Practices and FAQ
   - [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices)
   - [Frequently Asked Questions](https://github.com/DynaSim/DynaSim/wiki/Frequently-Asked-Questions)
