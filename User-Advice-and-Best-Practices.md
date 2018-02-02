@@ -13,7 +13,7 @@ Recommended cluster parameter values to start with:
 * _downsample_factor_ = 1/dt (note: must define dt first or assume default of 0.01 ms)
 * _compile_flag_ = 1
 * _parallel_flag_ = 1
-* _one_solve_file_flag_ = 1
+* [_one_solve_file_flag_ = 1](https://github.com/DynaSim/DynaSim/wiki/One-Solve-File-Flag-Mode)
 * _sims_per_job_ = 10
 
 ```matlab
