@@ -3,4 +3,5 @@ This mode is intended for larger simulation sweeps (>100s). Normally, a paramete
 It has some limitations:
 * Won't update studyinfo.mat with progress
 * Doesn't yet work with `parfor_flag`
+* Doesn't yet work with `sims_per_job` > 1
 * Allows non-numeric data types like character cells in vary statements if not using `mex_flag`. When using `mex_flag`, vary parameters must be numeric arrays.
