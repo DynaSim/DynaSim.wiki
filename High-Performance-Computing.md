@@ -17,7 +17,7 @@ DynaSim offers several methods for utilizing professional HPC assets. Note that 
 See the [best practices page](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices#high-performance-computing-optimization) for recommendations on how to optimize your use of HPC assets.
 
 Here is an example model with [parameter variation](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#running-sets-of-simulations-by-varying-model-parameters) to get started using the HPC options of DynaSim:
-```
+```matlab
 eqns='HH.pop';                % predefined Hodgkin-Huxley neuron
 vary={'HH','Iapp',[0 10 20]}; % parameter space to explore
 ```
@@ -33,7 +33,7 @@ take several seconds to minutes; however, it only compiles the first time
 it is run and is significantly faster on subsequent runs.
 
 To see the effects of running a local simulation with compilation:
-```
+```matlab
 tic
 data=dsSimulate(eqns, 'compile_flag',1);
 toc
@@ -44,13 +44,13 @@ toc
 ```
 
 To combine compilation and [multicore parallelization](#multicore-computing) to maximize computational speed locally:
-```
+```matlab
 data=dsSimulate(eqns, 'compile_flag',1, 'parfor_flag',1, 'vary', vary);
 dsPlot(data);
 ```
 
 To run a set of simulations [on a cluster](#cluster-computing) with compilation:
-```
+```matlab
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag',1,...
                  'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
 ```
@@ -60,8 +60,8 @@ dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_4','compile_flag'
 - Dependency: MATLAB Parallel Processing Toolbox
 
 DynaSim can automatically use `parfor` from the MATLAB Parallel Processing Toolbox in order to run multiple simulations in parallel on the same machine. An example:
-```
-data=dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parfor_flag',1);
+```matlab
+data = dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parfor_flag',1);
 ```
 
 ## Cluster Computing
@@ -78,7 +78,7 @@ Standard out and error logs for each job are saved in ~/batchdirs/<study_dir>/pb
 The following cluster examples can be executed from any type of node/computer on the cluster, including 'login' nodes:
 
 Run three simulations in parallel jobs and save the simulated data:
-```
+```matlab
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_1',...
                  'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1);
 ```
@@ -90,13 +90,13 @@ Tips for checking job status from within Matlab:
 ```
 
 Once simulations are finished, you can load and plot the data as before:
-```
-data=dsImport('demo_cluster_1');
+```matlab
+data = dsImport('demo_cluster_1');
 dsPlot(data);
 ```
 
 To run a cluster simulation but also save plotted data:
-```
+```matlab
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_2',...
                    'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1,...
                    'plot_functions',@dsPlot);
@@ -104,7 +104,7 @@ dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_2',...
 ```
 
 To run a cluster simulation, save multiple plots, AND pass custom options to each plotting function:
-```
+```matlab
 dsSimulate(eqns, 'save_data_flag',1, 'study_dir','demo_cluster_3',...
                    'vary',vary, 'cluster_flag',1, 'overwrite_flag',1, 'verbose_flag',1,...
                    'plot_functions',{@dsPlot,@dsPlot},...
