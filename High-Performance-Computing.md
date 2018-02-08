@@ -3,6 +3,8 @@
 - [Compilation](#compilation)
 - [Multicore computing](#multicore-computing)
 - [Cluster computing](#cluster-computing)
+- [Cluster flags](#cluster-flags)
+- [Cluster job monitoring](#cluster-job-monitoring)
 
 ***
 
