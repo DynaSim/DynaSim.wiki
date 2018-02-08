@@ -121,3 +121,52 @@ given. You can pass handles and options for any built-in, pre-packaged,
 or custom functions.
 
 Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be started. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/function_reference/) for more information.
+
+
+## Cluster Job Monitoring
+
+The following are several example commands for monitoring job usage on the cluster, in order to help debugging issues surrounding memory usage or other factors that cause unexpected termination of jobs.
+
+### View completed job info
+
+View history of all jobs over past 5 days:
+``qacct -o username -d 5 -j``
+- ``maxvmem`` tells maximum memory usage of the job
+
+### View currently running job info
+
+First, run: ``qstat -u username`` to get your currently active jobs.
+
+Let's pretend you have a job with ID 1234567 and it is running on a node scc-wm3:
+
+```1234567 0.10000 myjob username      r     12/02/2017 14:17:15 w@scc-wm3.scc.bu.edu               1```
+ 
+**Method1:**
+
+Run: ``qstat -j 1234567``
+
+You will get an output that looks something like:
+```
+job_number:                 1234567
+exec_file:                  job_scripts/2918951
+submission_time:            Thu Dec  7 14:26:12 2017
+owner:                      stanleyd
+....
+usage    1:                 cpu=02:54:19, mem=23493.17654 GBs, io=0.77390, vmem=2.246G, maxvmem=2.246G
+scheduling info:            (Collecting of scheduler job information is turned off)
+```
+Pay attention to "usage 1" line. At the end the value maxvmem=2.246G
+So this job was using 2.246G memory up to now (it may use more in the future though!!!)
+ 
+**Method2:**
+Login to the compute node where your jobs is running:
+``ssh scc-wm3``
+ 
+Then run "top" command:
+``top -u username`` and then see what is under "VIRT" and "RES" columns. This is your virtual and resident memory at the moment.
+ 
+(DO not forget to logout of compute node).
+ 
+
+
+
