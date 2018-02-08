@@ -123,6 +123,30 @@ or custom functions.
 Multiple simulations can be grouped into a single cluster job using the `sims_per_job` option. Grouping simulations into a single job saves time by reducing the number of times Matlab must be started. This is beneficial any time that the simulation run time exceeds the Matlab startup time. See `dsSimulate` help in the [Function Reference](https://dynasim.github.io/docs/function_reference/) for more information.
 
 
+## Cluster Flags
+
+Several examples of options to supply with qsub for controlling memory usage are available here: https://www.bu.edu/tech/support/research/system-usage/running-jobs/parallel-batch/
+
+Examples:
+- #$-l mem_per_core=8G
+- #$-pe omp 16
+
+This should be enough for 86GB jobs, for those that are smaller:
+- #$-l mem_per_core=8G
+- #$-pe omp 8
+
+If it happens that some jobs want more  than 86GB, then you can try either:
+- #$-l mem_per_core=16G
+- #$-pe omp 16
+
+or
+- #$-pe omp 28
+
+All our 28-core nodes have at least 256GB of memory.
+
+Do not request broadwell nodes. We have many other nice and fast nodes. Basically if you use mem_per_core option with at least  8G value you will exclude all very old nodes.
+
+
 ## Cluster Job Monitoring
 
 The following are several example commands for monitoring job usage on the cluster, in order to help debugging issues surrounding memory usage or other factors that cause unexpected termination of jobs.
