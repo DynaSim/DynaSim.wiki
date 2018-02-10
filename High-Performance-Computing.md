@@ -129,7 +129,7 @@ Multiple simulations can be grouped into a single cluster job using the `sims_pe
 
 Several examples of options to supply with qsub for controlling memory usage are available here: https://www.bu.edu/tech/support/research/system-usage/running-jobs/parallel-batch/
 
-Examples:
+BU SCC Examples:
 - #$-l mem_per_core=8G
 - #$-pe omp 16
 
@@ -137,16 +137,16 @@ This should be enough for 86GB jobs, for those that are smaller:
 - #$-l mem_per_core=8G
 - #$-pe omp 8
 
-If it happens that some jobs want more  than 86GB, then you can try either:
+If it happens that some jobs require more  than 86GB, then you can try either:
 - #$-l mem_per_core=16G
 - #$-pe omp 16
 
 or
 - #$-pe omp 28
 
-All our 28-core nodes have at least 256GB of memory.
-
-Do not request broadwell nodes. We have many other nice and fast nodes. Basically if you use mem_per_core option with at least  8G value you will exclude all very old nodes.
+BU SCC Specific Notes:
+- All the 28-core nodes have at least 256GB of memory.
+- Do not request broadwell nodes.
 
 
 ## Cluster Job Monitoring
