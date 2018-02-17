@@ -70,7 +70,7 @@ data = dsSimulate(eqns, 'tspan',[0 250], 'vary',vary, 'parfor_flag',1);
 - How to: set `cluster_flag` to 1
 - Dependency: you must be running MATLAB on a cluster node with Sun Grid Engine software (i.e., recognizing the `qsub` command).
 
-Users are advised to check whether their institution has a Linux [cluster](https://en.wikipedia.org/wiki/Computer_cluster)/supercomputer. If not, users may get a [free allocation](https://www.nsgportal.org/gest/reg.php) on the [Neuroscience Gateway (NSG)](http://www.nsgportal.org). The "NSG, a resource for the neuroscience community, is funded by current and past grants from the US National Science Foundation, the US National Institute of Health, and the UK Biotechnology and Biological Sciences Research Council."
+Users are advised to check whether their institution has a Linux [cluster](https://en.wikipedia.org/wiki/Computer_cluster)/supercomputer. If not, users may get a [free allocation](https://www.nsgportal.org/gest/reg.php) on the [Neuroscience Gateway (NSG)](http://www.nsgportal.org). The NSG provides a web portal for using computational neuroscience tools in the browser. See the [NSG tutorials](https://www.nsgportal.org/tutorial.html) for more details.
 
 DynaSim creates m-files called 'jobs' that run `dsSimulate` for one or
 more simulations. Jobs are saved in automatically-created folders in '~/batchdirs/<study_dir>' and are
