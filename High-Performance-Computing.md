@@ -151,6 +151,8 @@ BU SCC Specific Notes:
 
 ## Cluster Job Monitoring
 
+*Update: A summary of these commands can be found here: http://www.bu.edu/tech/support/research/system-usage/running-jobs/allocating-memory-for-your-job/*
+
 The following are several example commands for monitoring job usage on the cluster, in order to help debugging issues surrounding memory usage or other factors that cause unexpected termination of jobs.
 
 ### View completed job info
