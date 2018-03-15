@@ -36,7 +36,7 @@ cd(output_directory);
 
 There are two ways to use DynaSim:
 - To use the [DynaSim Graphical Interface (GUI)](https://github.com/DynaSim/DynaSim/wiki/DynaSim-Getting-Started-Tutorial#graphical-interface): in the MATLAB Command Window, enter `dynasim` and wait for the GUI to appear.
-- To use the DynaSim toolbox [command line interface](https://en.wikipedia.org/wiki/Command-line_interface), enter any of the code from the DynaSim paper figures or this Getting Started Tutorial to generate the associated graphics.
+- To use the DynaSim toolbox [command line interface](https://en.wikipedia.org/wiki/Command-line_interface), enter any of the code from the [DynaSim paper](https://www.frontiersin.org/articles/10.3389/fninf.2018.00010/full) figures or this Getting Started Tutorial to generate the associated graphics.
 
 # Basics of Defining and Simulating Models
 
