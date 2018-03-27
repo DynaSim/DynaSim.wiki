@@ -10,7 +10,7 @@ To view the predefined population file, run:
 `[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});`
 
 For script-based modeling using predefined objects without writing equations, you can easily "swap" out population models:
-```
+```matlab
 T=[0 200]; % ms, [beg end], simulation time limits
 
 s=[];
@@ -59,7 +59,7 @@ dsPlot(dsSimulate(s,'time_limits',T));
 ```
 
 Here's an example of a Layer 2/3 somatosensory RS/FS network (adapted from Kramer 2008):
-```
+```matlab
 s=[];
 s.populations(1).equations='RS';              % excitatory (E) population
 s.populations(1).mechanism_list={'stim'};     % tonic stimulation
