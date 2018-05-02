@@ -36,7 +36,7 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
 
 ### Support
 - How to get the most effective support:
-  - Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask questions and discuss DynaSim.
+  - Join the [user mailing list](http://groupspaces.com/dynasim) to ask questions and discuss DynaSim.
   - Report code bugs and feature requests on the [issues page](https://github.com/DynaSim/DynaSim/issues).
 - [Troubleshooting](https://github.com/DynaSim/DynaSim/wiki/Troubleshooting)
 - [MATLAB support in DynaSim](https://github.com/DynaSim/DynaSim/wiki/MATLAB-support-in-DynaSim)
