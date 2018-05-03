@@ -33,6 +33,8 @@ more option notes:
 
 For more information, see [dsSimulate](https://dynasim.github.io/docs/function_reference/functions/dsSimulate.html) documentation.
 
+Also, home directories may be limited in storage compared to external storage.  One solution is to store the `batchdirs` directory in another location with larger storage allocation, and [symbolically link](https://www.unix.com/man-page/Linux/1/ln/) it to `~/batchdirs` using a command like: `ln -s /the/actual/location/of/batchdirs ~/batchdirs`. This enables DynaSim to use `~/batchdirs` normally, but have the data stored elsewhere.
+
 ## Miscellaneous
 * Naming Convention for Connections: Post_Pre_VariableName
 * Some versions of Hodgkin Huxley equations can divide by 0.  This may be remedied by changing from the alpha/beta notation to the inf/tau version or visa versa.
