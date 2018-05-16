@@ -5,7 +5,7 @@ This example demonstrates (1) creating delay differential  equations with
 script as the full model specification and storing them using
 the `specification.mechanisms` field.
 
-```
+```matlab
 ampa_with_delay={
   'gSYN=.1; ESYN=0; tauD=2; tauR=0.4; delay=20'
   'netcon=ones(N_pre,N_post)'                                         % connectivity matrix
