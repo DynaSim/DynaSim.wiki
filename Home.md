@@ -20,7 +20,7 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
   - [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   - [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
   - [Delay differential equations](https://github.com/DynaSim/DynaSim/wiki/Delay-differential-equations)
-  - [Full Model Specification Using Equation Strings](https://github.com/DynaSim/DynaSim/wiki/Full-Model-Specification-Using-Equation-Strings)
+  - [Model Specification Using Equation Strings](https://github.com/DynaSim/DynaSim/wiki/Full-Model-Specification-Using-Equation-Strings)
   - [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
   - [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
   - [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
