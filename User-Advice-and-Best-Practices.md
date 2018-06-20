@@ -33,7 +33,8 @@ more option notes:
 
 For more information, see [dsSimulate](https://dynasim.github.io/docs/function_reference/functions/dsSimulate.html) documentation.
 
-Also, home directories may be limited in storage compared to external storage.  One solution is to store the `batchdirs` directory in another location with larger storage allocation, and [symbolically link](https://www.unix.com/man-page/Linux/1/ln/) it to `~/batchdirs` using a command like: `ln -s /the/actual/location/of/batchdirs ~/batchdirs`. This enables DynaSim to use `~/batchdirs` normally, but have the data stored elsewhere.
+### batchdirs folder location
+The `batchdirs` directory needed for temporary files during cluster submissions is stored in the home directory. Home directories may be limited in storage compared to external cluster storage.  One solution is to store the `batchdirs` directory in another location with larger storage allocation, and [symbolically link](https://www.unix.com/man-page/Linux/1/ln/) it to `~/batchdirs` using a command like: `ln -s /the/actual/location/of/batchdirs ~/batchdirs`. This enables DynaSim to use `~/batchdirs` normally, but have the data stored elsewhere. If doing this, one needs to remove a `~/batchdirs` directory first before creating a symbolic link in its place.
 
 ## Miscellaneous
 * Naming Convention for Connections: Post_Pre_VariableName
