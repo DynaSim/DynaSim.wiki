@@ -9,7 +9,7 @@
 * [Matlab–Octave Programming Differences](https://en.wikibooks.org/wiki/MATLAB_Programming/Differences_between_Octave_and_MATLAB)
 
 ### Dev Notes
-* [Monitors] https://github.com/DynaSim/DynaSim/wiki/Dev-Notes:-Monitors
+* [Monitors](https://github.com/DynaSim/DynaSim/wiki/Dev-Notes:-Monitors)
 
 ### Function Documentation
 * [Documentation Template](https://github.com/DynaSim/DynaSim/wiki/Documentation-Template)
