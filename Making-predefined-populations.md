@@ -5,7 +5,15 @@ Predefined populations are stored in text files (e.g., ['IB.pop'](https://github
 A population file describes a system/model, e.g. of a particular type of neuron. This is essentially a file that stores a predefined specification structure.
 
 ```matlab
-populationName:
+% populationName:
+pop1:
+
+% ODEs
+dV/dt=(Iapp+@current)./Cm;
+
+% Parameters
+%  Mixed between semicolon separated lists and separate lines
+Iapp=0; gNaF=100; gKDR=5; gM=1.5; Cm=1
 
 
 ```
