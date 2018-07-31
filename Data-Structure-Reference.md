@@ -16,7 +16,6 @@
     - data.model.conditionals  — conditional if statements, e.g. spike monitoring
     - data.model.linker
     - data.model.comments
-    - data.model.specifications
     - data.model.namespaces
     - data.model.specification  — spec structure, similar to that which can be passed into dsSimluate
       - data.model.specification.populations
