@@ -22,3 +22,8 @@
       - data.model.specification.populations
       - data.model.specification.connections
       - data.model.specification.mechanisms
+
+
+***
+
+_Contributed by: Matt Ning_
