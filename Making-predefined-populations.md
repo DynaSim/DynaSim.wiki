@@ -3,3 +3,9 @@ Predefined populations are stored in text files (e.g., 'IB.pop') and simulated b
 
 ## What to include
 A population file describes a system/model, e.g. of a particular type of neuron. This is essentially a file that stores a predefined specification structure.
+
+```matlab
+populationName:
+
+
+```
