@@ -235,7 +235,7 @@ title('Predefined Intrinsically Bursting neuron');
 [~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});
 ```
 
-For more information, see the page on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations).
+For more information, see the pages on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations) and [making predefined populations](https://github.com/DynaSim/DynaSim/wiki/Making-predefined-populations).
 
 
 # Defining and Exploring Network Models
