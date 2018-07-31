@@ -1,6 +1,6 @@
 Modeling using predefined populations without writing equations!
 
-Predefined populations are stored in text files (e.g., 'IB.pop') and 
+Predefined populations are stored in text files (e.g., ['IB.pop'](https://github.com/DynaSim/DynaSim/blob/master/models/IB.pop)) and 
 simulated by passing the file name to dsSimulate (e.g., `dsSimulate('IB')`)
 or by equating population equations to it in the DynaSim specification
 structure (see below).
