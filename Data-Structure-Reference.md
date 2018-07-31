@@ -20,6 +20,15 @@
     - data.model.namespaces
     - data.model.specification  — spec structure, similar to that which can be passed into dsSimluate
       - data.model.specification.populations
+        - data.model.specification.populations.name
+        - data.model.specification.populations.size
+        - data.model.specification.populations.equations
+        - data.model.specification.populations.mechanism_list
+        - data.model.specification.populations.mechanisms
+        - data.model.specification.populations.parameters
+        - data.model.specification.populations.conditionals
+        - data.model.specification.populations.monitors
+        - data.model.specification.populations.model
       - data.model.specification.connections
       - data.model.specification.mechanisms
 
