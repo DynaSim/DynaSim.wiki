@@ -21,3 +21,7 @@ V2(0)=reset
 Iapp=0; gNaF=100; gKDR=5; gM=1.5; Cm=1
 reset=-75; thresh=-55; tau=10; R=10; E=-70
 ```
+
+***
+
+_Inspired by feedback from Matt Ning_
