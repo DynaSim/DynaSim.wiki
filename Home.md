@@ -15,6 +15,7 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
   - [Multi-compartment and large network models](https://github.com/DynaSim/DynaSim/wiki/Multicompartment-and-large-network-models)
   - [Combining models](https://github.com/DynaSim/DynaSim/wiki/Combining-models)
   - [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
+  - [Making predefined populations](https://github.com/DynaSim/DynaSim/wiki/Making-predefined-populations)
   - [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
 - Examples
   - [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
