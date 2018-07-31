@@ -30,6 +30,7 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
 - Reference
   - [Function Reference](https://dynasim.github.io/docs/function_reference/)
   - [Option Reference](https://github.com/DynaSim/DynaSim/wiki/Option-reference)
+  - [Data Structure Reference](https://github.com/DynaSim/DynaSim/wiki/Data-Structure-Reference)
   - [Mechanism File Precedence Order](https://github.com/DynaSim/DynaSim/wiki/Mechanism-File-Precedence-Order)
 - Best Practices and FAQ
   - [Best Practices](https://github.com/DynaSim/DynaSim/wiki/User-Advice-and-Best-Practices)
