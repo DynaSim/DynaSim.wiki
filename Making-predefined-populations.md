@@ -9,11 +9,15 @@ A population file describes a system/model, e.g. of a particular type of neuron.
 pop1:
 
 % ODEs
-dV/dt=(Iapp+@current)./Cm;
+dV1/dt=(Iapp+@current)./Cm;
+dV2/dt=(@current+E-V+R.*Iapp+@current)./tau; V(0)=reset
+
+% ICs
+V1(0)=-70
+V2(0)=reset
 
 % Parameters
 %  Mixed between semicolon separated lists and separate lines
 Iapp=0; gNaF=100; gKDR=5; gM=1.5; Cm=1
-
-
+reset=-75; thresh=-55; tau=10; R=10; E=-70
 ```
