@@ -190,8 +190,8 @@ ylabel('membrane potential (mV)');
 title('Hodgkin-Huxley neuron')
 
 % View the mechanism files:
-[~,eqnfile] = dsLocateModelFiles('iNa.mech'); edit(eqnfile{1});
-[~,eqnfile] = dsLocateModelFiles('iK.mech');  edit(eqnfile{1});
+dsEditModelFiles('iNa.mech');
+dsEditModelFiles('iK.mech');
 ```
 
 The built-in DynaSim mechanism library has models for many common ion currents (see the ['models' folder](https://github.com/DynaSim/DynaSim/tree/master/models)). [Custom mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms) can also be used.
@@ -232,7 +232,7 @@ ylabel('membrane potential (mV)');
 title('Predefined Intrinsically Bursting neuron');
 
 % View the predefined population file:
-[~,eqnfile]=dsLocateModelFiles('IB.pop'); edit(eqnfile{1});
+dsEditModelFiles('IB.pop');
 ```
 
 For more information, see the pages on [using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations) and [making predefined populations](https://github.com/DynaSim/DynaSim/wiki/Making-predefined-populations).
@@ -327,7 +327,7 @@ dsPlot(data); % <-- Figure 4 in DynaSim paper
 
 To view the connection mechanism file, run:
 
-`[~,eqnfile]=dsLocateModelFiles('iAMPA.mech'); edit(eqnfile{1});`
+`dsEditModelFiles('iAMPA.mech');`
 
 Mechanisms `iAMPA` and `iGABAa` contain a fixed variable `netcon` storing
 a default connectivity matrix (all 1s for all-to-all connectivity). The
