@@ -5,6 +5,8 @@
 # General FAQ
 * How to do voltage clamp mode?
   * Set the capacitance to infinity and control the clamped voltage by adjusting the initial voltage value
+* How to vary population size?
+  * `vary = {'popName','size',[1 10 100]};`
 * How to vary inclusion of mechanisms without changing model qualitatively (e.g., for use with compilation)?
   * To prevent recompiles when using `compile_flag=1`, include all mechanisms and vary the conductance from 0
 * How to change a parameter midway through a simulation?
