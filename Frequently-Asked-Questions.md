@@ -43,6 +43,8 @@
   monitor VAR.spikes(#,#)
   monitor VAR.spikes(threshold,buffer_size)
   ```
+* How to store user data?
+  * Store data in the 'userdata' option in dsSimulate call. The data is stored `studyinfo.base_simulator_options.userdata` (available on `dev` branch as of 8/24/18).
 
 # High Performance Computing (HPC) Linux Cluster FAQ
 - How do I automate logging into the cluster?
