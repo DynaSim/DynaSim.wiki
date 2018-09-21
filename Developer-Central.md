@@ -21,5 +21,7 @@
 * [Unit Testing Test Template](https://github.com/DynaSim/unit-test/blob/master/dsUnitTemplate.m)
 
 ### Mailing lists
-- Join the [user mailing list](https://groups.google.com/forum/#!forum/dynasim-users) to ask/answer questions and discuss DynaSim.
-- Join the [developer mailing list](https://groups.google.com/forum/#!forum/dynasim-developers) to participate in development discussion.
+- Join the [user mailing list](http://groupspaces.com/dynasim) to ask/answer questions and discuss DynaSim.
+  - [dynasim@groupspaces.com](mailto:dynasim@groupspaces.com)
+- Join the [developer mailing list](http://groupspaces.com/dynasim) to participate in development discussion.
+  - [dynasim+developers@groupspaces.com](mailto:dynasim+developers@groupspaces.com)
