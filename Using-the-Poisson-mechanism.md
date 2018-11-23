@@ -14,7 +14,7 @@ data=dsSimulate(eqns,'time_limits',[0 1000]);
 dsPlot(data,'variable',{'V','gPoisson'});
 ```
 
-REFERENCE (default iPoisson parameters):
+REFERENCE (default [`iPoisson`(https://github.com/DynaSim/DynaSim/blob/master/models/iPoisson.mech)] parameters):
 
 poisson parameters:
 - baseline=0;     % sp/s, baseline rate
