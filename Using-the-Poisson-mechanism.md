@@ -2,14 +2,14 @@ Poisson synaptic inputs
 
 Neuron driven by homogeneous Poisson process:
 ```
-eqns='dV/dt=@current; {iNa,iK,iPoisson}; V(0)=-65; DC=2000; gext=.01';
+eqns='dV/dt=@current; {iNa,iK,[iPoisson](https://github.com/DynaSim/DynaSim/blob/master/models/iPoisson.mech)}; V(0)=-65; DC=2000; gext=.01';
 data=dsSimulate(eqns,'time_limits',[0 1000]);
 dsPlot(data,'variable',{'V','gPoisson'});
 ```
 
 Neuron driven by inhomogeneous Poisson process with rhythmic rate modulation:
 ```
-eqns='dV/dt=@current; {iNa,iK,iPoisson}; V(0)=-65; DC=25000; AC=25000; f=5; gext=.001';
+eqns='dV/dt=@current; {iNa,iK,[iPoisson](https://github.com/DynaSim/DynaSim/blob/master/models/iPoisson.mech)}; V(0)=-65; DC=25000; AC=25000; f=5; gext=.001';
 data=dsSimulate(eqns,'time_limits',[0 1000]);
 dsPlot(data,'variable',{'V','gPoisson'});
 ```
