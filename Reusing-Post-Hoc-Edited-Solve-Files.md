@@ -1,7 +1,8 @@
 Sometimes it is desirable to manually inject code into a solve file after it has been automatically created. One would then reuse this file for different simulation runs by copying the solve folder from the old study_dir to the new one. In most cases, it is best to automatically create the new study_dir, and combine elements from its solve file with the old solve file according to the tips below.
 
 ## Tips
-- If duplicating the `study_dir`, remove the `studyinfo.mat` file to avoid sim files being saved in the old `study_dir`.
+- Use a new `studyinfo.mat` file to avoid sim files being saved in the old `study_dir`.
+- Use a new `param.mat` file
 - If using `one_solve_file_flag`
   - Make a new solve file automatically first and halt execution after the solve file is made before simulation.
     - Use this new `params.mat` file
