@@ -3,6 +3,7 @@ Sometimes it is desirable to manually inject code into a solve file after it has
 ## Tips
 - Use a new `studyinfo.mat` file to avoid sim files being saved in the old `study_dir`.
 - Use a new `param.mat` file
+- Copy over the first line of the solve file in case the arguments changed
 - If using `one_solve_file_flag`
   - Make a new solve file automatically first and halt execution after the solve file is made before simulation.
     - Use the new lines at the beginning of the solve file that replace values in struct `p` from `pVecs`
