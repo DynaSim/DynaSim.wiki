@@ -46,6 +46,18 @@
 * How to store user data?
   * Store data in the 'userdata' option in dsSimulate call. The data is stored `studyinfo.base_simulator_options.userdata` (available on `dev` branch as of 8/24/18).
 
+* How to create refractory periods?
+  * Refractory periods can be implemented using the reserved variable "tspike" (which is a buffer containing the spike times for the previous two spikes); tspike is recorded any time that spikes are monitored
+    ```matlab
+    LIF={
+        'dV/dt=(-70-V+R*I)/10; V(0)=reset'
+        'if(any(t<tspike+tabs,1))(V=reset)'   % <-- hold V=reset throughout the absolute refractory period.
+        'monitor V.spikes(thresh)'
+        'tabs=10; thresh=-55; reset=-75; R=9; I=10'
+         };
+    data=dsSimulate(LIF);
+    ```
+
 # High Performance Computing (HPC) Linux Cluster FAQ
 - How do I automate logging into the cluster?
   - Use expect in BASH:
