@@ -25,8 +25,8 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
   - [Harmonic oscillators](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsHarmonicOscillator.m)
   - [2D Reaction-diffusion equations](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsReactionDiffusion2D.m)
   - [2D Shunting network](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/dsShuntingNetwork2D.m)
-  - [Thalamic TC/RE model (Soplata et al., 2017)](https://github.com/asoplata/propofol-coupling-2017-mechanisms) (repository)
-  - [Thalamocortical model (Krishnan et al., 2016)](https://github.com/asoplata/dynasim-krishnan-2016-model) (repository)
+  - [Thalamic TC/RE model (Soplata et al., 2017)](https://github.com/asoplata/propofol-coupling-2017-mechanisms) (deprecated)
+  - [Thalamocortical model (Krishnan et al., 2016)](https://github.com/asoplata/dynasim-krishnan-2016-model) (deprecated)
   - [Cortical network with multicompartment neurons](https://github.com/jsherfey/PFC_models) (repository)
 - Reference
   - [Function Reference](https://dynasim.github.io/docs/function_reference/)
