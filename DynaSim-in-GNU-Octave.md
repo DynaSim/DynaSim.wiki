@@ -1,4 +1,4 @@
-DynaSim supports only the [latest](https://octave.org/doc/latest) GNU Octave version. Following the recommendation of GNU Octave developers, users of previous versions of GNU Octave are always encouraged to install the latest stable version, which is freely available.
+DynaSim supports only the [latest GNU Octave version](https://octave.org/doc/latest). Following the recommendation of GNU Octave developers, users of previous versions of GNU Octave are always encouraged to install the latest stable version, which is freely available.
 
 - Limitations of DynaSim in GNU Octave:
 
