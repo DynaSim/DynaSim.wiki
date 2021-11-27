@@ -44,7 +44,6 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
 - [Troubleshooting](https://github.com/DynaSim/DynaSim/wiki/Troubleshooting)
 - [MATLAB support in DynaSim](https://github.com/DynaSim/DynaSim/wiki/MATLAB-support-in-DynaSim)
 - [GNU Octave support in DynaSim](https://github.com/DynaSim/DynaSim/wiki/GNU-Octave-support-in-DynaSim)
-- [GNU Octave vs. DynaSim limitations](https://github.com/DynaSim/DynaSim/wiki/GNU-Octave-vs.-DynaSim-limitations)
 
 ### Developers
 - [Developer Central](https://github.com/DynaSim/DynaSim/wiki/Developer-Central)
