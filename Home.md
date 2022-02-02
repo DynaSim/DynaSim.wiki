@@ -18,7 +18,7 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
   - [Making predefined populations](https://github.com/DynaSim/DynaSim/wiki/Making-predefined-populations)
   - [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
 - [Live Script Tutorials](https://www.mathworks.com/matlabcentral/fileexchange/61700-dynasim-dynasim)
-  - Meanfield_NMDA_WMDM: Tutorial of rate models of working memory and decision making in the frontoparietal cortex
+  - Meanfield_NMDA_WMDM: Tutorial of rate models of working memory and decision making
   - UnbiasedCompetitionPNAS2019: Tutorial of the Unbiased Competition Model
   - NetworkResonance: Tutorial on network resonance in prefrontal cortex
 - Examples
