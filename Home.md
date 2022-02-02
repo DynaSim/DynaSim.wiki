@@ -17,10 +17,10 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
   - [Using predefined populations](https://github.com/DynaSim/DynaSim/wiki/Using-predefined-populations)
   - [Making predefined populations](https://github.com/DynaSim/DynaSim/wiki/Making-predefined-populations)
   - [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
-- [Live Script Tutorials on File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/61700-dynasim-dynasim) (click Examples)
-  - [Meanfield_NMDA_WMDM](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Meanfield_NMDA_WMDM/meanfield_NMDA_WMDM.m): Tutorial of rate models of working memory and decision making
-  - [UnbiasedCompetitionPNAS2019](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/UnbiasedCompetitionPNAS2019_tutorial/UnbiasedCompetitionPNAS2019_tutorial.m): Tutorial of the Unbiased Competition Model
-  - [NetworkResonance](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/NetworkResonance_tutorial/NetworkResonance_script.m): Tutorial on network resonance in prefrontal cortex
+- Live Script Tutorials on File Exchange
+  - [Striatal Unbiased Competition Model](https://viewer.mathworks.com/?viewer=live_code&url=https%3A%2F%2Fwww.mathworks.com%2Fmatlabcentral%2Fmlc-downloads%2Fdownloads%2Ffe60af44-d049-4d06-ac8e-7a1bb95b32e9%2F3de73bfe-53a6-4cad-9310-9894687c4c65%2Ffiles%2Fdemos%2Fexamples%2FUnbiasedCompetitionPNAS2019_tutorial%2FUnbiasedCompetitionPNAS2019_tutorial.mlx&embed=web) ([m-file](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/UnbiasedCompetitionPNAS2019_tutorial/UnbiasedCompetitionPNAS2019_tutorial.m)) 
+  - [Frontoparietal rate models of working memory and decision making](https://viewer.mathworks.com/?viewer=live_code&url=https%3A%2F%2Fwww.mathworks.com%2Fmatlabcentral%2Fmlc-downloads%2Fdownloads%2Ffe60af44-d049-4d06-ac8e-7a1bb95b32e9%2F3de73bfe-53a6-4cad-9310-9894687c4c65%2Ffiles%2Fdemos%2Fexamples%2FMeanfield_NMDA_WMDM%2Fmeanfield_NMDA_WMDM.mlx&embed=web) ([m-file](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Meanfield_NMDA_WMDM/meanfield_NMDA_WMDM.m))
+  - [Network resonance in prefrontal cortex](https://viewer.mathworks.com/?viewer=live_code&url=https%3A%2F%2Fwww.mathworks.com%2Fmatlabcentral%2Fmlc-downloads%2Fdownloads%2Ffe60af44-d049-4d06-ac8e-7a1bb95b32e9%2F3de73bfe-53a6-4cad-9310-9894687c4c65%2Ffiles%2Fdemos%2Fexamples%2FNetworkResonance_tutorial%2FNetworkResonance_tutorial.mlx&embed=web) ([m-file](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/NetworkResonance_tutorial/NetworkResonance_script.m))
 - Examples
   - [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   - [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
