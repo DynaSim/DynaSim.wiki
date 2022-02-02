@@ -18,9 +18,9 @@ Sherfey JS, Soplata AE, Ardid S, Roberts EA, Stanley DA, Pittman-Polletta BR and
   - [Making predefined populations](https://github.com/DynaSim/DynaSim/wiki/Making-predefined-populations)
   - [Using custom models and mechanisms](https://github.com/DynaSim/DynaSim/wiki/Using-Custom-Models-and-Mechanisms)
 - [Live Script Tutorials on File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/61700-dynasim-dynasim) (click Examples)
-  - Meanfield_NMDA_WMDM: Tutorial of rate models of working memory and decision making
-  - UnbiasedCompetitionPNAS2019: Tutorial of the Unbiased Competition Model
-  - NetworkResonance: Tutorial on network resonance in prefrontal cortex
+  - [Meanfield_NMDA_WMDM](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/Meanfield_NMDA_WMDM/meanfield_NMDA_WMDM.m): Tutorial of rate models of working memory and decision making
+  - [UnbiasedCompetitionPNAS2019](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/UnbiasedCompetitionPNAS2019_tutorial/UnbiasedCompetitionPNAS2019_tutorial.m): Tutorial of the Unbiased Competition Model
+  - [NetworkResonance](https://github.com/DynaSim/DynaSim/blob/master/demos/examples/NetworkResonance_tutorial/NetworkResonance_script.m): Tutorial on network resonance in prefrontal cortex
 - Examples
   - [Monitoring spikes, LIF networks, and STDP](https://github.com/DynaSim/DynaSim/wiki/Integrate-and-fire-networks)
   - [Using the iPoisson input mechanism](https://github.com/DynaSim/DynaSim/wiki/Using-the-Poisson-mechanism)
