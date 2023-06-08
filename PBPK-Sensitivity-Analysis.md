@@ -54,7 +54,7 @@ Remember, the goal of sensitivity analysis is not merely to generate data but to
 
 ## Example 
 
-### Full PBPK with reabsorption of drugs in kidney:
+### Full PBPK with reabsorption in kidney:
 
 <img width="734" alt="image" src="https://github.com/DynaSim/DynaSim/assets/2042377/1e6ecd1d-0dd0-42e8-8db4-38d07e56979b">
 
