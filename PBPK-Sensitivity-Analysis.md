@@ -465,3 +465,8 @@ figure
 surf(X,Y,Z,'EdgeAlpha',0); xlabel(plab1); ylabel(ylab); zlabel(zlab); title(zlab);
 
 ```
+
+<img width="622" alt="image" src="https://github.com/DynaSim/DynaSim/assets/2042377/ac3c4376-ecc4-4b55-96b6-3eacf3ebba48">
+
+
+
