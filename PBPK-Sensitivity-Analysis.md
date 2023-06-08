@@ -51,3 +51,15 @@ Using partial correlation coefficients to interpret the results of a global sens
 In the next part of this tutorial, we will walk through a practical example of conducting a global sensitivity analysis in a PBPK model using Latin Hypercube Sampling. We will then illustrate how to calculate and interpret partial correlation coefficients to identify the key parameters driving model output variability.
 
 Remember, the goal of sensitivity analysis is not merely to generate data but to enhance the model by understanding the implications of the results. Thus, careful interpretation is crucial to refining your PBPK model and improving its predictive performance.
+
+## Example 
+
+### Full PBPK with reabsorption of drugs in kidney:
+
+<img width="734" alt="image" src="https://github.com/DynaSim/DynaSim/assets/2042377/1e6ecd1d-0dd0-42e8-8db4-38d07e56979b">
+
+References:
+* Primary Source: Scotcher, D., Jones, C., Rostami-Hodjegan, A., & Galetin, A. (2016). Novel minimal physiologically-based model for the prediction of passive tubular reabsorption and renal excretion clearance. European Journal of Pharmaceutical Sciences, 94, 59–71. https://doi.org/10.1016/j.ejps.2016.03.018 
+* Secondary Source: Huang, W., & Isoherranen, N. (2018). Development of a Dynamic Physiologically Based Mechanistic Kidney Model to Predict Renal Clearance. CPT: Pharmacometrics & Systems Pharmacology, 7(9), 593–602. https://doi.org/10.1002/psp4.12321 
+* Whole-body PBPK: Tsamandouras, N., Kostrezewski, T., Stokes, C.L., Hughest, D.J., & Cirit, M. (2018). Quantitative Assessment of Population Variability in Hepatic Drug Metabolism Using a Perfused Three-Dimensional Human Liver Microphysiological System. Journal of Pharmacology and Experimental Therapeutics, 360, 95-105. http://dx.doi.org/10.1124/jpet.116.237495
+
